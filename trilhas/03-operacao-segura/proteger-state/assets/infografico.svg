@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="590" viewBox="0 0 820 590" role="img" aria-labelledby="title desc">
+<title id="title">Proteção do state</title><desc id="desc">Por que sensitive não protege o arquivo de state? Entrada sensitive: Oculta na saída comum. State / plan: Podem guardar o valor. Acesso ao backend: Controla quem consegue ler. Dados efêmeros: Reduzem persistência quando suportados. Controle acesso e não armazene segredos desnecessários.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.3" markerHeight="4.3" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8c78c6"/></marker></defs>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<rect x="2" y="2" width="816" height="586" rx="26" fill="#fbfaff" stroke="#e4dbff" stroke-width="2"/>
+<rect x="24" y="23" width="772" height="153" rx="22" fill="#251a49" stroke="none" stroke-width="2"/>
+<rect x="46" y="42" width="236" height="30" rx="15" fill="#4f3a87" stroke="none" stroke-width="2"/>
+<text x="60" y="63" text-anchor="start" font-size="13" fill="#fff" font-weight="700">GUIA VISUAL  /  AULA 03.03</text>
+<path d="M731 43l16 9v18l-16-9z M750 54l16 9v18l-16-9z M750 76l16 9v17l-16-9z" fill="#ccb4ff"/>
+<text x="46" y="117" text-anchor="start" font-size="40" fill="#fff" font-weight="700">Proteção do state</text>
+<text x="47" y="149" text-anchor="start" font-size="17" fill="#ded4fa" font-weight="400">Por que sensitive não protege o arquivo de state?</text>
+<rect x="85" y="199" width="646" height="58" rx="15" fill="#eee9ff" stroke="none" stroke-width="2"/>
+<rect x="102" y="209" width="35" height="35" rx="9" fill="#ffffff" stroke="none" stroke-width="2"/>
+<g transform="translate(108 215)" fill="none" stroke="#6d52ca" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 5h12v15H3z M6 9h6 M6 13h6 M6 17h4 M15 8h6v13h-5"/>
+</g>
+<text x="151" y="223" text-anchor="start" font-size="18" fill="#43329d" font-weight="700">Entrada sensitive</text>
+<text x="152" y="244" text-anchor="start" font-size="14" fill="#43329d" font-weight="400">Oculta na saída comum</text>
+<rect x="101" y="271" width="614" height="58" rx="15" fill="#e8f4ff" stroke="none" stroke-width="2"/>
+<rect x="118" y="281" width="35" height="35" rx="9" fill="#ffffff" stroke="none" stroke-width="2"/>
+<g transform="translate(124 287)" fill="none" stroke="#2280b5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="12" cy="12" r="8"/><path d="M8 12l3 3 5-6"/>
+</g>
+<text x="167" y="295" text-anchor="start" font-size="18" fill="#144371" font-weight="700">State / plan</text>
+<text x="168" y="316" text-anchor="start" font-size="14" fill="#144371" font-weight="400">Podem guardar o valor</text>
+<rect x="117" y="343" width="582" height="58" rx="15" fill="#e8f7f2" stroke="none" stroke-width="2"/>
+<rect x="134" y="353" width="35" height="35" rx="9" fill="#ffffff" stroke="none" stroke-width="2"/>
+<g transform="translate(140 359)" fill="none" stroke="#297d76" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 7l8-4 8 4-8 4z M4 7v10l8 4 8-4V7 M12 11v10"/>
+</g>
+<text x="183" y="367" text-anchor="start" font-size="18" fill="#284f52" font-weight="700">Acesso ao backend</text>
+<text x="184" y="388" text-anchor="start" font-size="14" fill="#284f52" font-weight="400">Controla quem consegue ler</text>
+<rect x="133" y="415" width="550" height="58" rx="15" fill="#fff3d3" stroke="none" stroke-width="2"/>
+<rect x="150" y="425" width="35" height="35" rx="9" fill="#ffffff" stroke="none" stroke-width="2"/>
+<g transform="translate(156 431)" fill="none" stroke="#99620b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 18h16 M6 15v-4 M12 15V7 M18 15V4"/>
+</g>
+<text x="199" y="439" text-anchor="start" font-size="18" fill="#613c00" font-weight="700">Dados efêmeros</text>
+<text x="200" y="460" text-anchor="start" font-size="14" fill="#613c00" font-weight="400">Reduzem persistência quando suportados</text>
+<rect x="34" y="490" width="752" height="72" rx="15" fill="#fff2cc" stroke="none" stroke-width="2"/>
+<text x="52" y="516" text-anchor="start" font-size="13" fill="#754600" font-weight="700">IDEIA-CHAVE</text>
+<text x="52" y="542" text-anchor="start" font-size="16" fill="#4b3300" font-weight="400">Controle acesso e não armazene segredos desnecessários.</text>
+</g></svg>

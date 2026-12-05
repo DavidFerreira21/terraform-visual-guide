@@ -1,0 +1,20 @@
+{
+  "title": "Validação de entradas",
+  "subtitle": "Qual valor pode atravessar o contrato?",
+  "nodes": [
+    [
+      "Valor",
+      "É uma string"
+    ],
+    [
+      "Regra",
+      "Pertence à lista?"
+    ],
+    [
+      "Resultado",
+      "Aceito ou mensagem acionável"
+    ]
+  ],
+  "footer": "Validade é mais do que tipo.",
+  "layout": "flow"
+}

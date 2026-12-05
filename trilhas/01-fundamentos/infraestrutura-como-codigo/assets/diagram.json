@@ -1,0 +1,20 @@
+{
+  "title": "IaC declarativa",
+  "subtitle": "Como o código vira uma mudança?",
+  "nodes": [
+    [
+      "Desejado",
+      "Configuração versionada"
+    ],
+    [
+      "Real",
+      "O que existe agora"
+    ],
+    [
+      "Diferença",
+      "Mudanças propostas"
+    ]
+  ],
+  "footer": "O plano deixa a diferença visível antes da execução.",
+  "layout": "flow"
+}

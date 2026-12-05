@@ -1,0 +1,1 @@
+{"title":"State e plan cifrados","subtitle":"Em que ponto o arquivo deixa de estar em texto claro?","nodes":[["OpenTofu","Produz state e plan"],["Cifragem nativa","Aplica a chave localmente"],["Disco ou backend","Recebe o arquivo cifrado"]],"footer":"Proteja as chaves e os backups antigos.","layout":"flow"}

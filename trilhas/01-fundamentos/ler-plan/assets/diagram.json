@@ -1,0 +1,24 @@
+{
+  "title": "Ler um plan",
+  "subtitle": "O que muda se eu aplicar?",
+  "nodes": [
+    [
+      "+ Adicionar",
+      "Novo endereço"
+    ],
+    [
+      "~ Atualizar",
+      "Mantém o objeto"
+    ],
+    [
+      "-/+ Substituir",
+      "Excluir e criar"
+    ],
+    [
+      "- Remover",
+      "Excluir o objeto"
+    ]
+  ],
+  "footer": "Veja cada endereço e a causa das mudanças, não só a contagem final.",
+  "layout": "compare"
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Criar um módulo",
+  "subtitle": "Como transformar uma configuração numa unidade reutilizável?",
+  "nodes": [
+    [
+      "Raiz atual",
+      "Configuração direta"
+    ],
+    [
+      "Novo filho",
+      "Recursos e contrato"
+    ],
+    [
+      "Raiz fina",
+      "Passa valores e lê saída"
+    ]
+  ],
+  "footer": "Extraia uma responsabilidade e defina a interface.",
+  "layout": "flow"
+}

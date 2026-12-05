@@ -1,0 +1,20 @@
+{
+  "title": "Testar o contrato do módulo",
+  "subtitle": "Como provar comportamento sem publicar infraestrutura?",
+  "nodes": [
+    [
+      "Entrada",
+      "Um caso válido ou inválido"
+    ],
+    [
+      "Plan de teste",
+      "Sem recursos AWS"
+    ],
+    [
+      "Asserção",
+      "Contrato confirmado ou falha"
+    ]
+  ],
+  "footer": "Teste o que o consumidor deve poder confiar.",
+  "layout": "flow"
+}

@@ -1,0 +1,5 @@
+variable "variante" {
+  type    = string
+  const   = true
+  default = "padrao"
+}

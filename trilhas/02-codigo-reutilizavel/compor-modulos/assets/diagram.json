@@ -1,0 +1,20 @@
+{
+  "title": "Compor módulos",
+  "subtitle": "Como conectar módulos sem consultas duplicadas?",
+  "nodes": [
+    [
+      "Módulo A",
+      "Cria bucket e expõe ID"
+    ],
+    [
+      "Módulo raiz",
+      "Passa o output como input"
+    ],
+    [
+      "Módulo B",
+      "Configura versionamento"
+    ]
+  ],
+  "footer": "Passe o resultado; não redescubra o recurso.",
+  "layout": "flow"
+}

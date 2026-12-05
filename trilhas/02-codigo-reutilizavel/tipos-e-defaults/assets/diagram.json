@@ -1,0 +1,20 @@
+{
+  "title": "Tipos e valores padrão",
+  "subtitle": "Que forma a entrada deve ter?",
+  "nodes": [
+    [
+      "Entrada",
+      "Objeto de configuração"
+    ],
+    [
+      "Forma",
+      "Tipos de cada campo"
+    ],
+    [
+      "Atributo opcional",
+      "Default quando omitido"
+    ]
+  ],
+  "footer": "A forma faz parte do contrato.",
+  "layout": "flow"
+}

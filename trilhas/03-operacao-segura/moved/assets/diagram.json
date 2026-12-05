@@ -1,0 +1,20 @@
+{
+  "title": "Blocos moved",
+  "subtitle": "Como renomear um endereço sem recriar nada?",
+  "nodes": [
+    [
+      "Endereço antigo",
+      "Objeto ativo no state"
+    ],
+    [
+      "Bloco moved",
+      "Mapeia origem e destino"
+    ],
+    [
+      "Endereço novo",
+      "Mesmo ID do objeto"
+    ]
+  ],
+  "footer": "Mude o endereço, não a identidade.",
+  "layout": "flow"
+}

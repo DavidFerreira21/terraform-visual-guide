@@ -1,0 +1,20 @@
+{
+  "title": "Bloco removed",
+  "subtitle": "O que sai quando o recurso sai da gestão?",
+  "nodes": [
+    [
+      "Objeto gerenciado",
+      "State tem o vínculo"
+    ],
+    [
+      "Removed + destroy false",
+      "Remove o vínculo"
+    ],
+    [
+      "Objeto continua",
+      "Outro dono pode assumir"
+    ]
+  ],
+  "footer": "Sem vínculo, o Terraform não gerencia o objeto.",
+  "layout": "flow"
+}

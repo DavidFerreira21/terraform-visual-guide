@@ -1,0 +1,24 @@
+{
+  "title": "Recuperar state",
+  "subtitle": "O que você recupera ao restaurar um snapshot?",
+  "nodes": [
+    [
+      "Objeto na AWS",
+      "Pode continuar na versão atual"
+    ],
+    [
+      "Histórico do state",
+      "Mostra uma visão anterior"
+    ],
+    [
+      "Cópia isolada",
+      "Compare com a configuração"
+    ],
+    [
+      "Decisão",
+      "Nunca sobrescreva às cegas"
+    ]
+  ],
+  "footer": "Recuperar state não reverte infraestrutura.",
+  "layout": "layers"
+}

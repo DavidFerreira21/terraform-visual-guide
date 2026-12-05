@@ -1,0 +1,1 @@
+{"title":"Decidir o módulo no init","subtitle":"Quando o source precisa estar conhecido?","nodes":[["Entrada disponível","Selecione um perfil local"],["Init","Resolva e instale o módulo"],["Plan","Calcule as mudanças"]],"footer":"O source não pode depender do resultado do apply.","layout":"flow"}

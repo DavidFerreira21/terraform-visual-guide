@@ -1,0 +1,20 @@
+{
+  "title": "Blocos dynamic",
+  "subtitle": "Como gerar vários blocos dentro de um recurso?",
+  "nodes": [
+    [
+      "Coleção",
+      "Dois IDs de regra"
+    ],
+    [
+      "dynamic rule",
+      "Um bloco por item"
+    ],
+    [
+      "Recurso",
+      "Uma configuração S3"
+    ]
+  ],
+  "footer": "Gere blocos filhos, não mais recursos.",
+  "layout": "flow"
+}

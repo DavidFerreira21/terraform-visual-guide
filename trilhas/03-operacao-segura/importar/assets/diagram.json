@@ -1,0 +1,24 @@
+{
+  "title": "Importar sem recriar",
+  "subtitle": "Como criar um vínculo sem criar outro recurso?",
+  "nodes": [
+    [
+      "Objeto AWS",
+      "Já existe no sandbox"
+    ],
+    [
+      "Bloco import",
+      "Relaciona ID e endereço"
+    ],
+    [
+      "HCL",
+      "Descreve a intenção"
+    ],
+    [
+      "Plan",
+      "Importe sem mudanças extras"
+    ]
+  ],
+  "footer": "Importar não substitui escrever e revisar a configuração.",
+  "layout": "flow"
+}

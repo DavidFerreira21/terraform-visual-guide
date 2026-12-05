@@ -1,0 +1,20 @@
+{
+  "title": "count ou for_each?",
+  "subtitle": "O endereço usa posição ou identidade?",
+  "nodes": [
+    [
+      "Coleção",
+      "api, jobs, web"
+    ],
+    [
+      "count",
+      "[0], [1], [2]"
+    ],
+    [
+      "for_each",
+      "Chaves api, jobs, web"
+    ]
+  ],
+  "footer": "Índice é posição. Chave é identidade.",
+  "layout": "compare"
+}

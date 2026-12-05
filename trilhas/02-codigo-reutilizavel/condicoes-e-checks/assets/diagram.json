@@ -1,0 +1,20 @@
+{
+  "title": "Condições e checks",
+  "subtitle": "O que bloqueia e o que apenas alerta?",
+  "nodes": [
+    [
+      "Precondition",
+      "Premissa antes da operação"
+    ],
+    [
+      "Postcondition",
+      "Garantia sobre o resultado"
+    ],
+    [
+      "Check",
+      "Observação que pode alertar"
+    ]
+  ],
+  "footer": "Nem toda verificação bloqueia a operação.",
+  "layout": "flow"
+}

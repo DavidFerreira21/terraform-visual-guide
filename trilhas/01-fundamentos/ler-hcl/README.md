@@ -1,0 +1,47 @@
+# 01.03 · Como ler HCL: blocos, argumentos e expressões
+
+[⌂ Início](../../../README.md) · [↑ Camada 01](../README.md)
+
+> **Ao concluir esta aula, você será capaz de:** Separar a estrutura de um bloco do valor calculado para um argumento.
+
+## 🎨 Infográfico
+
+![Como ler HCL: blocos, argumentos e expressões](assets/infografico.svg)
+
+## 📖 Aula teórica
+
+## Leia de fora para dentro
+
+Um bloco tem um tipo e, dependendo dele, rótulos. Dentro, argumentos associam um nome a uma expressão e blocos aninhados acrescentam estrutura. O schema do tipo do recurso dita quais nomes são válidos. Uma atribuição com `=` e um bloco com `{}` sem `=` não são intercambiáveis.
+
+```hcl
+resource "aws_s3_bucket" "app" {
+  bucket_prefix = "tvg-${var.ambiente}-"
+  tags = {
+    Environment = var.ambiente
+    ManagedBy   = "terraform"
+  }
+}
+```
+
+`resource` é o tipo do bloco, `aws_s3_bucket` indica o recurso do provider e `app` é o nome local. `tags` recebe uma expressão de objeto. Aspas delimitam strings, mas `${...}` interpola uma expressão. Fora de strings, use `var.ambiente` sem aspas para ler uma variável; `"var.ambiente"` seria texto literal.
+
+`terraform fmt` corrige estilo; `terraform validate` acusa erros de configuração. Nenhum dos dois confirma se a credencial tem acesso à AWS nem se uma mudança é desejável.
+
+## 🧪 Aplicação prática
+
+[🧪 Lab 01.03 — Como ler HCL: blocos, argumentos e expressões](lab/README.md)
+
+## ✅ Revisão do aprendizado
+
+- Como você distingue um argumento com objeto de um bloco aninhado?
+- Que valor resulta de escrever var.ambiente entre aspas, sem interpolação?
+- O que validate pode detectar que fmt não pretende corrigir?
+
+## 🔗 Referências oficiais
+
+- [Terraform: sintaxe da configuração](https://developer.hashicorp.com/terraform/language/syntax/configuration)
+
+---
+
+[← Anatomia de um projeto Terraform](../anatomia-projeto/README.md) · [↑ Camada 01](../README.md) · [Providers e autenticação AWS →](../providers/README.md)

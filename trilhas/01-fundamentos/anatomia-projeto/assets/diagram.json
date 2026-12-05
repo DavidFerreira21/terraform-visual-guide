@@ -1,0 +1,20 @@
+{
+  "title": "Anatomia do projeto",
+  "subtitle": "O que faz parte da configuração?",
+  "nodes": [
+    [
+      "Configuração",
+      "Todos os .tf da pasta"
+    ],
+    [
+      "Requisitos",
+      "Versão e providers"
+    ],
+    [
+      "Execução",
+      "Cache, lockfile, state"
+    ]
+  ],
+  "footer": "O diretório define a raiz; nomes dos arquivos organizam a leitura.",
+  "layout": "layers"
+}

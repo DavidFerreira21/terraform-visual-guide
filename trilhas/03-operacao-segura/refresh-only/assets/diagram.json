@@ -1,0 +1,20 @@
+{
+  "title": "Refresh-only",
+  "subtitle": "Em qual direção a mudança vai?",
+  "nodes": [
+    [
+      "Plan normal",
+      "Código guia mudança na AWS"
+    ],
+    [
+      "Refresh-only",
+      "AWS atualiza a visão no state"
+    ],
+    [
+      "Código",
+      "Não é reescrito"
+    ]
+  ],
+  "footer": "Depois do refresh, o código ainda é a intenção.",
+  "layout": "compare"
+}

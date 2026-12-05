@@ -1,0 +1,20 @@
+{
+  "title": "Known after apply",
+  "subtitle": "Desconhecido é a mesma coisa que vazio?",
+  "nodes": [
+    [
+      "Plan",
+      "ID ainda não existe"
+    ],
+    [
+      "Apply",
+      "API ou recurso gera ID"
+    ],
+    [
+      "Uso posterior",
+      "Outro recurso recebe o ID"
+    ]
+  ],
+  "footer": "Valores podem esperar o apply; endereços precisam existir no plan.",
+  "layout": "flow"
+}

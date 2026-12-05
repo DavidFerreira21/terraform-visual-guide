@@ -1,0 +1,24 @@
+{
+  "title": "Locking de state",
+  "subtitle": "O que acontece quando duas operações disputam o state?",
+  "nodes": [
+    [
+      "Execução A",
+      "Obtém o lock"
+    ],
+    [
+      "State no S3",
+      "Uma chave de cada vez"
+    ],
+    [
+      "Execução B",
+      "Aguarda ou falha"
+    ],
+    [
+      "Lock liberado",
+      "B tenta novamente"
+    ]
+  ],
+  "footer": "Nunca contorne um lock ativo.",
+  "layout": "flow"
+}

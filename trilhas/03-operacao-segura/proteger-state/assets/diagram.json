@@ -1,0 +1,24 @@
+{
+  "title": "Proteção do state",
+  "subtitle": "Por que sensitive não protege o arquivo de state?",
+  "nodes": [
+    [
+      "Entrada sensitive",
+      "Oculta na saída comum"
+    ],
+    [
+      "State / plan",
+      "Podem guardar o valor"
+    ],
+    [
+      "Acesso ao backend",
+      "Controla quem consegue ler"
+    ],
+    [
+      "Dados efêmeros",
+      "Reduzem persistência quando suportados"
+    ]
+  ],
+  "footer": "Controle acesso e não armazene segredos desnecessários.",
+  "layout": "layers"
+}

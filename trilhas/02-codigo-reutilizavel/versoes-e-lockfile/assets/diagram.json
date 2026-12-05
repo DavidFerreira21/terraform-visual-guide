@@ -1,0 +1,20 @@
+{
+  "title": "Versões e lockfile",
+  "subtitle": "Que versão é permitida e que versão foi selecionada?",
+  "nodes": [
+    [
+      "Constraint",
+      "Faixa permitida"
+    ],
+    [
+      "Lockfile",
+      "Versão selecionada e hashes"
+    ],
+    [
+      "Módulo remoto",
+      "Versão ou ref no source"
+    ]
+  ],
+  "footer": "Constraint permite. Lockfile confirma a escolha.",
+  "layout": "flow"
+}

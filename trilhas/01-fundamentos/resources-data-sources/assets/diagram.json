@@ -1,0 +1,20 @@
+{
+  "title": "Gerenciar ou consultar?",
+  "subtitle": "O Terraform tem posse desta coisa?",
+  "nodes": [
+    [
+      "Data source",
+      "Lê informação existente"
+    ],
+    [
+      "Resource",
+      "Gerencia o ciclo de vida"
+    ],
+    [
+      "Plan",
+      "Mostra leitura ou ação"
+    ]
+  ],
+  "footer": "Consultar um objeto não o inclui no ciclo de criação ou exclusão.",
+  "layout": "compare"
+}

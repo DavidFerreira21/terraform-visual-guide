@@ -1,0 +1,20 @@
+{
+  "title": "Prevent destroy",
+  "subtitle": "Onde a proteção contra destruição vale?",
+  "nodes": [
+    [
+      "Plan quer remover",
+      "Existe ação destrutiva"
+    ],
+    [
+      "Lifecycle presente",
+      "Terraform bloqueia"
+    ],
+    [
+      "Código removido",
+      "Proteção não existe mais"
+    ]
+  ],
+  "footer": "A proteção depende da declaração.",
+  "layout": "flow"
+}

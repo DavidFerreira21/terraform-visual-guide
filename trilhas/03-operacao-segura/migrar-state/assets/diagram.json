@@ -1,0 +1,24 @@
+{
+  "title": "State remoto",
+  "subtitle": "O que muda quando o state vai para o S3?",
+  "nodes": [
+    [
+      "State local",
+      "Guarda os endereços"
+    ],
+    [
+      "Migração",
+      "Copia o snapshot"
+    ],
+    [
+      "Backend S3",
+      "Mantém o vínculo"
+    ],
+    [
+      "Recurso real",
+      "Não muda de lugar"
+    ]
+  ],
+  "footer": "O backend guarda state, não os recursos.",
+  "layout": "flow"
+}

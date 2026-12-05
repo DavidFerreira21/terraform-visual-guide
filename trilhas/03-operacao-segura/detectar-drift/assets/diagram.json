@@ -1,0 +1,24 @@
+{
+  "title": "Drift",
+  "subtitle": "O que o plan mostra quando alguém muda a AWS?",
+  "nodes": [
+    [
+      "Código",
+      "Tag esperada"
+    ],
+    [
+      "AWS",
+      "Tag alterada por fora"
+    ],
+    [
+      "Plan",
+      "Mostra a diferença"
+    ],
+    [
+      "Decisão",
+      "Restaurar ou adotar"
+    ]
+  ],
+  "footer": "Detectar não é corrigir automaticamente.",
+  "layout": "flow"
+}

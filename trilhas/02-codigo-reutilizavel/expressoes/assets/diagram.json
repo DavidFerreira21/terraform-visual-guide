@@ -1,0 +1,20 @@
+{
+  "title": "Transformar dados com expressões",
+  "subtitle": "Como derivar outra forma dos dados?",
+  "nodes": [
+    [
+      "Entrada",
+      "Descrições dos ambientes"
+    ],
+    [
+      "Expressão",
+      "Selecionar e projetar"
+    ],
+    [
+      "Saída",
+      "Nomes e tags calculados"
+    ]
+  ],
+  "footer": "Transforme os dados antes de declarar recursos.",
+  "layout": "flow"
+}

@@ -1,0 +1,20 @@
+{
+  "title": "O que merece virar módulo?",
+  "subtitle": "Onde a responsabilidade do módulo começa e termina?",
+  "nodes": [
+    [
+      "Raiz direta",
+      "Pouca repetição"
+    ],
+    [
+      "Módulo coeso",
+      "Responsabilidade e padrões"
+    ],
+    [
+      "Caixa genérica",
+      "Flags demais, contrato frágil"
+    ]
+  ],
+  "footer": "Deixe o time escolher só o que precisa decidir.",
+  "layout": "compare"
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Substituição",
+  "subtitle": "O objeto antigo sai antes de o novo existir?",
+  "nodes": [
+    [
+      "Ordem padrão",
+      "Remover → criar"
+    ],
+    [
+      "Create before destroy",
+      "Criar → remover"
+    ],
+    [
+      "Aplicação real",
+      "Cheque nomes e capacidade"
+    ]
+  ],
+  "footer": "Ordem não garante continuidade sozinha.",
+  "layout": "compare"
+}

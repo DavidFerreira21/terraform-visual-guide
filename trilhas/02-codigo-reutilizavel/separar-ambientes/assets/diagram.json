@@ -1,0 +1,20 @@
+{
+  "title": "Separar ambientes",
+  "subtitle": "Como compartilhar código sem compartilhar state?",
+  "nodes": [
+    [
+      "Módulo comum",
+      "Mesma implementação"
+    ],
+    [
+      "Raiz dev",
+      "Inputs e state próprios"
+    ],
+    [
+      "Raiz prod",
+      "Inputs e state próprios"
+    ]
+  ],
+  "footer": "Reutilize código, não o state.",
+  "layout": "compare"
+}

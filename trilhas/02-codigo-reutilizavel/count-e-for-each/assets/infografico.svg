@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="590" viewBox="0 0 820 590" role="img" aria-labelledby="title desc">
+<title id="title">count ou for_each?</title><desc id="desc">O endereço usa posição ou identidade? Coleção: api, jobs, web. count: [0], [1], [2]. for_each: Chaves api, jobs, web. Índice é posição. Chave é identidade.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.3" markerHeight="4.3" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8c78c6"/></marker></defs>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<rect x="2" y="2" width="816" height="586" rx="26" fill="#fbfaff" stroke="#e4dbff" stroke-width="2"/>
+<rect x="24" y="23" width="772" height="153" rx="22" fill="#251a49" stroke="none" stroke-width="2"/>
+<rect x="46" y="42" width="236" height="30" rx="15" fill="#4f3a87" stroke="none" stroke-width="2"/>
+<text x="60" y="63" text-anchor="start" font-size="13" fill="#fff" font-weight="700">GUIA VISUAL  /  AULA 02.07</text>
+<path d="M731 43l16 9v18l-16-9z M750 54l16 9v18l-16-9z M750 76l16 9v17l-16-9z" fill="#ccb4ff"/>
+<text x="46" y="117" text-anchor="start" font-size="40" fill="#fff" font-weight="700">count ou for_each?</text>
+<text x="47" y="149" text-anchor="start" font-size="17" fill="#ded4fa" font-weight="400">O endereço usa posição ou identidade?</text>
+<rect x="34" y="218" width="242" height="237" rx="18" fill="#eee9ff" stroke="none" stroke-width="2"/>
+<rect x="51" y="237" width="42" height="42" rx="11" fill="#fff" stroke="none" stroke-width="2"/>
+<g transform="translate(60 246)" fill="none" stroke="#6d52ca" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 5h12v15H3z M6 9h6 M6 13h6 M6 17h4 M15 8h6v13h-5"/>
+</g>
+<text x="51" y="316" text-anchor="start" font-size="17" fill="#43329d" font-weight="700">Coleção</text>
+<text x="51" y="374" text-anchor="start" font-size="15" fill="#43329d" font-weight="400">api, jobs, web</text>
+<rect x="288" y="218" width="242" height="237" rx="18" fill="#e8f4ff" stroke="none" stroke-width="2"/>
+<rect x="305" y="237" width="42" height="42" rx="11" fill="#fff" stroke="none" stroke-width="2"/>
+<g transform="translate(314 246)" fill="none" stroke="#2280b5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="12" cy="12" r="8"/><path d="M8 12l3 3 5-6"/>
+</g>
+<text x="305" y="316" text-anchor="start" font-size="17" fill="#144371" font-weight="700">count</text>
+<text x="305" y="374" text-anchor="start" font-size="15" fill="#144371" font-weight="400">[0], [1], [2]</text>
+<rect x="542" y="218" width="242" height="237" rx="18" fill="#e8f7f2" stroke="none" stroke-width="2"/>
+<rect x="559" y="237" width="42" height="42" rx="11" fill="#fff" stroke="none" stroke-width="2"/>
+<g transform="translate(568 246)" fill="none" stroke="#297d76" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 7l8-4 8 4-8 4z M4 7v10l8 4 8-4V7 M12 11v10"/>
+</g>
+<text x="559" y="316" text-anchor="start" font-size="17" fill="#284f52" font-weight="700">for_each</text>
+<text x="559" y="374" text-anchor="start" font-size="15" fill="#284f52" font-weight="400">Chaves api, jobs, web</text>
+<rect x="34" y="490" width="752" height="72" rx="15" fill="#fff2cc" stroke="none" stroke-width="2"/>
+<text x="52" y="516" text-anchor="start" font-size="13" fill="#754600" font-weight="700">IDEIA-CHAVE</text>
+<text x="52" y="542" text-anchor="start" font-size="16" fill="#4b3300" font-weight="400">Índice é posição. Chave é identidade.</text>
+</g></svg>

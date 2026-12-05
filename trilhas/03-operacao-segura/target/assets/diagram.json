@@ -1,0 +1,24 @@
+{
+  "title": "Uso excepcional de target",
+  "subtitle": "Que parte do plano fica de fora com -target?",
+  "nodes": [
+    [
+      "Grafo completo",
+      "Todos os recursos"
+    ],
+    [
+      "Target",
+      "Alvo e dependências necessárias"
+    ],
+    [
+      "Fora do recorte",
+      "Outras mudanças podem ficar pendentes"
+    ],
+    [
+      "Plan completo",
+      "Retome a visão inteira"
+    ]
+  ],
+  "footer": "Um plano parcial não encerra a operação.",
+  "layout": "flow"
+}

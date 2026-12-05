@@ -1,0 +1,20 @@
+{
+  "title": "Ignore changes",
+  "subtitle": "Quando outro sistema pode gerir um atributo?",
+  "nodes": [
+    [
+      "Terraform",
+      "É dono do recurso"
+    ],
+    [
+      "Outro sistema",
+      "Altera uma tag acordada"
+    ],
+    [
+      "Ignore changes",
+      "Não corrige essa tag em updates"
+    ]
+  ],
+  "footer": "Ignore só um campo com dono e motivo claros.",
+  "layout": "compare"
+}

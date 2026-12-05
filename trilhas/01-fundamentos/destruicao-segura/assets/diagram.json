@@ -1,0 +1,24 @@
+{
+  "title": "Destruição segura",
+  "subtitle": "Como remover só o que você pretende?",
+  "nodes": [
+    [
+      "Conferir escopo",
+      "Conta, raiz e state"
+    ],
+    [
+      "Revisar plano",
+      "Endereços e efeitos"
+    ],
+    [
+      "Executar",
+      "Só o plano revisado"
+    ],
+    [
+      "Confirmar",
+      "State e recurso real"
+    ]
+  ],
+  "footer": "Destruir é uma mudança planejada, não uma forma de limpar arquivos.",
+  "layout": "flow"
+}

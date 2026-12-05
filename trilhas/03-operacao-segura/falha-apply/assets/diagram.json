@@ -1,0 +1,24 @@
+{
+  "title": "Falha parcial",
+  "subtitle": "O que já mudou se o apply falha no meio?",
+  "nodes": [
+    [
+      "Ação A",
+      "Conclui e é registrada"
+    ],
+    [
+      "Ação B",
+      "Falha de propósito"
+    ],
+    [
+      "Nova leitura",
+      "Confira state e ambiente"
+    ],
+    [
+      "Novo plan",
+      "Planeje o que falta"
+    ]
+  ],
+  "footer": "Nunca reaplique às cegas um plano antigo.",
+  "layout": "flow"
+}

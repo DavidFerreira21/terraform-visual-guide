@@ -1,0 +1,24 @@
+{
+  "title": "Do código ao apply",
+  "subtitle": "Onde cada comando entra?",
+  "nodes": [
+    [
+      "Init",
+      "Prepara dependências"
+    ],
+    [
+      "Fmt e validate",
+      "Formato e estrutura"
+    ],
+    [
+      "Plan",
+      "Mostra as mudanças"
+    ],
+    [
+      "Apply",
+      "Executa o aprovado"
+    ]
+  ],
+  "footer": "Revise a intenção materializada no plan antes de executar.",
+  "layout": "flow"
+}

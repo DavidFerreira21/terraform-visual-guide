@@ -1,0 +1,24 @@
+{
+  "title": "Funções: achar, escolher e testar",
+  "subtitle": "Como descobrir a função certa sem decorar?",
+  "nodes": [
+    [
+      "Problema",
+      "Nome e tags AWS"
+    ],
+    [
+      "Catálogo",
+      "Ache a categoria"
+    ],
+    [
+      "Console",
+      "Teste entradas e retorno"
+    ],
+    [
+      "Plan",
+      "Confirme o uso no HCL"
+    ]
+  ],
+  "footer": "Descubra a próxima função por conta própria.",
+  "layout": "flow"
+}

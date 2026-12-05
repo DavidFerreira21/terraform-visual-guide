@@ -1,0 +1,1 @@
+{"title":"Migração com cópia do state","subtitle":"Como ensaiar a troca sem escrever no original?","nodes":[["Linha de base","Terraform sem mudanças"],["Cópia isolada","State de sandbox intacto"],["Verificação no Tofu","Plan sem mudanças"],["Mudança pequena","Gravar na cópia"]],"footer":"Se houver diferença inesperada no plan, não aplique.","layout":"flow"}

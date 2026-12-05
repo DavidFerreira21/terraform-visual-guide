@@ -1,0 +1,20 @@
+{
+  "title": "Grafo de dependências",
+  "subtitle": "Qual coisa precisa existir primeiro?",
+  "nodes": [
+    [
+      "Bucket",
+      "Produz o identificador"
+    ],
+    [
+      "Referência",
+      "Conecta saída a entrada"
+    ],
+    [
+      "Versionamento",
+      "Depende do bucket"
+    ]
+  ],
+  "footer": "A ordem vem da referência, não da ordem dos blocos no arquivo.",
+  "layout": "flow"
+}

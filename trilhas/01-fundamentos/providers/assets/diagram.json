@@ -1,0 +1,20 @@
+{
+  "title": "Providers",
+  "subtitle": "Quem conversa com a AWS?",
+  "nodes": [
+    [
+      "Terraform CLI",
+      "Executa o fluxo"
+    ],
+    [
+      "Provider AWS",
+      "Traduz para APIs"
+    ],
+    [
+      "Credencial",
+      "Identidade e acesso"
+    ]
+  ],
+  "footer": "Requisito declara o plugin; configuração e credenciais definem seu uso.",
+  "layout": "flow"
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Outputs entre stacks",
+  "subtitle": "O consumidor precisa do state ou de um único dado?",
+  "nodes": [
+    [
+      "Produtor",
+      "Publica um valor não sensível"
+    ],
+    [
+      "Parâmetro SSM",
+      "Contrato com acesso próprio"
+    ],
+    [
+      "Consumidor",
+      "Lê só o valor"
+    ],
+    [
+      "State do produtor",
+      "Permanece separado"
+    ]
+  ],
+  "footer": "Publique a interface, não o snapshot.",
+  "layout": "layers"
+}

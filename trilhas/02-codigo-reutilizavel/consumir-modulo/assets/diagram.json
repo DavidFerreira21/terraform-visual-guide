@@ -1,0 +1,20 @@
+{
+  "title": "Consumir um módulo",
+  "subtitle": "Como reutilizar um módulo sem abrir a implementação?",
+  "nodes": [
+    [
+      "Raiz",
+      "Declara duas chamadas"
+    ],
+    [
+      "Módulo filho",
+      "Mesmo código reutilizado"
+    ],
+    [
+      "Outputs",
+      "Um resultado por chamada"
+    ]
+  ],
+  "footer": "Duas chamadas têm endereços próprios.",
+  "layout": "flow"
+}

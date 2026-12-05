@@ -1,0 +1,24 @@
+{
+  "title": "Fontes e precedência de variáveis",
+  "subtitle": "De onde vem o valor efetivo?",
+  "nodes": [
+    [
+      "Default",
+      "Azul se nada sobrescrever"
+    ],
+    [
+      "Ambiente",
+      "TF_VAR_ambiente"
+    ],
+    [
+      "Arquivos",
+      "terraform.tfvars"
+    ],
+    [
+      "CLI",
+      "-var vence neste exemplo"
+    ]
+  ],
+  "footer": "Quando a entrada compete, a precedência resolve.",
+  "layout": "flow"
+}

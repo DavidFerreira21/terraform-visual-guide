@@ -1,0 +1,20 @@
+{
+  "title": "Como ler HCL",
+  "subtitle": "Onde a intenção aparece no código?",
+  "nodes": [
+    [
+      "Bloco",
+      "Tipo, rótulos e chaves"
+    ],
+    [
+      "Argumento",
+      "Nome = expressão"
+    ],
+    [
+      "Referência",
+      "Valor de outro objeto"
+    ]
+  ],
+  "footer": "Um bloco organiza a declaração; expressões dizem de onde vêm os valores.",
+  "layout": "layers"
+}

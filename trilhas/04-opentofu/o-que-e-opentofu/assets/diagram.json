@@ -1,0 +1,1 @@
+{"title":"O que é OpenTofu?","subtitle":"O que continua igual depois do fork?","nodes":[["Origem comum","HCL, providers e state"],["Terraform","CLI e lançamentos próprios"],["OpenTofu","Fork com evolução independente"]],"footer":"Semelhança ajuda; compatibilidade se testa por versão.","layout":"compare"}

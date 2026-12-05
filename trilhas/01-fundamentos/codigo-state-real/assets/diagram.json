@@ -1,0 +1,20 @@
+{
+  "title": "Código, state e real",
+  "subtitle": "Por que existem três representações?",
+  "nodes": [
+    [
+      "Código",
+      "Intenção e endereço"
+    ],
+    [
+      "State",
+      "Vínculo e dados conhecidos"
+    ],
+    [
+      "AWS",
+      "O recurso que existe"
+    ]
+  ],
+  "footer": "O state liga endereço e identidade, mas não substitui a infraestrutura.",
+  "layout": "flow"
+}

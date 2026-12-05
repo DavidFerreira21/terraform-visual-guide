@@ -1,0 +1,20 @@
+{
+  "title": "Locals e outputs",
+  "subtitle": "O valor fica dentro ou sai do módulo?",
+  "nodes": [
+    [
+      "Inputs",
+      "Projeto e ambiente"
+    ],
+    [
+      "Locals",
+      "Nome calculado internamente"
+    ],
+    [
+      "Output",
+      "Contrato para o consumidor"
+    ]
+  ],
+  "footer": "Local é cálculo; output é interface.",
+  "layout": "compare"
+}
