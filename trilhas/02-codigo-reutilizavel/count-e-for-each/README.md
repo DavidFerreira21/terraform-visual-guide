@@ -2,7 +2,7 @@
 
 [← Aula anterior](../funcoes/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.07](lab/README.md) · [Próxima aula →](../blocos-dynamic/README.md)
 
-![Infográfico: O endereço usa posição ou identidade?](assets/infografico.svg)
+![Infográfico: O endereço usa posição ou identidade?](assets/infografico.webp)
 
 ## O endereço usa posição ou identidade?
 

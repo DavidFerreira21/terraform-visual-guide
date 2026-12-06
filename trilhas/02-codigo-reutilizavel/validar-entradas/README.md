@@ -2,7 +2,7 @@
 
 [← Aula anterior](../tipos-e-defaults/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.03](lab/README.md) · [Próxima aula →](../locals-e-outputs/README.md)
 
-![Infográfico: Qual valor pode atravessar o contrato?](assets/infografico.svg)
+![Infográfico: Qual valor pode atravessar o contrato?](assets/infografico.webp)
 
 ## Qual valor pode atravessar o contrato?
 

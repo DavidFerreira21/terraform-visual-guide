@@ -2,7 +2,7 @@
 
 [← Aula anterior](../validar-entradas/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.04](lab/README.md) · [Próxima aula →](../expressoes/README.md)
 
-![Infográfico: O valor fica dentro ou sai do módulo?](assets/infografico.svg)
+![Infográfico: O valor fica dentro ou sai do módulo?](assets/infografico.webp)
 
 ## O valor fica dentro ou sai do módulo?
 

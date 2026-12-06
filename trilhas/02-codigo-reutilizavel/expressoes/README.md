@@ -2,7 +2,7 @@
 
 [← Aula anterior](../locals-e-outputs/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.05](lab/README.md) · [Próxima aula →](../funcoes/README.md)
 
-![Infográfico: Como derivar outra forma dos dados?](assets/infografico.svg)
+![Infográfico: Como derivar outra forma dos dados?](assets/infografico.webp)
 
 ## Como derivar outra forma dos dados?
 

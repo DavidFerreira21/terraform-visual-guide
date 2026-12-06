@@ -2,7 +2,7 @@
 
 [← Aula anterior](../count-e-for-each/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.08](lab/README.md) · [Próxima aula →](../consumir-modulo/README.md)
 
-![Infográfico: Como gerar vários blocos dentro de um recurso?](assets/infografico.svg)
+![Infográfico: Como gerar vários blocos dentro de um recurso?](assets/infografico.webp)
 
 ## Como gerar vários blocos dentro de um recurso?
 

@@ -2,7 +2,7 @@
 
 [← Aula anterior](../criar-modulo/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.12](lab/README.md) · [Próxima aula →](../providers-aliases/README.md)
 
-![Infográfico: Como conectar módulos sem consultas duplicadas?](assets/infografico.svg)
+![Infográfico: Como conectar módulos sem consultas duplicadas?](assets/infografico.webp)
 
 ## Como conectar módulos sem consultas duplicadas?
 

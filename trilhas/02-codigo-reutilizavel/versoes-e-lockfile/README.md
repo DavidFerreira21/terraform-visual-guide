@@ -2,7 +2,7 @@
 
 [← Aula anterior](../providers-aliases/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.14](lab/README.md) · [Próxima aula →](../separar-ambientes/README.md)
 
-![Infográfico: Que versão é permitida e que versão foi selecionada?](assets/infografico.svg)
+![Infográfico: Que versão é permitida e que versão foi selecionada?](assets/infografico.webp)
 
 ## Que versão é permitida e que versão foi selecionada?
 

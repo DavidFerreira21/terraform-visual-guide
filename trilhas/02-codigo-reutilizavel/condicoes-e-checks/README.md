@@ -2,7 +2,7 @@
 
 [← Aula anterior](../separar-ambientes/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.16](lab/README.md) · [Próxima aula →](../terraform-test/README.md)
 
-![Infográfico: O que bloqueia e o que apenas alerta?](assets/infografico.svg)
+![Infográfico: O que bloqueia e o que apenas alerta?](assets/infografico.webp)
 
 ## O que bloqueia e o que apenas alerta?
 
