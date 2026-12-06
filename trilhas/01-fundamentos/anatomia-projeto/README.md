@@ -6,7 +6,7 @@
 
 ## 🎨 Infográfico
 
-![Anatomia de um projeto Terraform](assets/infografico.webp)
+<img src="assets/infografico.webp" alt="Anatomia de um projeto Terraform" width="85%">
 
 ## 📖 Aula teórica
 

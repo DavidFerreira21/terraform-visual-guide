@@ -2,7 +2,7 @@
 
 [← Anterior](../migracao-segura/README.md) · [↑ Camada 04](../README.md) · [🧪 Lab 04.03](lab/README.md) · [Próxima →](../sources-e-avaliacao-antecipada/README.md)
 
-![O OpenTofu cifra os artefatos antes de gravar em disco ou no backend](assets/infografico.webp)
+<img src="assets/infografico.webp" alt="O OpenTofu cifra os artefatos antes de gravar em disco ou no backend" width="85%">
 
 **Objetivo:** distinguir o que a criptografia nativa protege, por que o plan também merece atenção e como migrar um state existente sem perder a capacidade de lê-lo.
 

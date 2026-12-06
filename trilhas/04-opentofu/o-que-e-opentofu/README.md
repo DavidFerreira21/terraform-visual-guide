@@ -2,7 +2,7 @@
 
 [↑ Camada 04](../README.md) · [🧪 Lab 04.01](lab/README.md) · [Próxima: migração →](../migracao-segura/README.md)
 
-![Origem comum e caminhos distintos de Terraform e OpenTofu](assets/infografico.webp)
+<img src="assets/infografico.webp" alt="Origem comum e caminhos distintos de Terraform e OpenTofu" width="85%">
 
 **Objetivo:** reconhecer o que se reaproveita ao trocar o executor e o que precisa ser validado novamente.
 

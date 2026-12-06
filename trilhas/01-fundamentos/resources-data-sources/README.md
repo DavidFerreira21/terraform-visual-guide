@@ -6,7 +6,7 @@
 
 ## 🎨 Infográfico
 
-![Resources vs. data sources](assets/infografico.webp)
+<img src="assets/infografico.webp" alt="Resources vs. data sources" width="85%">
 
 ## 📖 Aula teórica
 

@@ -2,7 +2,7 @@
 
 [Camada 02](../README.md) · [🧪 Lab 02.01](lab/README.md) · [Próxima aula →](../tipos-e-defaults/README.md)
 
-![Infográfico: De onde vem o valor efetivo?](assets/infografico.webp)
+<img src="assets/infografico.webp" alt="Infográfico: De onde vem o valor efetivo?" width="85%">
 
 ## De onde vem o valor efetivo?
 

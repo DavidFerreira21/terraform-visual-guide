@@ -6,7 +6,7 @@
 
 ## 🎨 Infográfico
 
-![Providers e autenticação AWS](assets/infografico.webp)
+<img src="assets/infografico.webp" alt="Providers e autenticação AWS" width="85%">
 
 ## 📖 Aula teórica
 

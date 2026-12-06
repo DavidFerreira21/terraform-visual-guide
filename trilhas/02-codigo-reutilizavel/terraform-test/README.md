@@ -2,7 +2,7 @@
 
 [← Aula anterior](../condicoes-e-checks/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.17](lab/README.md)
 
-![Infográfico: Como provar comportamento sem publicar infraestrutura?](assets/infografico.webp)
+<img src="assets/infografico.webp" alt="Infográfico: Como provar comportamento sem publicar infraestrutura?" width="85%">
 
 ## Como provar comportamento sem publicar infraestrutura?
 

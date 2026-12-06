@@ -2,7 +2,7 @@
 
 [← Aula anterior](../blocos-dynamic/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.09](lab/README.md) · [Próxima aula →](../contrato-do-modulo/README.md)
 
-![Infográfico: Como reutilizar um módulo sem abrir a implementação?](assets/infografico.webp)
+<img src="assets/infografico.webp" alt="Infográfico: Como reutilizar um módulo sem abrir a implementação?" width="85%">
 
 ## Como reutilizar um módulo sem abrir a implementação?
 

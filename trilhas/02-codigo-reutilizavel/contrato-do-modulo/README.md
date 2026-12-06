@@ -2,7 +2,7 @@
 
 [← Aula anterior](../consumir-modulo/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.10](lab/README.md) · [Próxima aula →](../criar-modulo/README.md)
 
-![Infográfico: Onde a responsabilidade do módulo começa e termina?](assets/infografico.webp)
+<img src="assets/infografico.webp" alt="Infográfico: Onde a responsabilidade do módulo começa e termina?" width="85%">
 
 ## Onde a responsabilidade do módulo começa e termina?
 

@@ -4,7 +4,7 @@
 
 > **Objetivo:** Migrar um state local para um backend S3 e demonstrar que o próximo plan não recria o recurso.
 
-![O que muda quando o state vai para o S3?](assets/infografico.webp)
+<img src="assets/infografico.webp" alt="O que muda quando o state vai para o S3?" width="85%">
 
 ## 🎯 O problema
 

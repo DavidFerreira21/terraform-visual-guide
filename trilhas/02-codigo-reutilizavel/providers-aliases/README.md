@@ -2,7 +2,7 @@
 
 [← Aula anterior](../compor-modulos/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.13](lab/README.md) · [Próxima aula →](../versoes-e-lockfile/README.md)
 
-![Infográfico: Qual região recebe cada módulo?](assets/infografico.webp)
+<img src="assets/infografico.webp" alt="Infográfico: Qual região recebe cada módulo?" width="85%">
 
 ## Qual região recebe cada módulo?
 

@@ -6,7 +6,7 @@
 
 ## 🎨 Infográfico
 
-![O que o Terraform só sabe depois do apply?](assets/infografico.webp)
+<img src="assets/infografico.webp" alt="O que o Terraform só sabe depois do apply?" width="85%">
 
 ## 📖 Aula teórica
 

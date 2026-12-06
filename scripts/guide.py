@@ -176,7 +176,9 @@ def check():
     for p in ROOT.rglob("*.md"):
         if any(part.startswith(".") for part in p.relative_to(ROOT).parts): continue
         body=re.sub(r"(?ms)^ *```.*?^ *```[^\n]*","",p.read_text())
-        for href in re.findall(r"!?\[[^\]\n]+\]\(([^ )\n]+)\)",body):
+        hrefs = re.findall(r"!?\[[^\]\n]+\]\(([^ )\n]+)\)",body)
+        hrefs += re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', body, re.I)
+        for href in hrefs:
             url=urlsplit(href)
             if url.scheme or url.netloc or not url.path or url.path.startswith("/"): continue
             links+=1
