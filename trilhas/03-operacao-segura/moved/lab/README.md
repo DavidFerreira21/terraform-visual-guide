@@ -2,21 +2,40 @@
 
 [⌂ Início](../../../../README.md) · [Camada 03](../../README.md) · [Voltar à aula](../README.md) · [← Anterior](../../importar/lab/README.md) · [Próxima →](../../substituicao/lab/README.md)
 
-## Objetivo e hipótese
+## O que você vai comprovar
 
-Renomeie o surrogate local de `lab` para `renamed`, preservando o ID. Antes de começar, escreva o que você espera observar e como distinguir um resultado seguro de uma conclusão incompleta.
+Renomear um recurso no código muda o endereço pelo qual o Terraform o conhece. Você vai comparar duas propostas: uma que remove e recria o recurso e outra que apenas muda seu endereço, preservando o mesmo ID.
 
-## Pré-requisitos e custo
+**Pré-requisitos e custo:** Terraform 1.11+ e uma cópia descartável de `trilhas/03-operacao-segura/moved/lab`, onde fica o [main.tf](main.tf). O recurso embutido `terraform_data` representa o objeto do exercício sem criar nada na AWS.
 
-Terraform 1.11+ em um diretório descartável, Bash/POSIX e nenhum acesso AWS. O fixture usa somente `terraform_data` como modelo de um recurso. **Custo AWS: nenhum.**
+## 1 · Crie o recurso e anote o ID
 
-## Preparar e executar
+```bash
+terraform init
+terraform plan
+```
 
-Use uma cópia isolada deste diretório `lab`. Guarde relatórios e state temporários fora do Git. Leia o HCL fornecido; ele prepara o cenário, mas não antecipa o experimento. Faça o desafio nesta pasta, não na raiz do repositório.
+Espere uma única criação de `terraform_data.lab`. Rode `terraform apply`, revise a proposta novamente e confirme apenas se ela continuar igual. Depois:
 
-1. Inicialize e revise/aplique um plano para `terraform_data.lab`. Anote o ID com `terraform state show terraform_data.lab`.
-2. Em `main.tf`, renomeie o rótulo `lab` para `renamed`, sem mudar o input, e rode `terraform plan`. Não aplique.
-3. Acrescente ao final:
+```bash
+terraform state show terraform_data.lab
+```
+
+Anote o valor de `id`. O endereço tem o tipo e o rótulo do bloco; o ID identifica o objeto registrado no state.
+
+## 2 · Renomeie e veja o que daria errado
+
+Em `main.tf`, troque apenas o rótulo `"lab"` por `"renamed"`. Mantenha o `input` e rode:
+
+```bash
+terraform plan
+```
+
+Espere o plano propor remover `terraform_data.lab` e criar `terraform_data.renamed`. **Não aplique esse plano.**
+
+## 3 · Declare o endereço antigo e o novo
+
+Acrescente ao final de `main.tf`:
 
 ```hcl
 moved {
@@ -25,11 +44,19 @@ moved {
 }
 ```
 
-4. Rode `terraform plan -out=move.tfplan`. Confirme que o plan apresenta o movimento sem criação ou destruição, aplique esse plano e compare `terraform state show terraform_data.renamed` com o ID anterior.
+```bash
+terraform plan -out=move.tfplan
+terraform show move.tfplan
+```
 
-## Resultado esperado
+Prossiga só se aparecer o movimento de `terraform_data.lab` para `terraform_data.renamed` com **0 a adicionar, 0 a alterar e 0 a destruir**. Então aplique a proposta já revisada e consulte o novo endereço:
 
-Antes do moved, há criação e remoção propostas. Com o moved, o mesmo ID migra ao novo endereço sem recriação.
+```bash
+terraform apply move.tfplan
+terraform state show terraform_data.renamed
+```
+
+O comando de apply do plano salvo não pede uma nova confirmação. Compare o ID mostrado com o primeiro: ele deve ser o mesmo. Se o plano ainda propor criação ou destruição, pare e confira os dois endereços do bloco `moved`.
 
 ## Diagnóstico e reflexão
 
@@ -41,6 +68,6 @@ Antes do moved, há criação e remoção propostas. Com o moved, o mesmo ID mig
 
 - Compare a hipótese com o resultado observado e explique a diferença, se houver.
 - Registre a evidência usando apenas endereços, símbolos de plan ou valores fictícios.
-- Execute um plano de destruição apenas para o surrogate local. Apague os arquivos temporários depois.
+- Rode `terraform plan -destroy`. Se a única remoção for `terraform_data.renamed`, rode `terraform destroy` e confirme só se a proposta for a mesma. Depois descarte a cópia do lab.
 
 [Documentação oficial do Terraform](https://developer.hashicorp.com/terraform/language/modules/develop/refactoring)

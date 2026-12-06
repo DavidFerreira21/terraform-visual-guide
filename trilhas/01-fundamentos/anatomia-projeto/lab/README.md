@@ -8,12 +8,37 @@ Mude apenas a organização física dos arquivos. O plan deve continuar sem muda
 
 **Ambiente:** Terraform, sem conta AWS ou custo. Trabalhe em cópia desta pasta; usa somente `terraform_data`.
 
-## Experimento
+## 1 · Crie o ponto de partida
 
-1. Rode `terraform init`, `terraform plan` e, após revisar a única criação de teste, `terraform apply`.
-2. Antes de editar, identifique em [main.tf](main.tf) o bloco de requisitos, a variável, o recurso e o output.
-3. Mova o bloco `terraform` para `versions.tf`, a variável para `variables.tf` e o output para `outputs.tf`. Remova os blocos movidos do arquivo original. Não altere nomes nem valores.
-4. Rode `terraform fmt`, `terraform validate` e `terraform plan`. Como contraprova, renomeie **só o arquivo** `outputs.tf` para `saidas.tf` e repita o plan.
+Abra no terminal a cópia da pasta `trilhas/01-fundamentos/anatomia-projeto/lab`, onde está o [main.tf](main.tf). Este lab começa do zero; não copie o state do exercício anterior.
+
+```bash
+terraform init
+terraform plan
+```
+
+Confirme que o plano só cria `terraform_data.projeto`. Rode `terraform apply` e confirme apenas se a proposta continuar igual. Rode `terraform output nome`: espere `"aula-anatomia"`.
+
+## 2 · Separe os blocos sem mudar os valores
+
+Mova os blocos inteiros (da primeira linha até a chave de fechamento) para estes arquivos, todos **na mesma pasta**:
+
+| Bloco no `main.tf` | Novo arquivo |
+| --- | --- |
+| `terraform` | `versions.tf` |
+| `variable "nome"` | `variables.tf` |
+| `output "nome"` | `outputs.tf` |
+
+Não duplique os blocos. Deixe `resource "terraform_data" "projeto"` no `main.tf`, sem editar rótulos ou valores.
+
+```bash
+terraform fmt
+terraform validate
+terraform plan
+terraform output nome
+```
+
+Espere `No changes` e o mesmo valor do output. Renomeie **só o arquivo** `outputs.tf` para `saidas.tf` e rode outro `terraform plan`. Nada deve mudar: nessa pasta o Terraform lê os arquivos `.tf` juntos, não pelo nome.
 
 ## Evidência e diagnóstico
 

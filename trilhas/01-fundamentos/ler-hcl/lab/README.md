@@ -8,12 +8,24 @@ Faça o ambiente mudar tanto em um nome calculado quanto na tag do exemplo. Não
 
 **Ambiente:** Terraform local; nenhuma chamada à AWS ou custo. Cópia nova desta pasta.
 
-## Experimento
+## 1 · Faça uma previsão e confira
 
-1. Leia [main.tf](main.tf) e marque o tipo do bloco, seus rótulos e dois argumentos. Anote o valor que o plan deve gerar para `nome`.
-2. Rode `terraform init`, `terraform fmt`, `terraform validate` e `terraform plan`. Confira o objeto em `input`.
-3. Altere o default de `ambiente` para `sandbox` e mude o argumento `nome` para produzir `tvg-sandbox-logs` **lendo a variável**, sem escrever o nome final fixo.
-4. Rode novo plan. Como contraprova, coloque aspas ao redor de `var.ambiente` em `tags` e veja a diferença; reverta essa edição.
+Abra no terminal a cópia de `trilhas/01-fundamentos/ler-hcl/lab`. No [main.tf](main.tf), localize o bloco `resource`, seus rótulos (`terraform_data` e `hcl`) e o argumento `input`. Antes de rodar o plan, tente prever o valor de `nome`.
+
+```bash
+terraform init
+terraform fmt
+terraform validate
+terraform plan
+```
+
+Dentro de `input`, espere `nome = "tvg-dev"` e `Environment = "dev"`. Essa é só a proposta. Não rode apply.
+
+## 2 · Mude a entrada, não fixe o resultado
+
+Troque o valor padrão (`default`) de `ambiente` para `"sandbox"`. Na expressão de `nome`, mantenha a referência `${var.ambiente}` e acrescente o sufixo `-logs` depois da chave. Rode `terraform plan` e procure `tvg-sandbox-logs` e a tag `Environment = "sandbox"`.
+
+Agora, só dentro de `tags`, troque `Environment = var.ambiente` por `Environment = "var.ambiente"`. Rode o plan. A tag passa a conter o texto literal `var.ambiente`; o nome calculado não muda. Desfaça as aspas ao terminar.
 
 ## Evidência e diagnóstico
 

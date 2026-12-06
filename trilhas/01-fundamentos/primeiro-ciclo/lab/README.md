@@ -8,13 +8,43 @@ Crie um único bucket S3 **vazio**, com versionamento e bloqueio de acesso públ
 
 **Ambiente e custo:** conta AWS de sandbox autorizada, região `us-east-1`, Terraform, AWS CLI e permissões S3 compatíveis. Bucket sem objetos evita armazenamento de dados, mas APIs podem gerar cobrança. Não envie arquivos. Use uma cópia nova de [main.tf](main.tf); aulas 01.10 e 01.11 reutilizam esta mesma cópia e seu state se você seguir direto.
 
-## Experimento
+## 1 · Confirme a conta e a pasta
 
-1. Selecione o perfil de sandbox em `AWS_PROFILE`, defina `TF_VAR_sandbox_account_id` e confira `aws sts get-caller-identity --profile "$AWS_PROFILE"`. Pare se a conta estiver errada.
-2. Personalize apenas a tag `Project` ou acrescente `Environment = "sandbox"`. Preserve todos os bloqueios de acesso público.
-3. Rode `terraform init`, `terraform fmt` e `terraform validate`.
-4. Rode `terraform plan -out=lab.tfplan` e `terraform show lab.tfplan`. Prossiga somente se tiver **3 a adicionar, 0 a alterar, 0 a destruir**: bucket, configuração de versionamento e bloqueio de acesso público.
-5. Rode `terraform apply lab.tfplan`. Esse comando não pede confirmação. Depois rode `terraform output -raw bucket_nome` e use o valor para verificar a configuração com `aws s3api get-bucket-versioning --bucket "<nome-do-bucket>" --region us-east-1`. Rode um segundo `terraform plan`.
+Siga o [guia de ambiente AWS](../../../../docs/ambiente-aws.md) para escolher `AWS_PROFILE`. Defina `TF_VAR_sandbox_account_id` com os 12 dígitos da conta de sandbox que você já conferiu no console. No Bash, a sintaxe é `export TF_VAR_sandbox_account_id="ID_DA_SANDBOX"`; no PowerShell, `$env:TF_VAR_sandbox_account_id = "ID_DA_SANDBOX"`. Substitua o texto de exemplo.
+
+```bash
+aws sts get-caller-identity
+```
+
+Compare o campo `Account` com a conta esperada. Se não bater, pare. Abra no terminal a cópia de `trilhas/01-fundamentos/primeiro-ciclo/lab` e anote onde ela está. No `main.tf`, personalize apenas a tag `Project` ou acrescente `Environment = "sandbox"`. Preserve os bloqueios de acesso público.
+
+## 2 · Revise a proposta antes de aplicar
+
+```bash
+terraform init
+terraform fmt
+terraform validate
+terraform plan -out=lab.tfplan
+terraform show lab.tfplan
+```
+
+Prossiga só se o plano tiver **3 a adicionar, 0 a alterar, 0 a destruir** e os endereços forem `aws_s3_bucket.aula`, `aws_s3_bucket_versioning.aula` e `aws_s3_bucket_public_access_block.aula`. Confira também os quatro bloqueios de acesso público com valor `true`.
+
+## 3 · Aplique e observe
+
+```bash
+terraform apply lab.tfplan
+terraform output -raw bucket_nome
+```
+
+O apply do plano salvo **não pede outra confirmação**. Copie o nome retornado, substitua `NOME_DO_BUCKET` abaixo e compare as duas evidências:
+
+```bash
+aws s3api get-bucket-versioning --bucket "NOME_DO_BUCKET" --region us-east-1
+terraform plan
+```
+
+Espere `Status: Enabled` no S3 e `No changes` no Terraform. Não envie arquivos ao bucket. Os labs 01.08 e 01.09 são locais e usam outras pastas; os labs 01.10 e 01.11 voltam a **esta** pasta.
 
 ## Evidência e diagnóstico
 
