@@ -12,6 +12,10 @@ Uma trilha prática e visual em português, com **AWS** como referência e uma c
 
 ![Mapa das quatro camadas do Terraform Visual Guide](assets/capa.svg)
 
+## É seu primeiro contato com Terraform?
+
+Comece pela [aula 01.01: o que é infraestrutura como código?](trilhas/01-fundamentos/infraestrutura-como-codigo/README.md). Você não precisa de conta AWS para os [primeiros exercícios](docs/primeiros-passos.md). Siga as aulas na ordem se estiver aprendendo do zero.
+
 ## 🧭 Escolha sua camada
 
 | Camada | O que você vai aprender | Aulas |

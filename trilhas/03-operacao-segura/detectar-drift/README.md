@@ -10,6 +10,8 @@
 
 Uma intervenção em console pode resolver uma urgência sem atualizar o repositório. No próximo plan, a discrepância precisa ser interpretada: a intenção antiga continua correta ou o código deveria acompanhar o que mudou?
 
+**Drift** é quando o que existe diverge do que você declarou, por exemplo após alguém alterar uma tag direto no console. **Refresh** é a consulta que atualiza a visão do Terraform para comparar essas duas situações. Uma mudança deliberada de HCL, por si só, não é uma alteração externa.
+
 ## ⚙️ Como funciona
 
 Com refresh padrão, o Terraform consulta objetos do state antes de calcular ações. Compare o valor encontrado, a configuração desejada e as ações propostas. Um drift detectado nem sempre pede intervenção imediata; outras ferramentas podem ser donas daquele atributo.

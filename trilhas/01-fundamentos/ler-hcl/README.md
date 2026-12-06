@@ -10,9 +10,11 @@
 
 ## 📖 Aula teórica
 
+**HCL** significa *HashiCorp Configuration Language*. É a sintaxe em que você escreve os arquivos `.tf`. Antes de ler um exemplo completo, procure três coisas: o **bloco** (grupo de configuração), o **argumento** (nome seguido de `=`) e a **expressão** (o valor ou cálculo à direita do `=`). Em `nome = "logs"`, o nome é `nome` e a expressão é o texto `"logs"`.
+
 ## Leia de fora para dentro
 
-Um bloco tem um tipo e, dependendo dele, rótulos. Dentro, argumentos associam um nome a uma expressão e blocos aninhados acrescentam estrutura. O schema do tipo do recurso dita quais nomes são válidos. Uma atribuição com `=` e um bloco com `{}` sem `=` não são intercambiáveis.
+Um bloco tem um tipo e, dependendo dele, rótulos. Dentro, argumentos associam um nome a uma expressão e blocos aninhados acrescentam estrutura. O *schema* do recurso é o conjunto de campos e tipos que o provider aceita para aquele recurso. Uma atribuição com `=` e um bloco com `{}` sem `=` não são intercambiáveis.
 
 ```hcl
 resource "aws_s3_bucket" "app" {

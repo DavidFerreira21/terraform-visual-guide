@@ -10,6 +10,8 @@
 
 Dois processos que partem do mesmo snapshot podem tentar atualizar as mesmas referências. O lock coordena as operações que precisam dele naquele state; não impede mudanças pela API da AWS nem coordena chaves diferentes.
 
+Pense no **lock de state** como uma reserva temporária: A avisa que está usando aquele state e B precisa esperar. Não é o [lockfile de versões](../../02-codigo-reutilizavel/versoes-e-lockfile/README.md), que registra quais pacotes instalar. Um lock **órfão** é o que ficou para trás depois que a execução terminou de forma anormal; confirme que não há processo ativo antes de considerar qualquer desbloqueio.
+
 ## ⚙️ Como funciona
 
 No backend S3 com `use_lockfile=true`, o Terraform usa um objeto de lock associado àquela chave. Uma operação concorrente pode falhar imediatamente ou aguardar quando você passa `-lock-timeout`. Nunca use `-lock=false` para contornar outro processo nem `force-unlock` sem confirmar que o lock é realmente órfão.

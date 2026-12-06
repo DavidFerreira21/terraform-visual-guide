@@ -8,6 +8,8 @@
 
 O nome de origem do provider identifica um plugin, como hashicorp/aws. Uma configuração informa como esse plugin opera. A raiz pode ter uma configuração padrão e outras com alias. O módulo filho declara o plugin de que precisa, e a raiz indica qual configuração ele recebe.
 
+Um **alias** é um apelido para uma segunda configuração do mesmo plugin, não uma segunda instalação. Por exemplo, no bloco `provider "aws"` com `alias = "oeste"`, a raiz passa a poder referenciá-lo como `aws.oeste`. O mapa `providers` na chamada liga o nome que o filho espera à configuração que a raiz escolheu.
+
 ## Leia o desenho
 
 - **Configuração padrão**: AWS em us-east-1.

@@ -14,6 +14,10 @@
 
 Um literal como `"sandbox"` é conhecido. `null` indica ausência de valor naquele ponto da expressão; o efeito em um argumento depende do schema e dos defaults. Já `(known after apply)` significa que a expressão **pode** produzir um valor, mas o leitor do plano ainda não consegue saber qual será. Um identificador gerado ao criar algo na AWS é o exemplo típico.
 
+Comece sem repetição: se você declara um recurso que recebe seu identificador da API, o Terraform pode planejar a criação antes de saber o ID. Já um campo escrito como `null` não está esperando resposta da API; a configuração não forneceu um valor.
+
+**Avançando um passo:** abaixo, `for_each` pede uma instância por chave; `primario` é o nome fixo da instância. `each.value` lê o valor ligado a essa chave. A [aula de count e for_each](../../02-codigo-reutilizavel/count-e-for-each/README.md) aprofunda essa escolha.
+
 ```hcl
 resource "terraform_data" "consumidor" {
   for_each = { primario = terraform_data.origem.id }

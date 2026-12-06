@@ -31,6 +31,10 @@ provider "aws" {
 
 `required_providers` diz qual plugin instalar. O bloco `provider` configura seu uso. Uma credencial válida identifica o operador; o IAM e as políticas determinam o que ele pode fazer. Autenticação bem-sucedida não implica acesso para criar um bucket.
 
+Leia `hashicorp/aws` como a origem do plugin no **Registry**, o catálogo de dependências. `version` restringe quais versões desse plugin podem ser instaladas; não escolhe a região nem a conta. Na [aula de versões e lockfile](../../02-codigo-reutilizavel/versoes-e-lockfile/README.md), você vai ver de onde vem a versão efetivamente escolhida.
+
+**Autenticar** responde “quem está pedindo?”; **autorizar** responde “essa identidade pode fazer isso?”. O IAM é o serviço que controla identidades e permissões na AWS.
+
 ## Configure acesso sem gravar segredo no código
 
 Use um perfil de sandbox com credencial de sessão já configurada (por exemplo, IAM Identity Center). Confira `aws sts get-caller-identity` e o ID da conta antes de sair de leitura. O provider pode recusar contas inesperadas com `allowed_account_ids`. Não copie chaves, tokens nem arquivos de credenciais para o Git ou state.

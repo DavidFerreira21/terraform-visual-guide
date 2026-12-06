@@ -8,6 +8,8 @@
 
 Um bloco `dynamic` transforma uma coleção em blocos filhos que o schema do provider já aceita. Por exemplo, dois IDs de regra geram dois blocos `rule` dentro de uma só configuração de lifecycle S3. Não são dois recursos com endereços independentes.
 
+Leia um `dynamic` em três partes: o rótulo é o nome do bloco a gerar, `for_each` fornece os itens e `content` descreve o bloco para cada item. Em `dynamic "rule"`, `rule.key` e `rule.value` permitem usar a chave e o valor daquele item. Diferente do `for_each` no próprio recurso, aqui ainda existe **uma** configuração S3.
+
 ## Leia o desenho
 
 - **Coleção**: Dois IDs de regra.

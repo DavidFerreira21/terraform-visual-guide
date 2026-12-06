@@ -6,6 +6,8 @@
 
 **Objetivo:** distinguir o que a criptografia nativa protege, por que o plan também merece atenção e como migrar um state existente sem perder a capacidade de lê-lo.
 
+Na aula de [proteção do state](../../03-operacao-segura/proteger-state/README.md) você viu que o terminal pode ocultar um valor ainda presente no arquivo. **Cifrar** muda o conteúdo do arquivo para que, sem a chave, ele não possa ser lido. O aluno vai comparar o mesmo arquivo antes e depois de configurar a proteção.
+
 ## Onde acontece a proteção
 
 No S3 com criptografia do lado do servidor (SSE), é o serviço que recebe os dados e os cifra em repouso. Na criptografia nativa do OpenTofu, o motor cifra o conteúdo **antes** da gravação em disco ou do envio ao backend. As duas proteções podem coexistir. Quem consegue ler o objeto no bucket não necessariamente consegue interpretar o conteúdo cifrado pelo OpenTofu. Isso depende também do acesso às chaves.

@@ -12,6 +12,12 @@
 
 ## Três coisas com papéis diferentes
 
+| Pergunta | Onde olhar |
+| --- | --- |
+| O que eu quero? | O código HCL, por exemplo um bloco de bucket. |
+| Qual objeto corresponde a esse bloco? | O state, que guarda o endereço e o ID. |
+| O que existe agora? | A AWS; alguém pode ter alterado o objeto por fora. |
+
 O código declara o que deveria existir. A API do provider informa o que existe agora. O state mantém vínculos e atributos dos objetos gerenciados, inclusive o ID remoto que não cabe prever pelo rótulo HCL. Ele não é uma instrução para mudar a infraestrutura nem deve ser editado manualmente em um fluxo normal.
 
 Em `aws_s3_bucket.aula`, `aula` é o rótulo da configuração. O state associa esse endereço ao nome efetivo retornado em `aws_s3_bucket.aula.id`. A API S3 recebe o nome real, não o endereço Terraform.

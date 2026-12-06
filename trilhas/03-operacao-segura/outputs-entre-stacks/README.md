@@ -10,6 +10,8 @@
 
 `terraform_remote_state` permite usar outputs, mas sua identidade de backend precisa conseguir ler o snapshot que os contém. Isso aumenta o acoplamento e pode expor mais dados que o output desejado.
 
+Uma **stack**, aqui, é uma configuração executada a partir da sua própria raiz e com state independente. O **produtor** entrega um valor; o **consumidor** usa só esse valor. O Parameter Store é o serviço AWS onde o exemplo guarda um nome que a outra configuração pode consultar sem ler todo o state.
+
 ## ⚙️ Como funciona
 
 Em AWS, um produtor pode publicar um identificador não sensível em Parameter Store e o consumidor consultar só aquele nome. A identidade consumidora deve ter a permissão mínima para ler o parâmetro. O exercício usa um valor fictício `String`, não é um tutorial para armazenar segredo.

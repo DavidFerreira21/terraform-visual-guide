@@ -10,6 +10,8 @@
 
 Uma alteração de atributo pode não ser aceita em um objeto já existente. Nesse caso, o Terraform precisa substituir. A ordem decide se objetos coexistem temporariamente ou se há uma janela sem nenhum.
 
+Aqui você volta ao [símbolo de substituição visto no plan](../../01-fundamentos/ler-plan/README.md). O bloco `lifecycle` agrupa regras que controlam como o Terraform lida com o ciclo de vida de um recurso. Nesta aula você altera a ordem, não a necessidade de substituir.
+
 ## ⚙️ Como funciona
 
 `create_before_destroy` muda a ordem quando possível; não resolve exigências de unicidade, limites de capacidade nem redirecionamento de tráfego. `-replace=ENDERECO` solicita nova instância por decisão do operador. Mesmo com ordem invertida, consumidores externos podem precisar de migração.

@@ -12,7 +12,7 @@
 
 ## Conecte dados em vez de duplicar nomes
 
-O Terraform encontra referências entre expressões e vira essas referências em dependências. Em AWS, uma configuração de versionamento precisa do bucket a que pertence. Use seu identificador como entrada:
+O Terraform transforma referências em dependências. O **grafo** é o mapa dessas ligações: cada recurso é um ponto, e uma ligação diz quem precisa de um resultado de quem. Se B usa o ID criado por A, A vem primeiro. Em AWS, uma configuração de versionamento precisa do bucket a que pertence. Use seu identificador como entrada:
 
 ```hcl
 resource "aws_s3_bucket_versioning" "aula" {

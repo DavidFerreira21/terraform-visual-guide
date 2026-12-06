@@ -10,6 +10,8 @@
 
 Quando o state fica só no notebook, outra pessoa pode não ver o vínculo que associa o endereço no código ao objeto já criado. Um backend compartilhado resolve a localização desse vínculo; não muda o provider.
 
+Na [aula de código, state e infraestrutura real](../../01-fundamentos/codigo-state-real/README.md), o vínculo ficou no arquivo local. O **backend** define onde e como esse registro fica guardado. No S3, o **bucket** guarda objetos, e a **chave** é o nome completo daquele objeto. Migrar esse arquivo não move o recurso da AWS e não muda a configuração do provider.
+
 ## ⚙️ Como funciona
 
 `init` configura o backend; `init -migrate-state` tenta copiar state entre o backend antigo e o novo. `-reconfigure` reaponta a configuração sem fazer essa migração. O backend S3 resolve endereço por bucket e chave, e usa credenciais separadas da configuração do provider; nunca suponha que a restrição de conta do provider também valida o backend.

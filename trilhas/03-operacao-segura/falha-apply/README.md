@@ -14,6 +14,8 @@ Um apply executa operações do grafo; não é uma transação que desfaz automa
 
 O Terraform normalmente atualiza state para objetos concluídos, e uma instância pode ficar marcada para substituição após falha num provisioner de criação. Em falhas reais, APIs podem ter feito algo antes de retornar erro. Confirme o state e o ambiente antes de decidir o próximo passo.
 
+**Transação**, aqui, seria tudo dar certo ou tudo ser desfeito. O apply não promete isso. Um **provisioner** executa uma ação auxiliar durante o ciclo de um recurso, como um comando local. Neste exercício ele serve só para provocar a falha sem depender de um serviço externo.
+
 ## 🧩 Exemplo interpretado
 
 A primeira operação produz um identificador; a segunda parte desse resultado, mas falha com uma mensagem deliberada. A primeira ainda aparece em `terraform state show`. Ao corrigir a segunda, espere que o plan novo atue nela e não conflite com a ação já concluída.

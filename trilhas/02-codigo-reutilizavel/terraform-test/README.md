@@ -8,6 +8,8 @@
 
 Um arquivo `.tftest.hcl` descreve casos, entradas e expectativas. Em um teste de contrato, você não precisa reproduzir a implementação: verifique o que o consumidor espera, como um output calculado e a rejeição de entrada inválida.
 
+Uma **asserção** é uma expectativa que o teste verifica, por exemplo “o nome entregue deve começar com app”. `terraform test` executa os casos do arquivo. Um **mock** é um substituto controlado para o provider real: ele permite testar a lógica da configuração com respostas simuladas, sem concluir que a AWS aceitaria as mesmas operações.
+
 ## Leia o desenho
 
 - **Entrada**: Um caso válido ou inválido.

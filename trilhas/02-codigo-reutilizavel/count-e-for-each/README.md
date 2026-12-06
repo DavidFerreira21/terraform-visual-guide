@@ -8,6 +8,8 @@
 
 `count` identifica instâncias por índice; `for_each` usa a chave do mapa ou cada string do conjunto. Se a identidade real é estável e tem nome, a chave costuma comunicar melhor a intenção e evita que excluir um item intermediário desloque os demais.
 
+Uma **instância** é uma ocorrência concreta de um bloco. Para três serviços, `count = 3` pede três instâncias; `count.index` informa a posição de cada uma, começando em zero. `for_each` recebe um mapa ou conjunto de strings; `each.key` informa a chave e, com mapa, `each.value` lê o valor associado. Isso amplia o exemplo de [valores ainda desconhecidos no plan](../../01-fundamentos/known-after-apply/README.md): o plano precisa saber quais chaves dão nome às instâncias.
+
 ## Leia o desenho
 
 - **Coleção**: api, jobs, web.

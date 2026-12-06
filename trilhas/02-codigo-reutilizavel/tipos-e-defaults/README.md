@@ -8,6 +8,8 @@
 
 Um tipo descreve a forma de um valor. Uma lista tem ordem, um conjunto não usa posição e descarta duplicatas, e um mapa indexa valores homogêneos por texto. Já um objeto tem campos nomeados e pode combinar tipos. Escolher a forma certa deixa o contrato explícito.
 
+Uma **string** é texto (`"dev"`), um **number** é um número (`2`), e um **bool** é verdadeiro ou falso (`true`/`false`). As coleções agrupam esses valores: a lista `["dev", "prod"]` usa posições, e um mapa como `{dev = "leste", prod = "oeste"}` usa nomes (chaves) para consultar valores. Um **objeto** pode combinar formas, por exemplo `{nome = "dev", ativo = true}`.
+
 ## Leia o desenho
 
 - **Entrada**: Objeto de configuração.

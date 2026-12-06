@@ -12,6 +12,8 @@ Em 2023, a HashiCorp anunciou que novas versões do Terraform passariam da MPL 2
 
 O modelo mental das três camadas anteriores continua útil: declaramos infraestrutura em HCL, o motor resolve o grafo, os providers falam com as APIs e o state guarda o vínculo entre endereços e recursos. Embora `tofu plan` seja familiar pra quem usa `terraform plan`, o nome parecido não substitui uma verificação.
 
+Se você chegou direto aqui, faça antes pelo menos o [primeiro ciclo de Terraform](../../01-fundamentos/primeiro-ciclo/README.md) e a [aula de state](../../01-fundamentos/codigo-state-real/README.md). Ao chamar OpenTofu de outro **executor**, queremos dizer outro programa que interpreta o HCL e executa as etapas, não um novo formato de infraestrutura.
+
 ## Onde termina a semelhança
 
 | O que olhar | Pergunta pra responder |

@@ -10,6 +10,8 @@
 
 Um snapshot pode apagar vínculos novos ou guardar fatos antigos. Restaurar sem conferir o ambiente real pode fazer o plano propor criar de novo recursos que ainda existem.
 
+Um **snapshot** é uma fotografia do state num determinado momento, não um backup dos recursos. `serial` é a revisão registrada do arquivo, e `lineage` identifica a família daquele state. Use esses campos como pistas de histórico, não como autorização para sobrescrever o state ativo.
+
 ## ⚙️ Como funciona
 
 Versionamento do bucket preserva versões do objeto de state. Investigue IDs, serial e lineage sem extrapolar: esses dados não comprovam que a AWS voltou no tempo. Em operação real, congele mudanças concorrentes, guarde o state atual e confirme a intenção antes de qualquer escrita. O exercício não sobrescreve o backend.

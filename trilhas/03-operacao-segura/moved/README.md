@@ -10,6 +10,8 @@
 
 O endereço é parte do vínculo. Trocar o rótulo no HCL sem explicar a relação pode parecer ao Terraform uma remoção e uma criação.
 
+**Refatorar** é mudar como o código está organizado sem mudar o resultado que ele entrega. Aqui a mudança é apenas no endereço (o nome que o Terraform usa no state), e não no ID que identifica o objeto. Compare com [importar](../importar/README.md): importar cria um vínculo que não existia; `moved` renomeia um vínculo existente.
+
 ## ⚙️ Como funciona
 
 Um bloco `moved` informa `from` e `to`. A origem precisa ser o endereço já gerenciado e o destino a nova declaração. Planeje a refatoração separadamente de alterações operacionais. Em módulo já consumido, preserve a cadeia de migração enquanto ainda houver versões antigas que dependem dela.

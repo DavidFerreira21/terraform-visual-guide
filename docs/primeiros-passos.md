@@ -2,9 +2,29 @@
 
 [⌂ Início](../README.md) · [Catálogo completo](catalogo.md)
 
-- **Começando do zero:** siga [Fundamentos](../trilhas/01-fundamentos/README.md). Abra a primeira aula, veja o infográfico e faça o lab, sem precisar decorar os comandos.
-- **Já escreve HCL:** em [Código reutilizável](../trilhas/02-codigo-reutilizavel/README.md), veja precedência, funções, contratos de módulos e testes.
-- **Já opera stacks:** em [Operação segura](../trilhas/03-operacao-segura/README.md), pratique migração de state, drift, importação e refatoração.
-- **Quer comparar motores:** [OpenTofu](../trilhas/04-opentofu/README.md) parte do que você já sabe e estuda diferenças sem repetir toda a trilha.
+## Nunca usei Terraform. Por onde começo?
 
-Antes de executar qualquer lab que faça chamadas reais à AWS, leia [o guia de ambiente](ambiente-aws.md). Na dúvida, pare no plan, identifique o que seria criado e só continue numa sandbox sua.
+O Terraform lê arquivos que descrevem a infraestrutura desejada, como um bucket (um espaço de armazenamento na AWS). Ele mostra o que precisaria mudar antes de executar. **Você não precisa conhecer Terraform, Kubernetes ou AWS para começar.** Os três primeiros labs são locais e não pedem credenciais nem criam recursos na nuvem.
+
+1. Instale o [Terraform para seu sistema](https://developer.hashicorp.com/terraform/install). Abra um terminal e rode `terraform version`. Use uma versão **1.11 ou posterior** para acompanhar Fundamentos e Operação segura. As comparações com OpenTofu indicam as versões exatas em cada lab.
+2. Baixe o repositório em **Code → Download ZIP** no GitHub e extraia a pasta, ou clone com Git:
+
+   ```bash
+   git clone https://github.com/DavidFerreira21/terraform-visual-guide.git
+   cd terraform-visual-guide
+   ```
+
+3. Abra a [aula 01.01: o que é infraestrutura como código?](../trilhas/01-fundamentos/infraestrutura-como-codigo/README.md). Primeiro veja o desenho, depois leia a explicação e só então abra o [primeiro lab](../trilhas/01-fundamentos/infraestrutura-como-codigo/lab/README.md). O roteiro diz em qual pasta rodar cada comando e o que você deve ver.
+
+Se o terminal não reconhecer `terraform`, volte à instalação antes de continuar. Se o Terraform reclamar que não encontrou configuração, confira se você entrou na pasta do lab que contém `main.tf`, não na raiz do repositório.
+
+## Como o curso avança
+
+| Etapa | O que você aprende antes de seguir |
+| --- | --- |
+| [01 · Fundamentos](../trilhas/01-fundamentos/README.md) | Declarar intenção, ler HCL (a linguagem dos arquivos), prever uma mudança e entender o que o Terraform registra depois dela. |
+| [02 · Código reutilizável](../trilhas/02-codigo-reutilizavel/README.md) | Dar valores diferentes ao mesmo código, criar e combinar módulos (conjuntos de configuração) e testar o comportamento que eles prometem. |
+| [03 · Operação segura](../trilhas/03-operacao-segura/README.md) | Operar recursos existentes: proteger o state (registro dos vínculos), investigar mudanças externas e refatorar sem recriar por engano. |
+| [04 · OpenTofu](../trilhas/04-opentofu/README.md) | Usar o que aprendeu nas camadas anteriores para comparar os dois executores sem presumir compatibilidade. OpenTofu não é pré-requisito. |
+
+A AWS é a referência do curso. A partir de 01.04 há exemplos e exercícios que consultam uma **sandbox**, uma conta separada para testes. Sem sandbox, siga a teoria, faça as partes locais indicadas e avance para os próximos labs que não dependem da AWS. O primeiro apply real é o 01.07; os labs 01.10 e 01.11 reutilizam esse mesmo bucket. Antes de qualquer chamada à AWS, leia [como preparar o ambiente](ambiente-aws.md).

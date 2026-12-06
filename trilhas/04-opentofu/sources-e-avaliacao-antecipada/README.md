@@ -6,6 +6,8 @@
 
 **Objetivo:** usar uma entrada conhecida na inicialização para escolher o source de um módulo, e reconhecer como a sintaxe difere entre as versões testadas.
 
+Em [consumir um módulo](../../02-codigo-reutilizavel/consumir-modulo/README.md), `source` era um caminho fixo. Agora o caminho pode ser calculado, desde que todos os valores usados no cálculo já existam quando o `init` roda. Isso retoma a diferença entre um valor configurado e um ID [conhecido só depois do apply](../../01-fundamentos/known-after-apply/README.md).
+
 ## Resolver antes de planejar
 
 O `init` precisa descobrir a origem de um módulo para poder instalá-lo. Por isso, a informação não pode depender de um ID que só será definido durante o apply. Se escolhemos entre dois módulos locais de S3 no código, a variável de seleção deve estar pronta antes de o motor enxergar os recursos.

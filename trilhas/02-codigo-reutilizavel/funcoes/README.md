@@ -4,39 +4,46 @@
 
 <img src="assets/infografico.webp" alt="Infográfico: Como descobrir a função certa sem decorar?" width="85%">
 
-## Como descobrir a função certa sem decorar?
+## O que é uma função?
 
-A linguagem já oferece funções para coleções, texto, JSON e outras transformações. Comece por identificar o tipo de entrada e de saída, abra o catálogo oficial, escolha uma categoria, leia a assinatura, copie um exemplo simples para o console e só depois adapte ao projeto.
+Uma **função** recebe valores, chamados **argumentos**, e devolve um resultado. Em `length(["api", "web"])`, `length` é o nome, a lista dentro dos parênteses é o argumento e `2` é o retorno. A expressão calcula um valor: não cria recursos por si só.
 
-## Leia o desenho
+## Como encontrar a função certa
 
-- **Problema**: Nome e tags AWS.
-- **Catálogo**: Ache a categoria.
-- **Console**: Teste entradas e retorno.
-- **Plan**: Confirme o uso no HCL.
+1. Diga o que entra e o que deve sair. No desenho entram dois mapas (conjuntos de chaves e valores) de tags AWS; queremos receber um só.
+2. Abra o [catálogo oficial de funções](https://developer.hashicorp.com/terraform/language/functions). Para juntar mapas, procure a categoria de coleções. Abra [a página de `merge`](https://developer.hashicorp.com/terraform/language/functions/merge).
+3. Leia a **assinatura**: ela informa quais argumentos a função aceita. Veja a regra para chaves repetidas e teste antes de usar no arquivo.
 
-### Exemplo interpretado
+Na [pasta do lab](lab/README.md), rode `terraform init` e depois `terraform console`. O console é um prompt para avaliar expressões sem executar um apply. Digite a linha depois do `>` e observe o retorno:
 
-Se a pergunta é “como sobrepor as tags deste ambiente?”, procure Coleções antes de procurar Texto. `merge(base, ambiente)` devolve um mapa; para confirmar precedência, use a mesma chave nas duas entradas e veja o resultado.
+```text
+> merge({Equipe = "plataforma", Ambiente = "base"}, {Ambiente = "dev"})
+{
+  "Ambiente" = "dev"
+  "Equipe" = "plataforma"
+}
+```
 
-## O que observar na prática
-
-As dez abaixo são uma seleção didática, não um ranking. `try` trata erros dinâmicos de avaliação: não é um substituto para validação. `coalesce` trata nulidade ou texto vazio, não erros. `toset` perde ordenação e deduplica. JSON gerado é apropriado para integrações, mas atenção: isso não o torna secreto.
+`Ambiente` fica `"dev"` porque o segundo argumento fornece o último valor dessa chave. `Equipe` continua igual. Digite `exit` para sair. Só depois passe a expressão para o HCL e confira os efeitos no plan.
 
 ### Dez funções para explorar
 
-| Categoria | Função | Experimento curto no console |
+Esta é uma seleção para aprender a procurar e testar, não uma lista para decorar.
+
+| Função | Para que serve | Exemplo no console → resultado |
 | --- | --- | --- |
-| Consulta | `lookup` | `lookup({dev = "us-east-1"}, "qa", "us-west-2")` |
-| Entradas | `try` | `try({dev = "us-east-1"}["qa"], "us-west-2")` |
-| Entradas | `coalesce` | `coalesce(null, "", "dev")` |
-| Coleções | `merge` | `merge({Ambiente = "base"}, {Ambiente = "dev"})` |
-| Coleções | `flatten` | `flatten([["api"], ["jobs", "web"]])` |
-| Coleções | `toset` | `toset(["api", "api", "web"])` |
-| Coleções | `length` | `length(["api", "web"])` |
-| Texto | `join` | `join("-", ["curso", "dev", "logs"])` |
-| Texto | `format` | `format("%s-%02d", "curso", 3)` |
-| Serialização | `jsonencode` | `jsonencode({ambiente = "dev", ativo = true})` |
+| `lookup` | Lê uma chave no mapa, com alternativa se ela não existir. | `lookup({dev = "leste"}, "qa", "oeste")` → `"oeste"` |
+| `try` | Tenta expressões em ordem, usando a primeira sem erro dinâmico. Não substitui validação. | `try({dev = "leste"}["qa"], "oeste")` → `"oeste"` |
+| `coalesce` | Escolhe o primeiro argumento que não é nulo nem uma string vazia; não captura erros. | `coalesce(null, "", "dev")` → `"dev"` |
+| `merge` | Junta mapas ou objetos. Em chaves repetidas, o último argumento prevalece. | `merge({Ambiente = "base"}, {Ambiente = "dev"})` → `Ambiente = "dev"` |
+| `flatten` | Achata listas aninhadas diretamente em outra lista. | `flatten([["api"], ["web"]])` → `["api", "web"]` |
+| `toset` | Converte em conjunto, sem posição garantida nem repetição. | `toset(["api", "api", "web"])` → conjunto com `api` e `web` |
+| `length` | Conta elementos de uma coleção ou caracteres de um texto. | `length(["api", "web"])` → `2` |
+| `join` | Junta textos com um separador. | `join("-", ["curso", "dev", "logs"])` → `"curso-dev-logs"` |
+| `format` | Monta texto com valores em lugares definidos. | `format("%s-%02d", "curso", 3)` → `"curso-03"` |
+| `jsonencode` | Converte um valor HCL em texto no formato JSON. | `jsonencode({ativo = true})` → texto `{"ativo":true}` |
+
+Depois, [procure uma função fora da lista](https://developer.hashicorp.com/terraform/language/functions) para converter texto em minúsculas. Saber encontrá-la e validar o retorno é o objetivo.
 
 ## Pratique a ideia
 

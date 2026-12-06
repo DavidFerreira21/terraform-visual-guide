@@ -18,6 +18,8 @@ Tipo e validade não são a mesma coisa. O tipo string aceita qualquer texto; a 
 
 `contains(["dev", "staging", "prod"], var.ambiente)` responde a uma pergunta objetiva. Uma entrada que não pertence à lista nunca chega à API da AWS nesse projeto.
 
+Coloque essa condição em um bloco `validation` dentro de `variable`, junto com `error_message`. Se o texto digitado for `"prdo"`, ele continua sendo uma string, mas não está na lista. A mensagem pode dizer: “Use dev, staging ou prod”. Primeiro o tipo restringe a **forma**; depois a condição restringe os **valores** aceitáveis.
+
 ## O que observar na prática
 
 A mensagem deve dizer como corrigir. Validação de entrada não serve para consultar permissões da AWS nem substituir política corporativa; serve aqui para descrever o que o módulo aceita como entrada.

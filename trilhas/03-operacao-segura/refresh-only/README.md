@@ -10,6 +10,8 @@
 
 O Terraform pode estar com um snapshot antigo, mas o operador quer registrar o que existe agora sem enviar alterações ao recurso. Esse é o caso de refresh-only, não o de corrigir drift no objeto.
 
+Volte ao caso de [drift](../detectar-drift/README.md). Há duas decisões diferentes: corrigir o recurso ou apenas registrar o que a leitura encontrou. Nesta aula você pratica a segunda. Após a gravação, seu código continua declarando a intenção anterior.
+
 ## ⚙️ Como funciona
 
 `plan -refresh-only` propõe atualizar state e outputs para refletir o ambiente, sem propor reconfiguração da infraestrutura. Só aplicar o plano de refresh persiste essa visão. O HCL continua igual; um plan normal posterior ainda pode propor restaurar o estado desejado.

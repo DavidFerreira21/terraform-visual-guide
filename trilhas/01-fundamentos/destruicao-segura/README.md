@@ -10,6 +10,8 @@
 
 ## 📖 Aula teórica
 
+Você vai limpar o bucket do [primeiro ciclo com AWS](../primeiro-ciclo/lab/README.md), não toda a conta. Antes de destruir, identifique **qual conjunto de recursos** o Terraform está gerenciando naquela pasta e state. Se aparecer algo fora do exercício, não aplique.
+
 ## Destroy é um modo de planejamento
 
 `terraform plan -destroy` propõe remover os objetos gerenciados por aquela configuração e state. `terraform destroy` gera um plano de destruição e pede confirmação por padrão. Se você salvar um plano de destruição e chamar `terraform apply arquivo.tfplan`, estará executando **aquele** plano; não existe uma segunda tela de confirmação.

@@ -6,6 +6,8 @@
 
 **Objetivo:** verificar que o OpenTofu lê o state de um caso controlado e provar isso com um plan sem alterações, preservando o original.
 
+A **linha de base** é a observação que você faz antes de trocar: neste caso um plan Terraform sem mudanças. Ela é sua referência para dizer se a cópia no OpenTofu se comportou igual. Use o [lab de comparação](../o-que-e-opentofu/lab/README.md) antes deste se ainda não instalou os dois programas.
+
 ## Troque uma coisa por vez
 
 Antes de trocar o motor, deixe o plan original estável e guarde código, lockfile e state protegido. No primeiro ensaio, conserve as versões dos providers e dos módulos. Mudar o motor, refatorar o código e atualizar providers na mesma janela dificulta descobrir a origem de um diff.
