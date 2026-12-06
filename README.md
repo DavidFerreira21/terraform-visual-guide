@@ -10,7 +10,9 @@ Uma trilha prática e visual em português, com **AWS** como referência e uma c
 
 </div>
 
-![Mapa das quatro camadas do Terraform Visual Guide](assets/capa.svg)
+<p align="center">
+  <img src="assets/capa.webp" alt="Terraform Visual Guide: 47 aulas nas camadas Fundamentos, Código reutilizável, Operação segura e OpenTofu." width="85%">
+</p>
 
 ## É seu primeiro contato com Terraform?
 
