@@ -2,7 +2,7 @@
 
 [← Anterior](../o-que-e-opentofu/README.md) · [↑ Camada 04](../README.md) · [🧪 Lab 04.02](lab/README.md) · [Próxima →](../criptografia-nativa/README.md)
 
-![O state original fica protegido enquanto a cópia é ensaiada nos dois motores](assets/infografico.svg)
+![O state original fica protegido enquanto a cópia é ensaiada nos dois motores](assets/infografico.webp)
 
 **Objetivo:** verificar que o OpenTofu lê o state de um caso controlado e provar isso com um plan sem alterações, preservando o original.
 

@@ -2,7 +2,7 @@
 
 [← Anterior](../criptografia-nativa/README.md) · [↑ Camada 04](../README.md) · [🧪 Lab 04.04](lab/README.md)
 
-![Uma entrada conhecida no init seleciona o módulo antes do plan](assets/infografico.svg)
+![Uma entrada conhecida no init seleciona o módulo antes do plan](assets/infografico.webp)
 
 **Objetivo:** usar uma entrada conhecida na inicialização para escolher o source de um módulo, e reconhecer como a sintaxe difere entre as versões testadas.
 
