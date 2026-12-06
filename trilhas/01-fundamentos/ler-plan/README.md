@@ -6,7 +6,7 @@
 
 ## 🎨 Infográfico
 
-![Como ler um plan](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="Como ler um plan" width="72%">
 
 ## 📖 Aula teórica
 
@@ -25,6 +25,12 @@ Plan: 1 to add, 0 to change, 1 to destroy.
 Aqui o cabeçalho *must be replaced* e a mudança em `triggers_replace` mostram a intenção. Alguns providers também destacam um argumento com `forces replacement`; não confunda a mera mudança de uma tag com um gatilho de substituição. Se o plan mostrar `known after apply`, trate como informação ainda desconhecida, não como erro. Essa diferença é a próxima aula.
 
 Se o resultado não combinar com a intenção, não aplique: confira sua raiz, a conta e as mudanças de configuração. Gere um plano novo depois de alterar o código.
+
+### Como ler o terminal do infográfico
+
+1. **`Refreshing state...`**: o Terraform consulta a situação atual do recurso gerenciado para planejar com dados recentes. Essa leitura não executa as mudanças propostas.
+2. **Endereço e ação**: procure `terraform_data.exemplo`, `must be replaced` e o campo alterado. Aqui `triggers_replace` é um argumento desse recurso local que força a substituição quando muda.
+3. **Resumo e outputs**: a criação e a destruição do resumo podem ser o mesmo recurso. `Changes to Outputs` lista mudanças nos valores que o código expõe, como o nome do ambiente; não é uma segunda lista de recursos.
 
 ## 🧪 Aplicação prática
 

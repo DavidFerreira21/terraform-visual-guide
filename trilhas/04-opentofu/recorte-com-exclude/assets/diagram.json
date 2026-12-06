@@ -1,0 +1,20 @@
+{
+  "title": "Recorte com -exclude",
+  "subtitle": "O que mais fica de fora?",
+  "nodes": [
+    [
+      "Base",
+      "Endereço excluído"
+    ],
+    [
+      "App",
+      "Depende da base e fica de fora"
+    ],
+    [
+      "Auditoria",
+      "Independente, permanece no plan"
+    ]
+  ],
+  "footer": "Volte ao plan completo antes de concluir.",
+  "layout": "compare"
+}

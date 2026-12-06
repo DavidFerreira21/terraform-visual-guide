@@ -14,14 +14,14 @@ Abra o terminal neste diretório (`lab/`). Arquivos do exercício: [`main.tf`](m
 
 ## Observe e experimente
 
-1. Abra o catálogo oficial e encontre as páginas de `format` e `merge`. Identifique os argumentos e o tipo de retorno.
-2. Rode `terraform init` e entre em `terraform console`. Avalie `merge({Equipe = "plataforma", Ambiente = "padrao"}, {Ambiente = "dev"})` e `format("%s-%s-logs", "curso", "dev")`; saia com `exit`.
+1. Abra o [catálogo oficial de funções](https://developer.hashicorp.com/terraform/language/functions) e encontre as páginas de `format` e `merge`. Identifique os argumentos e o tipo de retorno.
+2. Rode `terraform init` e entre em `terraform console`. Avalie `merge({Equipe = "plataforma", Ambiente = "padrao"}, {Ambiente = "dev"})` e `format("%s-%s-logs", "curso", "dev")`; saia com `exit`. Digite só a expressão em cada linha: o sinal `>` é o prompt exibido pelo console.
 3. Rode `terraform plan -var="projeto=observabilidade"` e confira o nome e as tags. Não precisa aplicar.
 4. Descubra uma função não listada na aula para converter `"Meu Projeto"` em minúsculas. Teste no console e explique a limitação: minúsculas não removem espaços.
 
 ## Resultado esperado
 
-O nome vira observabilidade-dev-logs e a tag Ambiente vira dev. No console, a segunda entrada de merge é a que vence numa chave repetida.
+No plan, procure `nome = "observabilidade-dev-logs"` e `Ambiente = "dev"` na saída planejada. No console, a segunda entrada de merge é a que vence numa chave repetida.
 
 Não trate um plan estático como evidência de que a AWS aceitou uma criação. O resultado vem da observação acima.
 

@@ -2,9 +2,11 @@
 
 [← Anterior](../migracao-segura/README.md) · [↑ Camada 04](../README.md) · [🧪 Lab 04.03](lab/README.md) · [Próxima →](../sources-e-avaliacao-antecipada/README.md)
 
-![O OpenTofu cifra os artefatos antes de gravar em disco ou no backend](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="O OpenTofu cifra os artefatos antes de gravar em disco ou no backend" width="72%">
 
 **Objetivo:** distinguir o que a criptografia nativa protege, por que o plan também merece atenção e como migrar um state existente sem perder a capacidade de lê-lo.
+
+Na aula de [proteção do state](../../03-operacao-segura/proteger-state/README.md) você viu que o terminal pode ocultar um valor ainda presente no arquivo. **Cifrar** muda o conteúdo do arquivo para que, sem a chave, ele não possa ser lido. O aluno vai comparar o mesmo arquivo antes e depois de configurar a proteção.
 
 ## Onde acontece a proteção
 

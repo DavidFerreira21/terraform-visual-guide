@@ -6,9 +6,11 @@
 
 ## 🎨 Infográfico
 
-![Como funciona a destruição](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="Como funciona a destruição" width="72%">
 
 ## 📖 Aula teórica
+
+Você vai limpar o bucket do [primeiro ciclo com AWS](../primeiro-ciclo/lab/README.md), não toda a conta. Antes de destruir, identifique **qual conjunto de recursos** o Terraform está gerenciando naquela pasta e state. Se aparecer algo fora do exercício, não aplique.
 
 ## Destroy é um modo de planejamento
 

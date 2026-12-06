@@ -2,11 +2,13 @@
 
 [← Aula anterior](../contrato-do-modulo/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.11](lab/README.md) · [Próxima aula →](../compor-modulos/README.md)
 
-![Infográfico: Como transformar uma configuração numa unidade reutilizável?](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="Infográfico: Como transformar uma configuração numa unidade reutilizável?" width="72%">
 
 ## Como transformar uma configuração numa unidade reutilizável?
 
 Extraia para o filho somente o que pertence à mesma responsabilidade. A raiz descreve o cenário e as decisões do ambiente. O filho normalmente declara entradas, recursos, saídas e requisitos de provider; os arquivos variables.tf e outputs.tf ajudam a navegação, mas não impõem ordem.
+
+Uma responsabilidade é o que o módulo entrega de ponta a ponta, neste caso um bucket de um tipo bem definido. Comece com três decisões: **quais entradas** o consumidor precisa escolher, **o que fica fixo** no módulo e **quais saídas** o consumidor usa. É a transformação do [contrato da aula anterior](../contrato-do-modulo/README.md) em arquivos de verdade.
 
 ## Leia o desenho
 

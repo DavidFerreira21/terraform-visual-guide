@@ -2,11 +2,13 @@
 
 [← Aula anterior](../validar-entradas/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.04](lab/README.md) · [Próxima aula →](../expressoes/README.md)
 
-![Infográfico: O valor fica dentro ou sai do módulo?](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="Infográfico: O valor fica dentro ou sai do módulo?" width="72%">
 
 ## O valor fica dentro ou sai do módulo?
 
 Um local dá nome a uma expressão interna, como o nome comum de recursos. O módulo pode recalculá-lo sempre que as entradas mudarem. Um output define parte da interface do módulo, como um identificador que o consumidor pode encadear em outra etapa.
+
+Pense no fluxo em uma pasta antes de pensar em módulos filhos: `var.projeto` e `var.ambiente` entram; um bloco `locals` dá um nome interno ao texto calculado; um bloco `output` informa o que mostrar como resultado dessa configuração. Um **contrato** é o que o código promete aceitar e entregar. Vamos usar a mesma ideia em [módulos filhos](../consumir-modulo/README.md) mais adiante.
 
 ## Leia o desenho
 

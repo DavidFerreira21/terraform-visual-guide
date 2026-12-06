@@ -6,11 +6,13 @@
 
 ## 🎨 Infográfico
 
-![Primeiro ciclo: init, fmt, validate, plan e apply](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="Primeiro ciclo: init, fmt, validate, plan e apply" width="72%">
 
 ## 📖 Aula teórica
 
 ## Da edição à ação
+
+Você já fez um ciclo local no [primeiro lab](../infraestrutura-como-codigo/lab/README.md). Agora vai repetir com AWS. No lab você confirma a conta, informa os valores exigidos e confere os endereços antes de aplicar.
 
 `init` prepara o diretório e o provider. `fmt` cuida de formato. `validate` verifica a consistência da configuração. `plan` calcula ações comparando declaração e estado observado. `apply` executa ações e atualiza o state conforme o resultado; não é um substituto da revisão.
 
@@ -24,6 +26,8 @@ terraform apply lab.tfplan
 ```
 
 Aplicar um arquivo de plano salvo executa aquela proposta sem pedir confirmação interativa. **Use o arquivo só depois de conferir conta, região, endereços e ações**. O arquivo pode conter dados sensíveis e não deve ir para o Git.
+
+**Por que salvar?** Sem `-out`, `plan` é uma prévia para leitura e um `terraform apply` posterior calcula outra proposta. Com `-out=lab.tfplan`, você nomeia um arquivo de plano e usa `terraform show lab.tfplan` para inspecionar esse arquivo. Se código, state ou contexto mudarem, gere e revise outro plano.
 
 ## Onde entra a pipeline?
 

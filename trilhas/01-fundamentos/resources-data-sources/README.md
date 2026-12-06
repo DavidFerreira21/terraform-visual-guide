@@ -6,11 +6,13 @@
 
 ## 🎨 Infográfico
 
-![Resources vs. data sources](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="Resources vs. data sources" width="72%">
 
 ## 📖 Aula teórica
 
 ## O que entra no ciclo de vida?
+
+“De qual conta eu estou falando?” é uma **consulta**. “Quero que exista um bucket de relatórios” é uma **declaração de gestão**. A primeira devolve dados; a segunda passa a acompanhar o recurso que criar ou importar.
 
 `resource` declara algo que o provider vai gerenciar: criar, atualizar, substituir ou excluir, conforme a configuração e o state. `data` consulta informação existente e entrega atributos para expressões. Uma leitura pode usar API e exigir permissão; não é criação.
 

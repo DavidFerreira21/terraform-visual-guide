@@ -14,16 +14,20 @@ Abra o terminal neste diretório (`lab/`). Arquivos do exercício: [`main.tf`](m
 
 ## Observe e experimente
 
-1. Rode `terraform init` com acesso ao Registry. Abra `.terraform.lock.hcl` e identifique a versão e os hashes do provider random.
-2. Troque a constraint por `>= 3.6.3, <= 3.7.2`; execute `terraform init` novamente. Anote qual versão continua selecionada.
-3. Rode `terraform init -upgrade` e compare o lockfile. Nenhum recurso será criado.
-4. Compare com um módulo: escreva no seu caderno o campo version que usaria em um source Registry e o ref que usaria em um source Git.
+1. Abra [main.tf](main.tf). A regra `version = "= 3.6.3"` diz “aceite só a versão 3.6.3 do provider random”. Rode `terraform init` para instalar. No arquivo `.terraform.lock.hcl`, procure o bloco `registry.terraform.io/hashicorp/random`, o campo `version` e a lista `hashes`. Se o editor ocultar arquivos que começam com ponto, ative a exibição de arquivos ocultos.
+2. Em `main.tf`, troque **apenas** a regra por `version = ">= 3.6.3, <= 3.7.2"`. Rode `terraform init` de novo e leia o campo `version` do lockfile. A faixa mudou, mas a seleção antiga continua válida.
+3. Rode `terraform init -upgrade` e veja o mesmo campo mudar. O comando busca outra versão dentro da regra; não atualiza o executável Terraform. Compare também os hashes antes e depois, sem editá-los.
+4. Abra [o exemplo de módulos na aula](../README.md#e-a-versão-do-módulo). Identifique em que arquivo você fixaria uma versão do Registry e onde colocaria uma referência Git. Nenhuma delas entra no lockfile dos providers.
 
 ## Resultado esperado
 
-Com as versões disponíveis, o init padrão mantém 3.6.3; o upgrade seleciona 3.7.2 dentro da faixa. Não há credenciais nem custos, e o provider pequeno mantém o experimento rápido.
+| Momento | Regra no código | Versão no lockfile |
+| --- | --- | --- |
+| Primeiro `init` | Só 3.6.3 | 3.6.3 |
+| `init` após ampliar a regra | De 3.6.3 a 3.7.2 | Ainda 3.6.3 |
+| `init -upgrade` | Mesma faixa | 3.7.2, com as versões do exemplo disponíveis |
 
-Não trate um plan estático como evidência de que a AWS aceitou uma criação. O resultado vem da observação acima.
+Se o Registry não estiver acessível, o init pode falhar antes da escolha. Isso é um problema de acesso à dependência, não uma evidência sobre a seleção da versão. Não é preciso rodar plan nem apply neste lab.
 
 ## Desafio
 

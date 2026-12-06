@@ -1,10 +1,12 @@
 # 04.04 · O que o init precisa saber?
 
-[← Anterior](../criptografia-nativa/README.md) · [↑ Camada 04](../README.md) · [🧪 Lab 04.04](lab/README.md)
+[← Anterior](../criptografia-nativa/README.md) · [↑ Camada 04](../README.md) · [🧪 Lab 04.04](lab/README.md) · [Próxima: providers por região →](../provedores-por-regiao/README.md)
 
-![Uma entrada conhecida no init seleciona o módulo antes do plan](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="Uma entrada conhecida no init seleciona o módulo antes do plan" width="72%">
 
 **Objetivo:** usar uma entrada conhecida na inicialização para escolher o source de um módulo, e reconhecer como a sintaxe difere entre as versões testadas.
+
+Em [consumir um módulo](../../02-codigo-reutilizavel/consumir-modulo/README.md), `source` era um caminho fixo. Agora o caminho pode ser calculado, desde que todos os valores usados no cálculo já existam quando o `init` roda. Isso retoma a diferença entre um valor configurado e um ID [conhecido só depois do apply](../../01-fundamentos/known-after-apply/README.md).
 
 ## Resolver antes de planejar
 
@@ -28,7 +30,7 @@ Em ambos, mude a seleção e execute init novamente antes de planejar. Se um sou
 
 ## Outra diferença que vale reconhecer
 
-OpenTofu também permite iterar configurações de provider com `for_each` em uma configuração com alias, útil para declarar uma instância do provider AWS por região. Essa é outra regra de avaliação, não uma exigência pra este lab. Compare com a aula de aliases e consulte a documentação da versão antes de adotar a sintaxe.
+OpenTofu também permite iterar configurações de provider com `for_each` em uma configuração com alias, útil para declarar uma instância do provider AWS por região. Essa é outra regra de avaliação, não uma exigência pra este lab. Você vai testar essa diferença na [próxima aula, providers por região](../provedores-por-regiao/README.md).
 
 ## Revise
 

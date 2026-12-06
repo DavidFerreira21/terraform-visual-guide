@@ -4,11 +4,13 @@
 
 > **Objetivo:** Recuperar uma versão antiga do objeto de state em um ensaio isolado e avaliar o que o Terraform proporia.
 
-![O que você recupera ao restaurar um snapshot?](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="O que você recupera ao restaurar um snapshot?" width="72%">
 
 ## 🎯 O problema
 
 Um snapshot pode apagar vínculos novos ou guardar fatos antigos. Restaurar sem conferir o ambiente real pode fazer o plano propor criar de novo recursos que ainda existem.
+
+Um **snapshot** é uma fotografia do state num determinado momento, não um backup dos recursos. `serial` é a revisão registrada do arquivo, e `lineage` identifica a família daquele state. Use esses campos como pistas de histórico, não como autorização para sobrescrever o state ativo.
 
 ## ⚙️ Como funciona
 

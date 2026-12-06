@@ -2,7 +2,7 @@
 
 [← Aula anterior](../versoes-e-lockfile/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.15](lab/README.md) · [Próxima aula →](../condicoes-e-checks/README.md)
 
-![Infográfico: Como compartilhar código sem compartilhar state?](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="Infográfico: Como compartilhar código sem compartilhar state?" width="72%">
 
 ## Como compartilhar código sem compartilhar state?
 

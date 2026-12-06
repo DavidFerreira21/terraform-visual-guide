@@ -4,7 +4,7 @@
 
 > **Objetivo:** Provocar uma falha depois de uma primeira ação e recuperar com um novo plan baseado no state atualizado.
 
-![O que já mudou se o apply falha no meio?](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="O que já mudou se o apply falha no meio?" width="72%">
 
 ## 🎯 O problema
 
@@ -13,6 +13,8 @@ Um apply executa operações do grafo; não é uma transação que desfaz automa
 ## ⚙️ Como funciona
 
 O Terraform normalmente atualiza state para objetos concluídos, e uma instância pode ficar marcada para substituição após falha num provisioner de criação. Em falhas reais, APIs podem ter feito algo antes de retornar erro. Confirme o state e o ambiente antes de decidir o próximo passo.
+
+**Transação**, aqui, seria tudo dar certo ou tudo ser desfeito. O apply não promete isso. Um **provisioner** executa uma ação auxiliar durante o ciclo de um recurso, como um comando local. Neste exercício ele serve só para provocar a falha sem depender de um serviço externo.
 
 ## 🧩 Exemplo interpretado
 

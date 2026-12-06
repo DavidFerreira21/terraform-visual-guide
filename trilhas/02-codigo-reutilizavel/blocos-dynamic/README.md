@@ -2,11 +2,13 @@
 
 [← Aula anterior](../count-e-for-each/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.08](lab/README.md) · [Próxima aula →](../consumir-modulo/README.md)
 
-![Infográfico: Como gerar vários blocos dentro de um recurso?](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="Infográfico: Como gerar vários blocos dentro de um recurso?" width="72%">
 
 ## Como gerar vários blocos dentro de um recurso?
 
 Um bloco `dynamic` transforma uma coleção em blocos filhos que o schema do provider já aceita. Por exemplo, dois IDs de regra geram dois blocos `rule` dentro de uma só configuração de lifecycle S3. Não são dois recursos com endereços independentes.
+
+Leia um `dynamic` em três partes: o rótulo é o nome do bloco a gerar, `for_each` fornece os itens e `content` descreve o bloco para cada item. Em `dynamic "rule"`, `rule.key` e `rule.value` permitem usar a chave e o valor daquele item. Diferente do `for_each` no próprio recurso, aqui ainda existe **uma** configuração S3.
 
 ## Leia o desenho
 

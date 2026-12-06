@@ -4,11 +4,13 @@
 
 > **Objetivo:** Comparar os dois modos de plan no mesmo drift e explicar por que um apply de refresh não muda a intenção.
 
-![Em qual direção a mudança vai?](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="Em qual direção a mudança vai?" width="72%">
 
 ## 🎯 O problema
 
 O Terraform pode estar com um snapshot antigo, mas o operador quer registrar o que existe agora sem enviar alterações ao recurso. Esse é o caso de refresh-only, não o de corrigir drift no objeto.
+
+Volte ao caso de [drift](../detectar-drift/README.md). Há duas decisões diferentes: corrigir o recurso ou apenas registrar o que a leitura encontrou. Nesta aula você pratica a segunda. Após a gravação, seu código continua declarando a intenção anterior.
 
 ## ⚙️ Como funciona
 

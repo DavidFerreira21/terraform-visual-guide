@@ -2,11 +2,13 @@
 
 [← Aula anterior](../blocos-dynamic/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.09](lab/README.md) · [Próxima aula →](../contrato-do-modulo/README.md)
 
-![Infográfico: Como reutilizar um módulo sem abrir a implementação?](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="Infográfico: Como reutilizar um módulo sem abrir a implementação?" width="72%">
 
 ## Como reutilizar um módulo sem abrir a implementação?
 
 A configuração no diretório de trabalho é o módulo raiz. Um bloco module invoca um módulo filho por source, passa argumentos e recebe outputs. Duas chamadas ao mesmo código não são o mesmo objeto: os endereços têm o nome de cada chamada.
+
+Imagine um bloco `module "dev"` na raiz com `source = "./app"`. Isso manda carregar os arquivos da pasta `app`. Se o filho declara `variable "ambiente"`, você pode enviar `ambiente = "dev"` na chamada. Se ele declara `output "nome_planejado"`, você pode ler `module.dev.nome_planejado`. Chamar de novo com o rótulo `prod` reutiliza os arquivos, não o mesmo endereço.
 
 ## Leia o desenho
 

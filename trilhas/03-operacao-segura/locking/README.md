@@ -4,11 +4,13 @@
 
 > **Objetivo:** Observar a segunda execução falhar ou aguardar enquanto a primeira mantém o lock do mesmo state.
 
-![O que acontece quando duas operações disputam o state?](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="O que acontece quando duas operações disputam o state?" width="72%">
 
 ## 🎯 O problema
 
 Dois processos que partem do mesmo snapshot podem tentar atualizar as mesmas referências. O lock coordena as operações que precisam dele naquele state; não impede mudanças pela API da AWS nem coordena chaves diferentes.
+
+Pense no **lock de state** como uma reserva temporária: A avisa que está usando aquele state e B precisa esperar. Não é o [lockfile de versões](../../02-codigo-reutilizavel/versoes-e-lockfile/README.md), que registra quais pacotes instalar. Um lock **órfão** é o que ficou para trás depois que a execução terminou de forma anormal; confirme que não há processo ativo antes de considerar qualquer desbloqueio.
 
 ## ⚙️ Como funciona
 

@@ -16,7 +16,7 @@ LAYER = {
     "01-fundamentos": ("Fundamentos", "Do primeiro arquivo HCL à primeira mudança na AWS.", 11),
     "02-codigo-reutilizavel": ("Código reutilizável", "Expressões, inputs e módulos com contratos que fazem sentido.", 17),
     "03-operacao-segura": ("Operação segura", "State, drift e mudanças em infraestrutura existente.", 15),
-    "04-opentofu": ("OpenTofu", "Compatibilidade, migração e diferenças sem repetir o Terraform.", 4),
+    "04-opentofu": ("OpenTofu", "Compatibilidade, migração e diferenças sem repetir o Terraform.", 7),
 }
 PALETTES = [
     ("#43329d", "#eee9ff", "#6d52ca"),
@@ -157,23 +157,34 @@ def check():
         if [i for i,*_ in rows]!=expected: issues.append(f"{layer}: IDs incompletos ou duplicados")
         for id,title,lesson,p in rows:
             total+=1
-            for f in (lesson/"lab/README.md",p.with_name("infografico.svg")):
+            custom = p.with_name("infografico.webp")
+            infographic = custom if custom.is_file() else p.with_name("infografico.svg")
+            for f in (lesson/"lab/README.md",infographic):
                 if not f.is_file(): issues.append(f"{id}: {f.name} ausente")
-            try: ET.parse(p.with_name("infografico.svg"))
-            except (OSError,ET.ParseError) as e: issues.append(f"{id}: {e}")
+            try:
+                if infographic.suffix == ".svg":
+                    ET.parse(infographic)
+                else:
+                    header = infographic.read_bytes()[:12]
+                    if not (header.startswith(b"RIFF") and header[8:12] == b"WEBP"):
+                        issues.append(f"{id}: WebP inválido")
+            except (OSError,ET.ParseError) as e:
+                issues.append(f"{id}: {e}")
             md=(lesson/"README.md").read_text()
-            if "assets/infografico.svg" not in md or "lab/README.md" not in md: issues.append(f"{id}: aula sem imagem ou lab")
+            if f"assets/{infographic.name}" not in md or "lab/README.md" not in md: issues.append(f"{id}: aula sem imagem ou lab")
     links=0
     for p in ROOT.rglob("*.md"):
         if any(part.startswith(".") for part in p.relative_to(ROOT).parts): continue
         body=re.sub(r"(?ms)^ *```.*?^ *```[^\n]*","",p.read_text())
-        for href in re.findall(r"!?\[[^\]\n]+\]\(([^ )\n]+)\)",body):
+        hrefs = re.findall(r"!?\[[^\]\n]+\]\(([^ )\n]+)\)",body)
+        hrefs += re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', body, re.I)
+        for href in hrefs:
             url=urlsplit(href)
             if url.scheme or url.netloc or not url.path or url.path.startswith("/"): continue
             links+=1
             if not (p.parent/unquote(url.path)).exists(): issues.append(f"{p.relative_to(ROOT)} → {href}")
     if issues: raise SystemExit("\n".join(issues))
-    print(f"{total} aulas, {total} SVGs, {total} roteiros de lab e {links} links relativos verificados.")
+    print(f"{total} aulas, {total} infográficos, {total} roteiros de lab e {links} links relativos verificados.")
 
 if __name__=="__main__":
     {"generate":generate,"check":check}[sys.argv[1]]()

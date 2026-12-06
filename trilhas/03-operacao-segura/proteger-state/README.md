@@ -4,11 +4,13 @@
 
 > **Objetivo:** Demonstrar com um valor fictício a diferença entre ocultar dados na interface e evitar a persistência.
 
-![Por que sensitive não protege o arquivo de state?](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="Por que sensitive não protege o arquivo de state?" width="72%">
 
 ## 🎯 O problema
 
 State e plano salvo podem incluir dados suficientes para reconstituir a configuração. Só criptografar o bucket não impede leitura legítima por uma identidade que tem acesso ao objeto.
+
+**Persistir** significa gravar o valor num arquivo ou serviço para uso posterior. Esconder um valor na tela e evitar gravá-lo são medidas diferentes. Dados **efêmeros** duram só durante a operação nos contextos previstos; argumentos **write-only** são entradas que certos recursos aceitam sem guardar o valor no state.
 
 ## ⚙️ Como funciona
 

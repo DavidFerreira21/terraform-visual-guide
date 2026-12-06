@@ -4,11 +4,13 @@
 
 > **Objetivo:** Induzir uma mudança fora do Terraform e escolher conscientemente entre desfazer ou adotar o novo valor.
 
-![O que o plan mostra quando alguém muda a AWS?](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="O que o plan mostra quando alguém muda a AWS?" width="72%">
 
 ## 🎯 O problema
 
 Uma intervenção em console pode resolver uma urgência sem atualizar o repositório. No próximo plan, a discrepância precisa ser interpretada: a intenção antiga continua correta ou o código deveria acompanhar o que mudou?
+
+**Drift** é quando o que existe diverge do que você declarou, por exemplo após alguém alterar uma tag direto no console. **Refresh** é a consulta que atualiza a visão do Terraform para comparar essas duas situações. Uma mudança deliberada de HCL, por si só, não é uma alteração externa.
 
 ## ⚙️ Como funciona
 

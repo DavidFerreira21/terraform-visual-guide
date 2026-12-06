@@ -6,13 +6,19 @@
 
 ## 🎨 Infográfico
 
-![O que é infraestrutura como código?](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="O que é infraestrutura como código?" width="72%">
 
 ## 📖 Aula teórica
 
+## O que é IaC?
+
+Infraestrutura como código, ou **IaC** (*Infrastructure as Code*), é guardar em arquivos a descrição de recursos como redes, servidores e armazenamento. Você pode revisar a mudança antes de executá-la e manter um histórico. **Terraform** é uma ferramenta de IaC: ele lê essa descrição e conversa com o serviço que oferece os recursos.
+
+Imagine pedir que um espaço para relatórios sempre exista. No console, você entra na tela e clica para criá-lo. No código, você registra o resultado desejado. O Terraform calcula o que falta: **plan** é a proposta, **apply** é a execução e **state** é o registro que liga o que foi declarado ao que é gerenciado. A [aula de state](../codigo-state-real/README.md) volta a essa distinção depois do primeiro ciclo.
+
 ## Intenção não é procedimento
 
-Um comando de console pode dizer *crie um bucket agora*. Um arquivo Terraform descreve *este bucket deve existir com estas propriedades*. A declaração continua útil depois da primeira execução: você pode revisar a próxima mudança no Git e fazer outro plan para comparar a declaração com o estado observado.
+Uma operação no console da AWS pode dizer *crie um bucket agora* (bucket é um contêiner de arquivos no S3, o serviço de armazenamento de objetos da AWS). Um arquivo Terraform descreve *este bucket deve existir com estas propriedades*. A declaração continua útil depois da primeira execução: você pode revisar a próxima mudança no Git e fazer outro plan para comparar a declaração com o estado observado.
 
 Essa diferença evita que toda alteração vire um roteiro manual exclusivo. Ela não elimina a necessidade de autorização, testes ou conhecimento sobre o recurso. Um código revisável pode declarar uma mudança ruim; revisão e validação continuam importantes.
 
@@ -26,7 +32,7 @@ resource "aws_s3_bucket" "relatorios" {
 
 A declaração não lista chamadas à API. O tipo indica que o provider AWS gerencia um bucket; o rótulo `relatorios` é o nome desse bloco **no Terraform**. O nome efetivo na AWS é outro dado. O plan descreve ações; só o apply autoriza executá-las.
 
-Um controller Kubernetes pode reconciliar continuamente. Por padrão, o Terraform **não fica rodando em segundo plano**: o próximo plan/apply precisa ser solicitado por alguém ou por uma automação.
+Por padrão, o Terraform **não fica rodando em segundo plano**. Se alguém alterar algo na AWS depois, o Terraform só vai observar a diferença quando uma pessoa ou uma automação voltar a executar o fluxo.
 
 ## 🧪 Aplicação prática
 

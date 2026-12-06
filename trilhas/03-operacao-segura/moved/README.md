@@ -4,11 +4,13 @@
 
 > **Objetivo:** Renomear um recurso e demonstrar que o mesmo ID permanece no state.
 
-![Como renomear um endereço sem recriar nada?](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="Como renomear um endereço sem recriar nada?" width="72%">
 
 ## 🎯 O problema
 
 O endereço é parte do vínculo. Trocar o rótulo no HCL sem explicar a relação pode parecer ao Terraform uma remoção e uma criação.
+
+**Refatorar** é mudar como o código está organizado sem mudar o resultado que ele entrega. Aqui a mudança é apenas no endereço (o nome que o Terraform usa no state), e não no ID que identifica o objeto. Compare com [importar](../importar/README.md): importar cria um vínculo que não existia; `moved` renomeia um vínculo existente.
 
 ## ⚙️ Como funciona
 

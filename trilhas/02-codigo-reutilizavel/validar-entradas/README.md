@@ -2,7 +2,7 @@
 
 [← Aula anterior](../tipos-e-defaults/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.03](lab/README.md) · [Próxima aula →](../locals-e-outputs/README.md)
 
-![Infográfico: Qual valor pode atravessar o contrato?](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="Infográfico: Qual valor pode atravessar o contrato?" width="72%">
 
 ## Qual valor pode atravessar o contrato?
 
@@ -17,6 +17,8 @@ Tipo e validade não são a mesma coisa. O tipo string aceita qualquer texto; a 
 ### Exemplo interpretado
 
 `contains(["dev", "staging", "prod"], var.ambiente)` responde a uma pergunta objetiva. Uma entrada que não pertence à lista nunca chega à API da AWS nesse projeto.
+
+Coloque essa condição em um bloco `validation` dentro de `variable`, junto com `error_message`. Se o texto digitado for `"prdo"`, ele continua sendo uma string, mas não está na lista. A mensagem pode dizer: “Use dev, staging ou prod”. Primeiro o tipo restringe a **forma**; depois a condição restringe os **valores** aceitáveis.
 
 ## O que observar na prática
 

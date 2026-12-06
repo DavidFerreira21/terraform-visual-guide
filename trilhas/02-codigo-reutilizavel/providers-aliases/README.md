@@ -2,11 +2,13 @@
 
 [← Aula anterior](../compor-modulos/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.13](lab/README.md) · [Próxima aula →](../versoes-e-lockfile/README.md)
 
-![Infográfico: Qual região recebe cada módulo?](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="Infográfico: Qual região recebe cada módulo?" width="72%">
 
 ## Qual região recebe cada módulo?
 
 O nome de origem do provider identifica um plugin, como hashicorp/aws. Uma configuração informa como esse plugin opera. A raiz pode ter uma configuração padrão e outras com alias. O módulo filho declara o plugin de que precisa, e a raiz indica qual configuração ele recebe.
+
+Um **alias** é um apelido para uma segunda configuração do mesmo plugin, não uma segunda instalação. Por exemplo, no bloco `provider "aws"` com `alias = "oeste"`, a raiz passa a poder referenciá-lo como `aws.oeste`. O mapa `providers` na chamada liga o nome que o filho espera à configuração que a raiz escolheu.
 
 ## Leia o desenho
 

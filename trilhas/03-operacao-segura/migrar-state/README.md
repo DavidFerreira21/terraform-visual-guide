@@ -4,11 +4,13 @@
 
 > **Objetivo:** Migrar um state local para um backend S3 e demonstrar que o próximo plan não recria o recurso.
 
-![O que muda quando o state vai para o S3?](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="O que muda quando o state vai para o S3?" width="72%">
 
 ## 🎯 O problema
 
 Quando o state fica só no notebook, outra pessoa pode não ver o vínculo que associa o endereço no código ao objeto já criado. Um backend compartilhado resolve a localização desse vínculo; não muda o provider.
+
+Na [aula de código, state e infraestrutura real](../../01-fundamentos/codigo-state-real/README.md), o vínculo ficou no arquivo local. O **backend** define onde e como esse registro fica guardado. No S3, o **bucket** guarda objetos, e a **chave** é o nome completo daquele objeto. Migrar esse arquivo não move o recurso da AWS e não muda a configuração do provider.
 
 ## ⚙️ Como funciona
 

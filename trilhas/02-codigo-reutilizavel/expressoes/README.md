@@ -2,11 +2,13 @@
 
 [← Aula anterior](../locals-e-outputs/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.05](lab/README.md) · [Próxima aula →](../funcoes/README.md)
 
-![Infográfico: Como derivar outra forma dos dados?](assets/infografico.svg)
+<img src="assets/infografico.webp" alt="Infográfico: Como derivar outra forma dos dados?" width="72%">
 
 ## Como derivar outra forma dos dados?
 
 Expressões transformam dados sem alterar os recursos por si só. Um `for` mapeia ou filtra elementos; uma condicional retorna um entre dois valores; um splat projeta um mesmo atributo sobre uma sequência. Por exemplo, uma coleção de descrições de ambientes pode virar um mapa de nomes de buckets.
+
+Na expressão com `for`, `a` é um nome temporário para cada ambiente, `a.nome` é o valor que entra na nova lista e `if a.ativo` é o filtro. No exemplo do desenho, se QA estiver inativo, o `for` retorna dev e prod; o `[*]` (*splat*) continua lendo os nomes de todos. Uma condicional usa `condição ? valor_se_sim : valor_se_não`.
 
 ## Leia o desenho
 

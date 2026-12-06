@@ -76,3 +76,6 @@ Compatibilidade, migração e diferenças sem repetir o Terraform.
 | 04.02 | Ensaiar uma migração para OpenTofu | [📖 Aula](../trilhas/04-opentofu/migracao-segura/README.md) | [🧪 Lab 04.02](../trilhas/04-opentofu/migracao-segura/lab/README.md) |
 | 04.03 | Criptografia nativa de state e plan | [📖 Aula](../trilhas/04-opentofu/criptografia-nativa/README.md) | [🧪 Lab 04.03](../trilhas/04-opentofu/criptografia-nativa/lab/README.md) |
 | 04.04 | O que o init precisa saber? | [📖 Aula](../trilhas/04-opentofu/sources-e-avaliacao-antecipada/README.md) | [🧪 Lab 04.04](../trilhas/04-opentofu/sources-e-avaliacao-antecipada/lab/README.md) |
+| 04.05 | Providers por região com for_each | [📖 Aula](../trilhas/04-opentofu/provedores-por-regiao/README.md) | [🧪 Lab 04.05](../trilhas/04-opentofu/provedores-por-regiao/lab/README.md) |
+| 04.06 | Recursos opcionais com enabled | [📖 Aula](../trilhas/04-opentofu/recursos-opcionais/README.md) | [🧪 Lab 04.06](../trilhas/04-opentofu/recursos-opcionais/lab/README.md) |
+| 04.07 | Recortar o plan com -exclude | [📖 Aula](../trilhas/04-opentofu/recorte-com-exclude/README.md) | [🧪 Lab 04.07](../trilhas/04-opentofu/recorte-com-exclude/lab/README.md) |

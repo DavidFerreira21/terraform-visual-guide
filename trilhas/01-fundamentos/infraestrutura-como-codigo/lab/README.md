@@ -2,31 +2,49 @@
 
 [↑ Aula](../README.md) · [Camada 01](../../README.md) · [Lab 01.02 →](../../anatomia-projeto/lab/README.md)
 
-## Objetivo e hipótese
+## O que você vai provar
 
-Observe por que a mesma declaração não solicita uma segunda criação depois do primeiro apply. O exemplo local simula uma intenção de configuração de tags de AWS, sem chamar a AWS.
+Você vai declarar um valor, ver o Terraform propor uma mudança, executá-la e confirmar que não precisa criar tudo de novo. O exercício usa `terraform_data`, um recurso embutido no Terraform que guarda valores neste exemplo. **Não usa AWS, não cria servidor e não tem custo de nuvem.**
 
-**Ambiente:** Terraform e terminal; não requer conta AWS e não cria recursos faturáveis. Use uma cópia desta pasta, sem state existente.
+## 1 · Abra a pasta certa
 
-## Experimento
+[Baixe o guia e instale o Terraform](../../../../docs/primeiros-passos.md) se ainda não fez isso. No repositório baixado, abra o terminal nesta pasta, que contém [main.tf](main.tf). Se estiver na raiz do repositório, você pode entrar nela assim:
 
-1. Leia [main.tf](main.tf). Troque o valor de `Environment` por `sandbox`. Antes de rodar, anote: o plan deve criar, editar ou destruir?
-2. Rode `terraform init` e `terraform plan`. Confira que só `terraform_data.intencao` será adicionado.
-3. Rode `terraform apply` e confirme apenas o recurso descrito acima. Rode `terraform plan` de novo sem editar nada.
-4. Edite apenas `Owner`, rode outro plan e **não aplique**. Compare essa proposta com a inicial.
+```bash
+cd trilhas/01-fundamentos/infraestrutura-como-codigo/lab
+```
 
-## Evidência e diagnóstico
+Use uma cópia nova do lab. Abra `main.tf` no editor e troque somente `Environment = "dev"` por `Environment = "sandbox"`. O endereço do recurso continua `terraform_data.intencao`: ele junta o tipo `terraform_data` ao nome local `intencao`.
 
-- [ ] Guarde a ação proposta em cada uma das três leituras: primeiro plan, plan sem mudanças e plan após a edição.
-- [ ] Explique por que o último plan muda o resultado mesmo que nenhum comando tenha sido alterado.
-- O que aconteceria se você ajustasse a palavra no código mas não rodasse Terraform de novo?
-- Se o primeiro plan não propôs criação, havia algum state nessa pasta?
-- Por que uma tag pendente de apply não é evidência de alteração já feita?
+## 2 · Prepare e veja a proposta
+
+```bash
+terraform init
+terraform plan
+```
+
+`init` prepara esta pasta. `plan` só mostra a proposta: procure `terraform_data.intencao`, o sinal `+` de criação e `Plan: 1 to add, 0 to change, 0 to destroy.` Você deve ver `Environment = "sandbox"`. Se aparecer outro endereço ou uma destruição, pare e confira a pasta.
+
+## 3 · Aplique e repita o plan
+
+```bash
+terraform apply
+```
+
+Esse comando calcula o plano novamente e pede confirmação. Leia a proposta da tela; digite `yes` **só se** a única ação ainda for criar `terraform_data.intencao`. Em seguida:
+
+```bash
+terraform plan
+```
+
+Procure `No changes`: o código e o registro local já concordam. O arquivo `terraform.tfstate` guarda o vínculo com o recurso que acabou de ser aplicado.
+
+## 4 · Mude a intenção, não o recurso
+
+Mude `Owner` de `"plataforma"` para `"estudo"` e rode `terraform plan` de novo, sem aplicar. Procure a mudança em `Owner` e um `~`, que significa alteração. Comparar o novo plano com `No changes` é a prova de que editar o arquivo mudou a intenção, não o recurso já registrado.
 
 ## Limpeza
 
-Restaure a edição se quiser. Na pasta desta cópia, rode `terraform plan -destroy`, confira o único endereço de teste e rode `terraform destroy`.
-
-## 🔗 Referência
+Confirme que está na cópia local deste lab. Rode `terraform destroy`, leia o plano que ele mostra e digite `yes` só se listar exclusivamente `terraform_data.intencao`. Na próxima aula você vai descobrir o que cada arquivo da pasta representa.
 
 - [Terraform: introdução](https://developer.hashicorp.com/terraform/intro)
