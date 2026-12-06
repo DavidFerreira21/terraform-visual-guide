@@ -4,7 +4,7 @@
 
 > **Objetivo:** Retirar um objeto do state de origem explicitamente sem destruí-lo; depois reanexá-lo para a limpeza.
 
-<img src="assets/infografico.webp" alt="O que sai quando o recurso sai da gestão?" width="85%">
+<img src="assets/infografico.webp" alt="O que sai quando o recurso sai da gestão?" width="72%">
 
 ## 🎯 O problema
 

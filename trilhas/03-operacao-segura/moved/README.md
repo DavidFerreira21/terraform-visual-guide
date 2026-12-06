@@ -4,7 +4,7 @@
 
 > **Objetivo:** Renomear um recurso e demonstrar que o mesmo ID permanece no state.
 
-<img src="assets/infografico.webp" alt="Como renomear um endereço sem recriar nada?" width="85%">
+<img src="assets/infografico.webp" alt="Como renomear um endereço sem recriar nada?" width="72%">
 
 ## 🎯 O problema
 

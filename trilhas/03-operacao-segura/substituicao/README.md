@@ -4,7 +4,7 @@
 
 > **Objetivo:** Interpretar a ordem de substituição e reconhecer quando criar antes de destruir é inviável.
 
-<img src="assets/infografico.webp" alt="O objeto antigo sai antes de o novo existir?" width="85%">
+<img src="assets/infografico.webp" alt="O objeto antigo sai antes de o novo existir?" width="72%">
 
 ## 🎯 O problema
 

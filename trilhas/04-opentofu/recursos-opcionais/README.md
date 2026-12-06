@@ -2,7 +2,7 @@
 
 [← Aula anterior](../provedores-por-regiao/README.md) · [↑ Camada 04](../README.md) · [🧪 Lab 04.06](lab/README.md) · [Próxima aula →](../recorte-com-exclude/README.md)
 
-<img src="assets/infografico.webp" alt="Uma condição, uma instância Desativar não é pausar. Revise o plan." width="85%">
+<img src="assets/infografico.webp" alt="Uma condição, uma instância Desativar não é pausar. Revise o plan." width="72%">
 
 **Objetivo:** Escolha se uma única instância deve existir, sem transformá-la numa lista de um item.
 

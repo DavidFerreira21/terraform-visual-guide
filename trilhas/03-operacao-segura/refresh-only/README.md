@@ -4,7 +4,7 @@
 
 > **Objetivo:** Comparar os dois modos de plan no mesmo drift e explicar por que um apply de refresh não muda a intenção.
 
-<img src="assets/infografico.webp" alt="Em qual direção a mudança vai?" width="85%">
+<img src="assets/infografico.webp" alt="Em qual direção a mudança vai?" width="72%">
 
 ## 🎯 O problema
 

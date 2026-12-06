@@ -6,7 +6,7 @@
 
 ## 🎨 Infográfico
 
-<img src="assets/infografico.webp" alt="Como ler HCL: blocos, argumentos e expressões" width="85%">
+<img src="assets/infografico.webp" alt="Como ler HCL: blocos, argumentos e expressões" width="72%">
 
 ## 📖 Aula teórica
 

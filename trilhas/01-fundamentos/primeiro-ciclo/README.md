@@ -6,7 +6,7 @@
 
 ## 🎨 Infográfico
 
-<img src="assets/infografico.webp" alt="Primeiro ciclo: init, fmt, validate, plan e apply" width="85%">
+<img src="assets/infografico.webp" alt="Primeiro ciclo: init, fmt, validate, plan e apply" width="72%">
 
 ## 📖 Aula teórica
 

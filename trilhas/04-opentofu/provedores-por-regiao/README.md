@@ -2,7 +2,7 @@
 
 [← Aula anterior](../sources-e-avaliacao-antecipada/README.md) · [↑ Camada 04](../README.md) · [🧪 Lab 04.05](lab/README.md) · [Próxima aula →](../recursos-opcionais/README.md)
 
-<img src="assets/infografico.webp" alt="Uma configuração por chave Retire os recursos antes da configuração de provider." width="85%">
+<img src="assets/infografico.webp" alt="Uma configuração por chave Retire os recursos antes da configuração de provider." width="72%">
 
 **Objetivo:** Escolha uma configuração AWS por região sem repetir um bloco para cada uma.
 

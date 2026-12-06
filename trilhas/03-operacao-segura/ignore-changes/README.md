@@ -4,7 +4,7 @@
 
 > **Objetivo:** Mostrar o efeito de ignorar apenas uma tag que um segundo sistema está autorizado a escrever.
 
-<img src="assets/infografico.webp" alt="Quando outro sistema pode gerir um atributo?" width="85%">
+<img src="assets/infografico.webp" alt="Quando outro sistema pode gerir um atributo?" width="72%">
 
 ## 🎯 O problema
 

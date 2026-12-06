@@ -2,7 +2,7 @@
 
 [← Aula anterior](../contrato-do-modulo/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.11](lab/README.md) · [Próxima aula →](../compor-modulos/README.md)
 
-<img src="assets/infografico.webp" alt="Infográfico: Como transformar uma configuração numa unidade reutilizável?" width="85%">
+<img src="assets/infografico.webp" alt="Infográfico: Como transformar uma configuração numa unidade reutilizável?" width="72%">
 
 ## Como transformar uma configuração numa unidade reutilizável?
 

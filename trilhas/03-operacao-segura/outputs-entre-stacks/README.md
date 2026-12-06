@@ -4,7 +4,7 @@
 
 > **Objetivo:** Comparar acoplamento por state com uma interface explícita e ler um parâmetro sem dar acesso ao state do produtor.
 
-<img src="assets/infografico.webp" alt="O consumidor precisa do state ou de um único dado?" width="85%">
+<img src="assets/infografico.webp" alt="O consumidor precisa do state ou de um único dado?" width="72%">
 
 ## 🎯 O problema
 

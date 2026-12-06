@@ -4,7 +4,7 @@
 
 > **Objetivo:** Demonstrar com um valor fictício a diferença entre ocultar dados na interface e evitar a persistência.
 
-<img src="assets/infografico.webp" alt="Por que sensitive não protege o arquivo de state?" width="85%">
+<img src="assets/infografico.webp" alt="Por que sensitive não protege o arquivo de state?" width="72%">
 
 ## 🎯 O problema
 

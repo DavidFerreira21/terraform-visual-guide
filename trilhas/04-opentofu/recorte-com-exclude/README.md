@@ -2,7 +2,7 @@
 
 [← Aula anterior](../recursos-opcionais/README.md) · [↑ Camada 04](../README.md) · [🧪 Lab 04.07](lab/README.md)
 
-<img src="assets/infografico.webp" alt="O que mais fica de fora? Volte ao plan completo antes de concluir." width="85%">
+<img src="assets/infografico.webp" alt="O que mais fica de fora? Volte ao plan completo antes de concluir." width="72%">
 
 **Objetivo:** Entenda por que excluir uma dependência também tira do plano quem precisa dela.
 

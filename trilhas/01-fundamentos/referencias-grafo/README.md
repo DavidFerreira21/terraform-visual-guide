@@ -6,7 +6,7 @@
 
 ## 🎨 Infográfico
 
-<img src="assets/infografico.webp" alt="Referências entre recursos e grafo" width="85%">
+<img src="assets/infografico.webp" alt="Referências entre recursos e grafo" width="72%">
 
 ## 📖 Aula teórica
 

@@ -6,7 +6,7 @@
 
 ## 🎨 Infográfico
 
-<img src="assets/infografico.webp" alt="Como funciona a destruição" width="85%">
+<img src="assets/infografico.webp" alt="Como funciona a destruição" width="72%">
 
 ## 📖 Aula teórica
 

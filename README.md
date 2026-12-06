@@ -11,7 +11,7 @@ Uma trilha prática e visual em português, com **AWS** como referência e uma c
 </div>
 
 <p align="center">
-  <img src="assets/capa.webp" alt="Terraform Visual Guide: 50 aulas nas camadas Fundamentos, Código reutilizável, Operação segura e OpenTofu." width="85%">
+  <img src="assets/capa.webp" alt="Terraform Visual Guide: 50 aulas nas camadas Fundamentos, Código reutilizável, Operação segura e OpenTofu." width="72%">
 </p>
 
 ## É seu primeiro contato com Terraform?

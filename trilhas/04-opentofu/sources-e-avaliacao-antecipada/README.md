@@ -2,7 +2,7 @@
 
 [← Anterior](../criptografia-nativa/README.md) · [↑ Camada 04](../README.md) · [🧪 Lab 04.04](lab/README.md) · [Próxima: providers por região →](../provedores-por-regiao/README.md)
 
-<img src="assets/infografico.webp" alt="Uma entrada conhecida no init seleciona o módulo antes do plan" width="85%">
+<img src="assets/infografico.webp" alt="Uma entrada conhecida no init seleciona o módulo antes do plan" width="72%">
 
 **Objetivo:** usar uma entrada conhecida na inicialização para escolher o source de um módulo, e reconhecer como a sintaxe difere entre as versões testadas.
 

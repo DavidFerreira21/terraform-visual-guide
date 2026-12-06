@@ -4,7 +4,7 @@
 
 > **Objetivo:** Recuperar uma versão antiga do objeto de state em um ensaio isolado e avaliar o que o Terraform proporia.
 
-<img src="assets/infografico.webp" alt="O que você recupera ao restaurar um snapshot?" width="85%">
+<img src="assets/infografico.webp" alt="O que você recupera ao restaurar um snapshot?" width="72%">
 
 ## 🎯 O problema
 

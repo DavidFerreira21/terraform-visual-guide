@@ -2,7 +2,7 @@
 
 [← Aula anterior](../precedencia-variaveis/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.02](lab/README.md) · [Próxima aula →](../validar-entradas/README.md)
 
-<img src="assets/infografico.webp" alt="Infográfico: Que forma a entrada deve ter?" width="85%">
+<img src="assets/infografico.webp" alt="Infográfico: Que forma a entrada deve ter?" width="72%">
 
 ## Que forma a entrada deve ter?
 

@@ -4,7 +4,7 @@
 
 > **Objetivo:** Demonstrar que targeting pode esconder mudanças relevantes e usar o plano completo como verificação final.
 
-<img src="assets/infografico.webp" alt="Que parte do plano fica de fora com -target?" width="85%">
+<img src="assets/infografico.webp" alt="Que parte do plano fica de fora com -target?" width="72%">
 
 ## 🎯 O problema
 

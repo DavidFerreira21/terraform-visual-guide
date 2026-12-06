@@ -4,7 +4,7 @@
 
 > **Objetivo:** Observar a segunda execução falhar ou aguardar enquanto a primeira mantém o lock do mesmo state.
 
-<img src="assets/infografico.webp" alt="O que acontece quando duas operações disputam o state?" width="85%">
+<img src="assets/infografico.webp" alt="O que acontece quando duas operações disputam o state?" width="72%">
 
 ## 🎯 O problema
 

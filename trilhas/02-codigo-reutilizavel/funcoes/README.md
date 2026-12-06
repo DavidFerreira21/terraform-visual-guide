@@ -2,7 +2,7 @@
 
 [← Aula anterior](../expressoes/README.md) · [Camada 02](../README.md) · [🧪 Lab 02.06](lab/README.md) · [Próxima aula →](../count-e-for-each/README.md)
 
-<img src="assets/infografico.webp" alt="Infográfico: Como descobrir a função certa sem decorar?" width="85%">
+<img src="assets/infografico.webp" alt="Infográfico: Como descobrir a função certa sem decorar?" width="72%">
 
 ## O que é uma função?
 

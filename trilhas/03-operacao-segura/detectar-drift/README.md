@@ -4,7 +4,7 @@
 
 > **Objetivo:** Induzir uma mudança fora do Terraform e escolher conscientemente entre desfazer ou adotar o novo valor.
 
-<img src="assets/infografico.webp" alt="O que o plan mostra quando alguém muda a AWS?" width="85%">
+<img src="assets/infografico.webp" alt="O que o plan mostra quando alguém muda a AWS?" width="72%">
 
 ## 🎯 O problema
 

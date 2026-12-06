@@ -6,7 +6,7 @@
 
 ## 🎨 Infográfico
 
-<img src="assets/infografico.webp" alt="Como ler um plan" width="85%">
+<img src="assets/infografico.webp" alt="Como ler um plan" width="72%">
 
 ## 📖 Aula teórica
 

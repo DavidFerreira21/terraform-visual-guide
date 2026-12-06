@@ -6,7 +6,7 @@
 
 ## 🎨 Infográfico
 
-<img src="assets/infografico.webp" alt="O que é infraestrutura como código?" width="85%">
+<img src="assets/infografico.webp" alt="O que é infraestrutura como código?" width="72%">
 
 ## 📖 Aula teórica
 
