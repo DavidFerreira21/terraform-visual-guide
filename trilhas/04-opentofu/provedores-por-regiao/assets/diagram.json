@@ -1,0 +1,20 @@
+{
+  "title": "Providers por região",
+  "subtitle": "Uma configuração por chave",
+  "nodes": [
+    [
+      "Mapa de regiões",
+      "sa-east-1 e us-east-1"
+    ],
+    [
+      "Provider AWS",
+      "Uma configuração por chave"
+    ],
+    [
+      "Recurso",
+      "Seleciona o provider da mesma chave"
+    ]
+  ],
+  "footer": "Retire os recursos antes da configuração de provider.",
+  "layout": "flow"
+}

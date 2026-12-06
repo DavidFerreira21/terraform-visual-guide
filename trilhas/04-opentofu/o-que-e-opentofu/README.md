@@ -25,6 +25,16 @@ Se você chegou direto aqui, faça antes pelo menos o [primeiro ciclo de Terrafo
 
 Por exemplo, uma configuração de S3 feita apenas com atributos suportados pela versão escolhida do provider AWS pode sair intacta da migração. Ainda assim, teste com as versões exatas do CLI e do provider e revise o plan. Já ativar a criptografia nativa de state no OpenTofu muda o que outro executor consegue ler. O lab retira essas variáveis de propósito: usa só o recurso embutido `terraform_data` e dois states locais independentes.
 
+## Quais diferenças valem praticar?
+
+- [Criptografia de state e plan](../criptografia-nativa/README.md): proteger os arquivos antes de gravar, não só ocultar a saída.
+- [Avaliação no init](../sources-e-avaliacao-antecipada/README.md): ambos os motores testados aceitam o exemplo, mas o Terraform precisa de `const = true` naquele caso.
+- [Providers por região](../provedores-por-regiao/README.md): iterar configurações num módulo comum, sem confundir com HCP Stacks.
+- [Recursos opcionais](../recursos-opcionais/README.md): controlar uma única instância com `enabled`, sem índice de `count`.
+- [Recorte por exclusão](../recorte-com-exclude/README.md): observar quais dependentes também ficam fora do plan.
+
+As comparações valem para as versões indicadas nos labs. Se o seu time usa outras versões, repita o teste na cópia antes de adotar a sintaxe.
+
 ## Revise
 
 1. Quais três partes, além do HCL, você checaria antes de trocar o executor?

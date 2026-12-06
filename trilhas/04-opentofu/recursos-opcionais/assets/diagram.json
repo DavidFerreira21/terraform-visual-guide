@@ -1,0 +1,20 @@
+{
+  "title": "Recursos opcionais",
+  "subtitle": "Uma condição, uma instância",
+  "nodes": [
+    [
+      "enabled = true",
+      "Recurso tem endereço sem índice"
+    ],
+    [
+      "enabled = false",
+      "Referência null"
+    ],
+    [
+      "Se já existe",
+      "Desativar pode propor destruição"
+    ]
+  ],
+  "footer": "Desativar não é pausar. Revise o plan.",
+  "layout": "compare"
+}

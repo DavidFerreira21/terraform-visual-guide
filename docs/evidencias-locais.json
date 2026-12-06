@@ -45,5 +45,8 @@
   "04.01": "Terraform 1.17.2 e OpenTofu 1.13.11, local: configuração simples comparada sem AWS.",
   "04.02": "Terraform 1.17.2 → OpenTofu 1.13.11, local: cópia isolada, no-op inicial e escrita apenas na cópia.",
   "04.03": "OpenTofu 1.13.11, local: migração, state e plan cifrados e leitura rejeitada com chave errada.",
-  "04.04": "Terraform 1.17.2 e OpenTofu 1.13.11, local: diferença de declaração para source derivado de variável."
+  "04.04": "Terraform 1.17.2 e OpenTofu 1.13.11, local: diferença de declaração para source derivado de variável.",
+  "04.05": "OpenTofu 1.13.11 e Terraform 1.17.2, local: provider embutido iterado; duas criações propostas no OpenTofu e erro de sintaxe esperado no Terraform. Sem AWS.",
+  "04.06": "OpenTofu 1.13.11 e Terraform 1.17.2, local: endereços sem índice e com count; false em state vazio e proposta de destruição após criação local. Limpeza executada.",
+  "04.07": "OpenTofu 1.13.11 e Terraform 1.17.2, local: plan completo, exclude com dependentes fora e target com dependências dentro; Terraform rejeitou a flag exclude."
 }
