@@ -4,7 +4,7 @@
 
 > **Objetivo:** Provocar uma falha depois de uma primeira ação e recuperar com um novo plan baseado no state atualizado.
 
-![O que já mudou se o apply falha no meio?](assets/infografico.svg)
+![O que já mudou se o apply falha no meio?](assets/infografico.webp)
 
 ## 🎯 O problema
 

@@ -4,7 +4,7 @@
 
 > **Objetivo:** Importar um bucket preexistente e revisar um plan sem reconfiguração indesejada.
 
-![Como criar um vínculo sem criar outro recurso?](assets/infografico.svg)
+![Como criar um vínculo sem criar outro recurso?](assets/infografico.webp)
 
 ## 🎯 O problema
 

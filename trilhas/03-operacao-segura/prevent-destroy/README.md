@@ -4,7 +4,7 @@
 
 > **Objetivo:** Comprovar que a proteção bloqueia uma destruição enquanto o bloco está no código e identificar seu limite.
 
-![Onde a proteção contra destruição vale?](assets/infografico.svg)
+![Onde a proteção contra destruição vale?](assets/infografico.webp)
 
 ## 🎯 O problema
 

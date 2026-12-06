@@ -4,7 +4,7 @@
 
 > **Objetivo:** Demonstrar que targeting pode esconder mudanças relevantes e usar o plano completo como verificação final.
 
-![Que parte do plano fica de fora com -target?](assets/infografico.svg)
+![Que parte do plano fica de fora com -target?](assets/infografico.webp)
 
 ## 🎯 O problema
 
