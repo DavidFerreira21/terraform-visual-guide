@@ -6,7 +6,7 @@
 
 ## 🎨 Infográfico
 
-![Como funciona a destruição](assets/infografico.svg)
+![Como funciona a destruição](assets/infografico.webp)
 
 ## 📖 Aula teórica
 

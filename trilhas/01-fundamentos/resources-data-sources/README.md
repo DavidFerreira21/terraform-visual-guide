@@ -6,7 +6,7 @@
 
 ## 🎨 Infográfico
 
-![Resources vs. data sources](assets/infografico.svg)
+![Resources vs. data sources](assets/infografico.webp)
 
 ## 📖 Aula teórica
 

@@ -6,7 +6,7 @@
 
 ## 🎨 Infográfico
 
-![Como ler um plan](assets/infografico.svg)
+![Como ler um plan](assets/infografico.webp)
 
 ## 📖 Aula teórica
 

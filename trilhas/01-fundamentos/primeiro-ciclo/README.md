@@ -6,7 +6,7 @@
 
 ## 🎨 Infográfico
 
-![Primeiro ciclo: init, fmt, validate, plan e apply](assets/infografico.svg)
+![Primeiro ciclo: init, fmt, validate, plan e apply](assets/infografico.webp)
 
 ## 📖 Aula teórica
 

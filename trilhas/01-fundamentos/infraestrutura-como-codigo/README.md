@@ -6,7 +6,7 @@
 
 ## 🎨 Infográfico
 
-![O que é infraestrutura como código?](assets/infografico.svg)
+![O que é infraestrutura como código?](assets/infografico.webp)
 
 ## 📖 Aula teórica
 

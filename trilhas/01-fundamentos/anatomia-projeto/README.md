@@ -6,7 +6,7 @@
 
 ## 🎨 Infográfico
 
-![Anatomia de um projeto Terraform](assets/infografico.svg)
+![Anatomia de um projeto Terraform](assets/infografico.webp)
 
 ## 📖 Aula teórica
 

@@ -6,7 +6,7 @@
 
 ## 🎨 Infográfico
 
-![Referências entre recursos e grafo](assets/infografico.svg)
+![Referências entre recursos e grafo](assets/infografico.webp)
 
 ## 📖 Aula teórica
 

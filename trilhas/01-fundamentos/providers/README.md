@@ -6,7 +6,7 @@
 
 ## 🎨 Infográfico
 
-![Providers e autenticação AWS](assets/infografico.svg)
+![Providers e autenticação AWS](assets/infografico.webp)
 
 ## 📖 Aula teórica
 

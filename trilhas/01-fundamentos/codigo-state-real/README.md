@@ -6,7 +6,7 @@
 
 ## 🎨 Infográfico
 
-![Código, state e infraestrutura real](assets/infografico.svg)
+![Código, state e infraestrutura real](assets/infografico.webp)
 
 ## 📖 Aula teórica
 
