@@ -11,7 +11,14 @@ Remova o bucket vazio do Lab 01.07 sem atingir outro projeto. O plan precisa mos
 ## Experimento
 
 1. Rode `aws sts get-caller-identity` e compare com sua conta esperada. Rode `terraform state list`. Anote o bucket com `terraform output -raw bucket_nome` antes de removê-lo.
-2. Rode `terraform plan -destroy -out=destruicao.tfplan` e `terraform show destruicao.tfplan`. O plano deve ter **0 a adicionar, 0 a alterar, 3 a destruir**, todos os endereços do Lab 01.07. Se o número divergir após uma falha parcial, pare e investigue quais endereços restaram; não adote a contagem como substituto da identificação.
+2. Salve e confira a proposta de remoção:
+
+   ```bash
+   terraform plan -destroy -out=destruicao.tfplan
+   terraform show destruicao.tfplan
+   ```
+
+   O plano deve ter **0 a adicionar, 0 a alterar, 3 a destruir**, exatamente `aws_s3_bucket.aula`, `aws_s3_bucket_versioning.aula` e `aws_s3_bucket_public_access_block.aula`. Se o número divergir após uma falha parcial, pare e investigue quais endereços restaram; não adote a contagem como substituto da identificação.
 3. Se o plano estiver correto, escolha `terraform apply destruicao.tfplan` (sem nova confirmação) ou, se preferir a confirmação interativa, rode `terraform destroy` e **revise o novo plano**. Não use `-auto-approve`.
 4. Rode `terraform state list` e confirme que não há endereços. Com a mesma credencial que conseguia listar o bucket antes, confira também no Console AWS que ele deixou de existir. Opcional: compare a resposta de `aws s3api head-bucket --bucket "<nome-do-bucket>" --region us-east-1` antes e depois. Uma resposta 403 isolada não prova exclusão.
 

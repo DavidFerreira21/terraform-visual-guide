@@ -11,7 +11,14 @@ Localize o mesmo bucket em três lugares. O endereço do recurso deve coincidir 
 ## Experimento
 
 1. Na pasta do Lab 01.07, leia `main.tf`; anote o endereço local e o prefixo. Confirme o perfil esperado com `aws sts get-caller-identity`.
-2. Rode `terraform state list` e `terraform state show aws_s3_bucket.aula`. Anote o `id`, sem divulgar outros detalhes do state.
+2. Consulte os endereços e o objeto registrado pelo Terraform:
+
+   ```bash
+   terraform state list
+   terraform state show aws_s3_bucket.aula
+   ```
+
+   Anote o `id`, sem copiar outros campos do state. Se não encontrar o endereço, pare e confira a pasta do lab 01.07.
 3. Rode `terraform output -raw bucket_nome`. Com esse valor, rode `aws s3api get-bucket-versioning --bucket "<nome-do-bucket>" --region us-east-1` ou abra o próprio bucket no Console AWS.
 4. Localize a associação ao bucket em `terraform state show aws_s3_bucket_versioning.aula`. Desenhe três caixas: HCL, state e API. Ligue endereço e ID com setas diferentes.
 

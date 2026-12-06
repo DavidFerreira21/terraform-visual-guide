@@ -18,6 +18,16 @@ O Terraform lê arquivos que descrevem a infraestrutura desejada, como um bucket
 
 Se o terminal não reconhecer `terraform`, volte à instalação antes de continuar. Se o Terraform reclamar que não encontrou configuração, confira se você entrou na pasta do lab que contém `main.tf`, não na raiz do repositório.
 
+## Faça as três primeiras aulas sem AWS
+
+| Aula | Antes de seguir, você consegue explicar… |
+| --- | --- |
+| [01.01 · Infraestrutura como código](../trilhas/01-fundamentos/infraestrutura-como-codigo/README.md) | Por que o primeiro plan propõe criar algo e por que o segundo não precisa mudar nada. |
+| [01.02 · Anatomia do projeto](../trilhas/01-fundamentos/anatomia-projeto/README.md) | Por que mover um bloco de arquivo não muda o endereço do recurso. |
+| [01.03 · Leitura de HCL](../trilhas/01-fundamentos/ler-hcl/README.md) | Por que `var.ambiente` busca um valor e `"var.ambiente"` é apenas texto. |
+
+Abra uma cópia nova da pasta de cada lab. Não leve o `terraform.tfstate` do lab anterior para ela. Se ainda não tem sandbox, o próximo experimento inteiramente local em Fundamentos é [01.08 · Como ler um plan](../trilhas/01-fundamentos/ler-plan/README.md); leia a teoria das aulas intermediárias e volte às práticas AWS quando tiver acesso.
+
 ## Como o curso avança
 
 | Etapa | O que você aprende antes de seguir |
