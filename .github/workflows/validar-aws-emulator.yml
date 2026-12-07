@@ -4,6 +4,7 @@ on:
     paths:
       - '.github/workflows/validar-aws-emulator.yml'
       - 'scripts/*aws-emulator*.sh'
+      - 'trilhas/01-fundamentos/aws-emulator/**'
       - 'trilhas/01-fundamentos/primeiro-ciclo/lab/**'
       - 'trilhas/01-fundamentos/resources-data-sources/lab/**'
       - 'trilhas/01-fundamentos/referencias-grafo/lab/**'
@@ -30,5 +31,5 @@ jobs:
           echo "1ce4cfdb0ed971df70ac531658bcd0bc2489eedf648f6514e72377d1227ddc1f  $RUNNER_TEMP/aws-emulator.deb" | sha256sum -c -
           dpkg-deb -x "$RUNNER_TEMP/aws-emulator.deb" "$RUNNER_TEMP/aws-emulator"
           echo "$RUNNER_TEMP/aws-emulator/opt/aws-emulator/bin" >> "$GITHUB_PATH"
-      - name: Testar criação, state e destruição sem conta AWS
+      - name: Testar a sessão local e os labs emulados
         run: bash scripts/check-aws-emulator.sh

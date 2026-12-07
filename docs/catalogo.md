@@ -12,13 +12,14 @@ Do primeiro arquivo HCL à primeira mudança na AWS.
 | 01.02 | Anatomia de um projeto Terraform | [📖 Aula](../trilhas/01-fundamentos/anatomia-projeto/README.md) | [🧪 Lab 01.02](../trilhas/01-fundamentos/anatomia-projeto/lab/README.md) |
 | 01.03 | Como ler HCL: blocos, argumentos e expressões | [📖 Aula](../trilhas/01-fundamentos/ler-hcl/README.md) | [🧪 Lab 01.03](../trilhas/01-fundamentos/ler-hcl/lab/README.md) |
 | 01.04 | Providers e autenticação AWS | [📖 Aula](../trilhas/01-fundamentos/providers/README.md) | [🧪 Lab 01.04](../trilhas/01-fundamentos/providers/lab/README.md) |
-| 01.05 | Resources vs. data sources | [📖 Aula](../trilhas/01-fundamentos/resources-data-sources/README.md) | [🧪 Lab 01.05](../trilhas/01-fundamentos/resources-data-sources/lab/README.md) |
-| 01.06 | Referências entre recursos e grafo | [📖 Aula](../trilhas/01-fundamentos/referencias-grafo/README.md) | [🧪 Lab 01.06](../trilhas/01-fundamentos/referencias-grafo/lab/README.md) |
-| 01.07 | Primeiro ciclo: init, fmt, validate, plan e apply | [📖 Aula](../trilhas/01-fundamentos/primeiro-ciclo/README.md) | [🧪 Lab 01.07](../trilhas/01-fundamentos/primeiro-ciclo/lab/README.md) |
-| 01.08 | Como ler um plan | [📖 Aula](../trilhas/01-fundamentos/ler-plan/README.md) | [🧪 Lab 01.08](../trilhas/01-fundamentos/ler-plan/lab/README.md) |
-| 01.09 | O que o Terraform só sabe depois do apply? | [📖 Aula](../trilhas/01-fundamentos/known-after-apply/README.md) | [🧪 Lab 01.09](../trilhas/01-fundamentos/known-after-apply/lab/README.md) |
-| 01.10 | Código, state e infraestrutura real | [📖 Aula](../trilhas/01-fundamentos/codigo-state-real/README.md) | [🧪 Lab 01.10](../trilhas/01-fundamentos/codigo-state-real/lab/README.md) |
-| 01.11 | Como funciona a destruição | [📖 Aula](../trilhas/01-fundamentos/destruicao-segura/README.md) | [🧪 Lab 01.11](../trilhas/01-fundamentos/destruicao-segura/lab/README.md) |
+| 01.05 | AWS Emulator: Terraform sem uma conta AWS | [📖 Aula](../trilhas/01-fundamentos/aws-emulator/README.md) | [🧪 Lab 01.05](../trilhas/01-fundamentos/aws-emulator/lab/README.md) |
+| 01.06 | Resources vs. data sources | [📖 Aula](../trilhas/01-fundamentos/resources-data-sources/README.md) | [🧪 Lab 01.06](../trilhas/01-fundamentos/resources-data-sources/lab/README.md) |
+| 01.07 | Referências entre recursos e grafo | [📖 Aula](../trilhas/01-fundamentos/referencias-grafo/README.md) | [🧪 Lab 01.07](../trilhas/01-fundamentos/referencias-grafo/lab/README.md) |
+| 01.08 | Primeiro ciclo: init, fmt, validate, plan e apply | [📖 Aula](../trilhas/01-fundamentos/primeiro-ciclo/README.md) | [🧪 Lab 01.08](../trilhas/01-fundamentos/primeiro-ciclo/lab/README.md) |
+| 01.09 | Como ler um plan | [📖 Aula](../trilhas/01-fundamentos/ler-plan/README.md) | [🧪 Lab 01.09](../trilhas/01-fundamentos/ler-plan/lab/README.md) |
+| 01.10 | O que o Terraform só sabe depois do apply? | [📖 Aula](../trilhas/01-fundamentos/known-after-apply/README.md) | [🧪 Lab 01.10](../trilhas/01-fundamentos/known-after-apply/lab/README.md) |
+| 01.11 | Código, state e infraestrutura real | [📖 Aula](../trilhas/01-fundamentos/codigo-state-real/README.md) | [🧪 Lab 01.11](../trilhas/01-fundamentos/codigo-state-real/lab/README.md) |
+| 01.12 | Como funciona a destruição | [📖 Aula](../trilhas/01-fundamentos/destruicao-segura/README.md) | [🧪 Lab 01.12](../trilhas/01-fundamentos/destruicao-segura/lab/README.md) |
 
 ## 02 · Código reutilizável
 

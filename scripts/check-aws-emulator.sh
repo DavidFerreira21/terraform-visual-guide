@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Exercita o mesmo HCL que o aluno usa na sequência 01.07, 01.10 e 01.11.
+# Exercita o mesmo HCL que o aluno usa na sequência 01.08, 01.11 e 01.12.
 set -euo pipefail
 root=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)
 if [[ -n ${AWS_ENDPOINT_URL:-} || -n ${AWS_PROFILE:-} ]]; then
@@ -19,6 +19,17 @@ for _ in {1..40}; do
   if ! kill -0 "$pid" 2>/dev/null; then cat "$work/emulator.log" >&2; exit 1; fi
   sleep 0.5
 done
+
+# Lab 01.05: confirme as duas leituras ensinadas, sem usar configuração do usuário.
+AWS_PROFILE=tvg-perfil-invalido AWS_ACCESS_KEY_ID=tvg-chave-invalida \
+  AWS_SECRET_ACCESS_KEY=tvg-chave-invalida AWS_ENDPOINT_URL=https://invalid.example \
+  bash "$root/scripts/aws-emulator-shell.sh" bash --noprofile --norc -euc '
+    [[ -z ${AWS_PROFILE:-} && -z ${AWS_ACCESS_KEY_ID:-} && -z ${AWS_SECRET_ACCESS_KEY:-} ]]
+    [[ $AWS_ENDPOINT_URL = https://127.0.0.1:9297 ]]
+    [[ $(aws sts get-caller-identity --query Account --output text) = "$TF_VAR_sandbox_account_id" ]]
+    aws s3api list-buckets --query "Buckets[].Name" --output json | jq -e ". == []"
+    echo "01.05: identidade e lista de buckets verificadas em uma sessão isolada."
+  '
 
 cd "$work/lab"
 bash "$root/scripts/aws-emulator-shell.sh" bash --noprofile --norc -euc '
@@ -47,7 +58,7 @@ bash "$root/scripts/aws-emulator-shell.sh" bash --noprofile --norc -euc '
   terraform apply -input=false destroy.tfplan
   [[ -z $(terraform state list) ]]
   aws s3api list-buckets --output json | jq -e --arg bucket "$bucket" '"'"'all(.Buckets[]; .Name != $bucket)'"'"'
-  echo "01.07, 01.10 e 01.11: criação, consulta, no-op e exclusão verificados."
+  echo "01.08, 01.11 e 01.12: criação, consulta, no-op e exclusão verificados."
 ' check "$@"
 
 # Cada roteiro recebe uma cópia limpa e nunca aplica o plano.
@@ -72,7 +83,7 @@ for lab in resources-data-sources referencias-grafo; do
       terraform show -json read.tfplan | jq -e '"'"'
         all(.resource_changes[]?; .change.actions != ["create"])
       '"'"'
-      echo "01.05: leitura de identidade, criação proposta e remoção da proposta verificadas."
+      echo "01.06: leitura de identidade, criação proposta e remoção da proposta verificadas."
     else
       terraform graph >antes.dot
       edge='"'"'"aws_s3_bucket_versioning.aula" -> "aws_s3_bucket.aula"'"'"'
@@ -88,7 +99,7 @@ for lab in resources-data-sources referencias-grafo; do
       python3 -c '"'"'from pathlib import Path; p=Path("main.tf"); a,b,c=p.read_text().split("\nresource "); p.write_text(a.rstrip()+"\n\nresource "+c.rstrip()+"\n\nresource "+b)'"'"'
       terraform graph >reordenado.dot
       grep -F "$edge" reordenado.dot
-      echo "01.06: grafo com referência e mesma dependência após reordenação verificados."
+      echo "01.07: grafo com referência e mesma dependência após reordenação verificados."
     fi
   ' check "$@"
 done

@@ -1,4 +1,4 @@
-# 01.06 · Referências entre recursos e grafo
+# 01.07 · Referências entre recursos e grafo
 
 [⌂ Início](../../../README.md) · [↑ Camada 01](../README.md)
 
@@ -30,7 +30,7 @@ Isso exige o ID do bucket e liga os dois nós do grafo. Se os blocos forem embar
 
 ## 🧪 Aplicação prática
 
-[🧪 Lab 01.06 — Referências entre recursos e grafo](lab/README.md)
+[🧪 Lab 01.07 — Referências entre recursos e grafo](lab/README.md)
 
 ## ✅ Revisão do aprendizado
 

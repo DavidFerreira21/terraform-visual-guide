@@ -1,6 +1,6 @@
-# 🧪 Lab 01.08 · Como ler um plan
+# 🧪 Lab 01.09 · Como ler um plan
 
-[← Lab 01.07](../../primeiro-ciclo/lab/README.md) · [↑ Aula](../README.md) · [Camada 01](../../README.md) · [Lab 01.09 →](../../known-after-apply/lab/README.md)
+[← Lab 01.08](../../primeiro-ciclo/lab/README.md) · [↑ Aula](../README.md) · [Camada 01](../../README.md) · [Lab 01.10 →](../../known-after-apply/lab/README.md)
 
 ## Objetivo e hipótese
 

@@ -1,6 +1,6 @@
-# 🧪 Lab 01.06 · Referências entre recursos e grafo
+# 🧪 Lab 01.07 · Referências entre recursos e grafo
 
-[← Lab 01.05](../../resources-data-sources/lab/README.md) · [↑ Aula](../README.md) · [Camada 01](../../README.md) · [Lab 01.07 →](../../primeiro-ciclo/lab/README.md)
+[← Lab 01.06](../../resources-data-sources/lab/README.md) · [↑ Aula](../README.md) · [Camada 01](../../README.md) · [Lab 01.08 →](../../primeiro-ciclo/lab/README.md)
 
 ## Objetivo e hipótese
 
@@ -8,7 +8,7 @@ Gere dois grafos no Terraform. A ordem lógica deve mudar quando você troca um 
 
 **Ambiente:** Terraform, acesso para baixar o provider, Graphviz opcional para visualizar. O passo de plan requer credenciais AWS de sandbox verificadas e as variáveis de perfil/conta. Só o grafo pode ser inspecionado sem conta; o lab não cria recursos.
 
-**Modo sem conta AWS:** abra uma cópia limpa deste lab na sessão do [AWS Emulator](../../../../docs/aws-emulator.md). O script já configura o endpoint e a conta esperada; não defina perfil real. Aqui também é só `plan`: não rode `apply`.
+**Modo sem conta AWS:** abra uma cópia limpa deste lab na sessão do [AWS Emulator](../../aws-emulator/lab/README.md). O script já configura o endpoint e a conta esperada; não defina perfil real. Aqui também é só `plan`: não rode `apply`.
 
 ## Experimento
 

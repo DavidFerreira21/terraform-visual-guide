@@ -5,7 +5,7 @@
 <rect x="2" y="2" width="816" height="586" rx="26" fill="#fbfaff" stroke="#e4dbff" stroke-width="2"/>
 <rect x="24" y="23" width="772" height="153" rx="22" fill="#251a49" stroke="none" stroke-width="2"/>
 <rect x="46" y="42" width="236" height="30" rx="15" fill="#4f3a87" stroke="none" stroke-width="2"/>
-<text x="60" y="63" text-anchor="start" font-size="13" fill="#fff" font-weight="700">GUIA VISUAL  /  AULA 01.10</text>
+<text x="60" y="63" text-anchor="start" font-size="13" fill="#fff" font-weight="700">GUIA VISUAL  /  AULA 01.11</text>
 <path d="M731 43l16 9v18l-16-9z M750 54l16 9v18l-16-9z M750 76l16 9v17l-16-9z" fill="#ccb4ff"/>
 <text x="46" y="117" text-anchor="start" font-size="40" fill="#fff" font-weight="700">Código, state e real</text>
 <text x="47" y="149" text-anchor="start" font-size="17" fill="#ded4fa" font-weight="400">Por que existem três representações?</text>

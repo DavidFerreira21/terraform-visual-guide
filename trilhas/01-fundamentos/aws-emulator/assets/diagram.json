@@ -1,0 +1,12 @@
+{
+  "title": "AWS Emulator",
+  "subtitle": "Como praticar sem uma conta AWS?",
+  "nodes": [
+    ["Terraform", "O mesmo código HCL."],
+    ["Provider AWS", "Envia chamadas à API."],
+    ["Emulador local", "APIs no seu computador."],
+    ["AWS real", "APIs na nuvem."]
+  ],
+  "footer": "Mesmo código. Um state para cada ambiente.",
+  "layout": "compare"
+}

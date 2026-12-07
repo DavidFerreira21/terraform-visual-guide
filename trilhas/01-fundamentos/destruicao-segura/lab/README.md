@@ -1,14 +1,14 @@
-# 🧪 Lab 01.11 · Como funciona a destruição
+# 🧪 Lab 01.12 · Como funciona a destruição
 
-[← Lab 01.10](../../codigo-state-real/lab/README.md) · [↑ Aula](../README.md) · [Camada 01](../../README.md)
+[← Lab 01.11](../../codigo-state-real/lab/README.md) · [↑ Aula](../README.md) · [Camada 01](../../README.md)
 
 ## Objetivo e hipótese
 
-Remova o bucket vazio do Lab 01.07 sem atingir outro projeto. O plan precisa mostrar só os endereços daquela aula, e a evidência final combina state e consulta ao S3.
+Remova o bucket vazio do Lab 01.08 sem atingir outro projeto. O plan precisa mostrar só os endereços daquela aula, e a evidência final combina state e consulta ao S3.
 
-**Ambiente e custo:** mesma conta AWS de sandbox, mesma pasta e mesmo state do [Lab 01.07](../../primeiro-ciclo/lab/README.md). O lab não cria infraestrutura adicional. Se você já limpou o bucket, retome desde 01.07 em uma sandbox nova ou apenas examine um plano capturado: não use um bucket existente.
+**Ambiente e custo:** mesma conta AWS de sandbox, mesma pasta e mesmo state do [Lab 01.08](../../primeiro-ciclo/lab/README.md). O lab não cria infraestrutura adicional. Se você já limpou o bucket, retome desde 01.08 em uma sandbox nova ou apenas examine um plano capturado: não use um bucket existente.
 
-**Se veio pelo AWS Emulator:** use a mesma instância, o mesmo terminal local e a mesma cópia do 01.07. Não faça login na AWS real. Use apenas AWS CLI para a consulta no emulador, que não tem Console AWS.
+**Se veio pelo AWS Emulator:** use a mesma instância, o mesmo terminal local e a mesma cópia do 01.08. Não faça login na AWS real. Use apenas AWS CLI para a consulta no emulador, que não tem Console AWS.
 
 ## Experimento
 

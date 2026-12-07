@@ -1,6 +1,6 @@
-# 🧪 Lab 01.05 · Resources vs. data sources
+# 🧪 Lab 01.06 · Resources vs. data sources
 
-[← Lab 01.04](../../providers/lab/README.md) · [↑ Aula](../README.md) · [Camada 01](../../README.md) · [Lab 01.06 →](../../referencias-grafo/lab/README.md)
+[← Lab 01.05](../../aws-emulator/lab/README.md) · [↑ Aula](../README.md) · [Camada 01](../../README.md) · [Lab 01.07 →](../../referencias-grafo/lab/README.md)
 
 ## Objetivo e hipótese
 
@@ -8,7 +8,7 @@ Leia a identidade atual e monte o plano de um bucket cuja tag depende da conta l
 
 **Ambiente:** Terraform, AWS CLI, acesso de leitura à sua sandbox e rede. Defina `AWS_PROFILE` e `TF_VAR_sandbox_account_id` com valores já verificados. Confirme a conta com `aws sts get-caller-identity`. O plan não cria recursos nem gera custo de armazenamento.
 
-**Modo sem conta AWS:** abra uma cópia limpa deste lab na sessão do [AWS Emulator](../../../../docs/aws-emulator.md). O script já configura o endpoint e a conta esperada; não defina perfil real. Aqui também é só `plan`: não rode `apply`.
+**Modo sem conta AWS:** abra uma cópia limpa deste lab na sessão do [AWS Emulator](../../aws-emulator/lab/README.md). O script já configura o endpoint e a conta esperada; não defina perfil real. Aqui também é só `plan`: não rode `apply`.
 
 ## Experimento
 

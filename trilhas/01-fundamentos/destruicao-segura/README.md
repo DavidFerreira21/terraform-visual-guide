@@ -1,4 +1,4 @@
-# 01.11 · Como funciona a destruição
+# 01.12 · Como funciona a destruição
 
 [⌂ Início](../../../README.md) · [↑ Camada 01](../README.md)
 
@@ -22,7 +22,7 @@ State vazio não significa, por si só, ambiente vazio. Confira o ID remoto e va
 
 ## 🧪 Aplicação prática
 
-[🧪 Lab 01.11 — Como funciona a destruição](lab/README.md)
+[🧪 Lab 01.12 — Como funciona a destruição](lab/README.md)
 
 ## ✅ Revisão do aprendizado
 

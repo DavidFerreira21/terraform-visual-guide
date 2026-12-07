@@ -1,4 +1,4 @@
-# 01.10 · Código, state e infraestrutura real
+# 01.11 · Código, state e infraestrutura real
 
 [⌂ Início](../../../README.md) · [↑ Camada 01](../README.md)
 
@@ -31,7 +31,7 @@ Essas consultas mostram o state registrado, não uma inspeção em tempo real. N
 
 ## 🧪 Aplicação prática
 
-[🧪 Lab 01.10 — Código, state e infraestrutura real](lab/README.md)
+[🧪 Lab 01.11 — Código, state e infraestrutura real](lab/README.md)
 
 ## ✅ Revisão do aprendizado
 

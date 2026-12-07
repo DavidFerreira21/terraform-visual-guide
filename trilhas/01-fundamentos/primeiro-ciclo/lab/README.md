@@ -1,16 +1,16 @@
-# 🧪 Lab 01.07 · Primeiro ciclo: init, fmt, validate, plan e apply
+# 🧪 Lab 01.08 · Primeiro ciclo: init, fmt, validate, plan e apply
 
-[← Lab 01.06](../../referencias-grafo/lab/README.md) · [↑ Aula](../README.md) · [Camada 01](../../README.md) · [Lab 01.08 →](../../ler-plan/lab/README.md)
+[← Lab 01.07](../../referencias-grafo/lab/README.md) · [↑ Aula](../README.md) · [Camada 01](../../README.md) · [Lab 01.09 →](../../ler-plan/lab/README.md)
 
 ## Objetivo e hipótese
 
 Crie um único bucket S3 **vazio**, com versionamento e bloqueio de acesso público. O plan deve listar só os três endereços da aula. Este é o primeiro apply com o provider AWS em Fundamentos. O mesmo HCL funciona nos dois modos descritos abaixo.
 
-**Ambiente e custo (AWS real):** conta AWS de sandbox autorizada, região `us-east-1`, Terraform, AWS CLI e permissões S3 compatíveis. Bucket sem objetos evita armazenamento de dados, mas APIs podem gerar cobrança. Não envie arquivos. Use uma cópia nova de [main.tf](main.tf); aulas 01.10 e 01.11 reutilizam esta mesma cópia e seu state se você seguir direto.
+**Ambiente e custo (AWS real):** conta AWS de sandbox autorizada, região `us-east-1`, Terraform, AWS CLI e permissões S3 compatíveis. Bucket sem objetos evita armazenamento de dados, mas APIs podem gerar cobrança. Não envie arquivos. Use uma cópia nova de [main.tf](main.tf); aulas 01.11 e 01.12 reutilizam esta mesma cópia e seu state se você seguir direto.
 
 ## 1 · Escolha um modo e confirme a identidade
 
-- **Sem conta AWS:** siga o [guia do AWS Emulator](../../../../docs/aws-emulator.md). Abra uma cópia limpa deste lab na sessão local, rode `aws sts get-caller-identity` e confira a conta local mostrada pelo script. Não faça login no SSO, não use perfil real e não redefina `TF_VAR_sandbox_account_id`. Prossiga ao passo 2.
+- **Sem conta AWS:** siga o [guia do AWS Emulator](../../aws-emulator/lab/README.md). Abra uma cópia limpa deste lab na sessão local, rode `aws sts get-caller-identity` e confira a conta local mostrada pelo script. Não faça login no SSO, não use perfil real e não redefina `TF_VAR_sandbox_account_id`. Prossiga ao passo 2.
 - **Com conta AWS:** use o procedimento de sandbox abaixo.
 
 ### Somente na AWS real
@@ -49,7 +49,7 @@ aws s3api get-bucket-versioning --bucket "NOME_DO_BUCKET" --region us-east-1
 terraform plan
 ```
 
-Espere `Status: Enabled` no S3 e `No changes` no Terraform. Não envie arquivos ao bucket. Os labs 01.08 e 01.09 são locais e usam outras pastas; os labs 01.10 e 01.11 voltam a **esta** pasta.
+Espere `Status: Enabled` no S3 e `No changes` no Terraform. Não envie arquivos ao bucket. Os labs 01.09 e 01.10 são locais e usam outras pastas; os labs 01.11 e 01.12 voltam a **esta** pasta.
 
 ## Evidência e diagnóstico
 
@@ -61,7 +61,7 @@ Espere `Status: Enabled` no S3 e `No changes` no Terraform. Não envie arquivos 
 
 ## Limpeza
 
-Só mantenha o bucket se for seguir agora pras aulas 01.10 e 01.11. Caso encerre, revise com `terraform plan -destroy`, confirme os três endereços do lab e rode `terraform destroy` na mesma pasta. Não use `force_destroy`. Apague o arquivo `lab.tfplan` quando terminar; não apague o state antes da limpeza.
+Só mantenha o bucket se for seguir agora pras aulas 01.11 e 01.12. Caso encerre, revise com `terraform plan -destroy`, confirme os três endereços do lab e rode `terraform destroy` na mesma pasta. Não use `force_destroy`. Apague o arquivo `lab.tfplan` quando terminar; não apague o state antes da limpeza.
 
 ## 🔗 Referência
 
