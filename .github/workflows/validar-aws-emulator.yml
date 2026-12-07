@@ -1,0 +1,32 @@
+name: Validar labs com AWS Emulator
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/validar-aws-emulator.yml'
+      - 'scripts/*aws-emulator*.sh'
+      - 'trilhas/01-fundamentos/primeiro-ciclo/lab/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ciclo-s3:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: '1.17.2'
+          terraform_wrapper: false
+      - name: Preparar a versão testada do emulador
+        run: |
+          curl --fail --silent --show-error --location --retry 3 \
+            https://downloads.aws.com/aws-emulator/packages/aws-emulator/LTS/aws-emulator_1.0.1109-1_amd64.deb \
+            -o "$RUNNER_TEMP/aws-emulator.deb"
+          echo "1ce4cfdb0ed971df70ac531658bcd0bc2489eedf648f6514e72377d1227ddc1f  $RUNNER_TEMP/aws-emulator.deb" | sha256sum -c -
+          dpkg-deb -x "$RUNNER_TEMP/aws-emulator.deb" "$RUNNER_TEMP/aws-emulator"
+          echo "$RUNNER_TEMP/aws-emulator/opt/aws-emulator/bin" >> "$GITHUB_PATH"
+      - name: Testar criação, state e destruição sem conta AWS
+        run: bash scripts/check-aws-emulator.sh
