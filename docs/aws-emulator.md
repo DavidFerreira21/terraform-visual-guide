@@ -40,7 +40,7 @@ Digite `exit` para sair da sessão de emulação. Em outro terminal, faça **out
 
 ## O que isso prova, e o que não prova
 
-As evidências do guia valem para os recursos, operações e versões registrados na [matriz](matriz-validacao.md). Não suponha que todo módulo, serviço, integração ou regra de IAM se comporte igual na AWS real. Por exemplo, há [diferenças documentadas no S3 Control](https://docs.aws.amazon.com/emulator/latest/userguide/point-sdk-to-emulator.html); um provider mais novo pode enviar chamadas que o anterior não fazia. Não atualize o provider durante o lab só para tentar contornar um erro. Confira a [cobertura e fidelidade](https://docs.aws.amazon.com/emulator/latest/userguide/fidelity.html).
+As evidências do guia valem para os recursos, operações e versões registrados na [matriz](matriz-validacao.md). Não suponha que todo módulo, serviço, integração ou regra de IAM se comporte igual na AWS real. Por exemplo, há [diferenças documentadas no S3 Control](https://docs.aws.amazon.com/emulator/latest/userguide/point-sdk-to-emulator.html); um provider mais novo pode enviar chamadas que o anterior não fazia. O lab usa a série 5.100 do provider que já estava no guia. Não atualize o provider durante o lab só para tentar contornar um erro. Confira a [cobertura e fidelidade](https://docs.aws.amazon.com/emulator/latest/userguide/fidelity.html).
 
 ## Como os labs foram revisados
 
