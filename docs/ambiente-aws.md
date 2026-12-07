@@ -2,7 +2,7 @@
 
 [⌂ Início](../README.md) · [Guia dos labs](labs.md)
 
-Use uma conta **de sandbox**, separada de produção e de ambientes compartilhados. Alguns exercícios só precisam do CLI local; outros fazem leituras na AWS ou criam recursos temporários. Cada roteiro indica qual caso se aplica.
+Use uma conta **de sandbox**, separada de produção e de ambientes compartilhados. Alguns exercícios só precisam do CLI local; outros fazem leituras na AWS ou criam recursos temporários. Cada roteiro indica qual caso se aplica. Para os labs sinalizados, o [AWS Emulator](../trilhas/01-fundamentos/aws-emulator/README.md) é uma opção sem conta AWS; não reutilize seu state na sandbox.
 
 ## 1. Instale e confira
 

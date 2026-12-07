@@ -1,6 +1,6 @@
-# 🧪 Lab 01.09 · O que o Terraform só sabe depois do apply?
+# 🧪 Lab 01.10 · O que o Terraform só sabe depois do apply?
 
-[← Lab 01.08](../../ler-plan/lab/README.md) · [↑ Aula](../README.md) · [Camada 01](../../README.md) · [Lab 01.10 →](../../codigo-state-real/lab/README.md)
+[← Lab 01.09](../../ler-plan/lab/README.md) · [↑ Aula](../README.md) · [Camada 01](../../README.md) · [Lab 01.11 →](../../codigo-state-real/lab/README.md)
 
 ## Objetivo e hipótese
 

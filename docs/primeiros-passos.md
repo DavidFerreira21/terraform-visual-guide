@@ -26,7 +26,7 @@ Se o terminal não reconhecer `terraform`, volte à instalação antes de contin
 | [01.02 · Anatomia do projeto](../trilhas/01-fundamentos/anatomia-projeto/README.md) | Por que mover um bloco de arquivo não muda o endereço do recurso. |
 | [01.03 · Leitura de HCL](../trilhas/01-fundamentos/ler-hcl/README.md) | Por que `var.ambiente` busca um valor e `"var.ambiente"` é apenas texto. |
 
-Abra uma cópia nova da pasta de cada lab. Não leve o `terraform.tfstate` do lab anterior para ela. Se ainda não tem sandbox, o próximo experimento inteiramente local em Fundamentos é [01.08 · Como ler um plan](../trilhas/01-fundamentos/ler-plan/README.md); leia a teoria das aulas intermediárias e volte às práticas AWS quando tiver acesso.
+Abra uma cópia nova da pasta de cada lab. Não leve o `terraform.tfstate` do lab anterior para ela. Sem sandbox, faça a [Aula 01.05: AWS Emulator](../trilhas/01-fundamentos/aws-emulator/README.md) antes do Lab 01.06. Sem instalar nada além do Terraform, o próximo experimento inteiramente local em Fundamentos é [01.09 · Como ler um plan](../trilhas/01-fundamentos/ler-plan/README.md); leia a teoria das aulas intermediárias e volte às práticas AWS quando tiver acesso.
 
 ## Como o curso avança
 
@@ -37,4 +37,4 @@ Abra uma cópia nova da pasta de cada lab. Não leve o `terraform.tfstate` do la
 | [03 · Operação segura](../trilhas/03-operacao-segura/README.md) | Operar recursos existentes: proteger o state (registro dos vínculos), investigar mudanças externas e refatorar sem recriar por engano. |
 | [04 · OpenTofu](../trilhas/04-opentofu/README.md) | Usar o que aprendeu nas camadas anteriores para comparar os dois executores sem presumir compatibilidade. OpenTofu não é pré-requisito. |
 
-A AWS é a referência do curso. A partir de 01.04 há exemplos e exercícios que consultam uma **sandbox**, uma conta separada para testes. Sem sandbox, siga a teoria, faça as partes locais indicadas e avance para os próximos labs que não dependem da AWS. O primeiro apply real é o 01.07; os labs 01.10 e 01.11 reutilizam esse mesmo bucket. Antes de qualquer chamada à AWS, leia [como preparar o ambiente](ambiente-aws.md).
+A AWS é a referência do curso. A partir de 01.04 há exemplos e exercícios que consultam uma **sandbox**, uma conta separada para testes. Sem sandbox, leia a teoria da 01.04 (autenticação real) e siga os roteiros sinalizados para o emulador. Nos demais, faça as partes locais indicadas e deixe a etapa de AWS real para quando tiver acesso. O primeiro apply com o provider AWS é o 01.08, em sandbox ou no emulador. Os labs 01.11 e 01.12 reutilizam esse mesmo bucket no modo escolhido. Se escolher a AWS real, leia [como preparar a sandbox](ambiente-aws.md) antes da primeira chamada.

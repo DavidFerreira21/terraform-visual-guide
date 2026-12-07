@@ -1,4 +1,4 @@
-# 01.05 · Resources vs. data sources
+# 01.06 · Resources vs. data sources
 
 [⌂ Início](../../../README.md) · [↑ Camada 01](../README.md)
 
@@ -33,7 +33,7 @@ Um recurso já existente não passa a ser gerenciado pela simples troca de `data
 
 ## 🧪 Aplicação prática
 
-[🧪 Lab 01.05 — Resources vs. data sources](lab/README.md)
+[🧪 Lab 01.06 — Resources vs. data sources](lab/README.md)
 
 ## ✅ Revisão do aprendizado
 
@@ -47,4 +47,4 @@ Um recurso já existente não passa a ser gerenciado pela simples troca de `data
 
 ---
 
-[← Providers e autenticação AWS](../providers/README.md) · [↑ Camada 01](../README.md) · [Referências entre recursos e grafo →](../referencias-grafo/README.md)
+[← AWS Emulator](../aws-emulator/README.md) · [↑ Camada 01](../README.md) · [Referências entre recursos e grafo →](../referencias-grafo/README.md)

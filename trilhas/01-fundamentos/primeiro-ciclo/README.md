@@ -1,4 +1,4 @@
-# 01.07 · Primeiro ciclo: init, fmt, validate, plan e apply
+# 01.08 · Primeiro ciclo: init, fmt, validate, plan e apply
 
 [⌂ Início](../../../README.md) · [↑ Camada 01](../README.md)
 
@@ -35,7 +35,7 @@ Uma esteira pode chamar os mesmos comandos: validação e plan na revisão, appl
 
 ## 🧪 Aplicação prática
 
-[🧪 Lab 01.07 — Primeiro ciclo: init, fmt, validate, plan e apply](lab/README.md)
+[🧪 Lab 01.08 — Primeiro ciclo: init, fmt, validate, plan e apply](lab/README.md)
 
 ## ✅ Revisão do aprendizado
 

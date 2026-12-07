@@ -1,4 +1,4 @@
-# 01.09 · O que o Terraform só sabe depois do apply?
+# 01.10 · O que o Terraform só sabe depois do apply?
 
 [⌂ Início](../../../README.md) · [↑ Camada 01](../README.md)
 
@@ -31,7 +31,7 @@ Não invente um ID de exemplo para substituir o que é dinâmico: preserve a ref
 
 ## 🧪 Aplicação prática
 
-[🧪 Lab 01.09 — O que o Terraform só sabe depois do apply?](lab/README.md)
+[🧪 Lab 01.10 — O que o Terraform só sabe depois do apply?](lab/README.md)
 
 ## ✅ Revisão do aprendizado
 

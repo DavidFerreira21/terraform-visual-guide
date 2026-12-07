@@ -6,12 +6,12 @@
 
 Uma trilha prática e visual em português, com **AWS** como referência e uma camada dedicada às diferenças do **OpenTofu**.
 
-[**Comece aqui**](docs/primeiros-passos.md) · [**Catálogo das 50 aulas**](docs/catalogo.md) · [**Prepare a sandbox AWS**](docs/ambiente-aws.md)
+[**Comece aqui**](docs/primeiros-passos.md) · [**Catálogo das 51 aulas**](docs/catalogo.md) · [**Prepare a sandbox AWS**](docs/ambiente-aws.md) · [**AWS Emulator**](trilhas/01-fundamentos/aws-emulator/README.md)
 
 </div>
 
 <p align="center">
-  <img src="assets/capa.webp" alt="Terraform Visual Guide: 50 aulas nas camadas Fundamentos, Código reutilizável, Operação segura e OpenTofu." width="72%">
+  <img src="assets/capa.webp" alt="Terraform Visual Guide: 51 aulas nas camadas Fundamentos, Código reutilizável, Operação segura e OpenTofu." width="72%">
 </p>
 
 ## É seu primeiro contato com Terraform?
@@ -22,7 +22,7 @@ Comece pela [aula 01.01: o que é infraestrutura como código?](trilhas/01-funda
 
 | Camada | O que você vai aprender | Aulas |
 | :--- | :--- | ---: |
-| [01 · Fundamentos](trilhas/01-fundamentos/README.md) | Declare um recurso, interprete o plano e entenda como o código se relaciona com o state e com a AWS. | 11 |
+| [01 · Fundamentos](trilhas/01-fundamentos/README.md) | Declare um recurso, interprete o plano e entenda como o código se relaciona com o state e com a AWS. | 12 |
 | [02 · Código reutilizável](trilhas/02-codigo-reutilizavel/README.md) | Encontre funções, escreva expressões e desenhe, versione e teste módulos com contratos claros. | 17 |
 | [03 · Operação segura](trilhas/03-operacao-segura/README.md) | Trabalhe com state remoto, drift, importação, refatoração, recuperação e remoção controlada. | 15 |
 | [04 · OpenTofu](trilhas/04-opentofu/README.md) | Compare com Terraform, ensaie uma migração e entenda criptografia, providers por região, recursos opcionais e recortes de plan. | 7 |

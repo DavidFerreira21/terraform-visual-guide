@@ -1,4 +1,4 @@
-# 01.08 · Como ler um plan
+# 01.09 · Como ler um plan
 
 [⌂ Início](../../../README.md) · [↑ Camada 01](../README.md)
 
@@ -34,7 +34,7 @@ Se o resultado não combinar com a intenção, não aplique: confira sua raiz, a
 
 ## 🧪 Aplicação prática
 
-[🧪 Lab 01.08 — Como ler um plan](lab/README.md)
+[🧪 Lab 01.09 — Como ler um plan](lab/README.md)
 
 ## ✅ Revisão do aprendizado
 

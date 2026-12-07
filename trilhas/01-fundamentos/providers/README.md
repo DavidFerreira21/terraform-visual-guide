@@ -55,4 +55,4 @@ Use um perfil de sandbox com credencial de sessão já configurada (por exemplo,
 
 ---
 
-[← Como ler HCL: blocos, argumentos e expressões](../ler-hcl/README.md) · [↑ Camada 01](../README.md) · [Resources vs. data sources →](../resources-data-sources/README.md)
+[← Como ler HCL: blocos, argumentos e expressões](../ler-hcl/README.md) · [↑ Camada 01](../README.md) · [AWS Emulator →](../aws-emulator/README.md)

@@ -1,6 +1,6 @@
 # 🧪 Lab 01.04 · Providers e autenticação AWS
 
-[← Lab 01.03](../../ler-hcl/lab/README.md) · [↑ Aula](../README.md) · [Camada 01](../../README.md) · [Lab 01.05 →](../../resources-data-sources/lab/README.md)
+[← Lab 01.03](../../ler-hcl/lab/README.md) · [↑ Aula](../README.md) · [Camada 01](../../README.md) · [Lab 01.05 →](../../aws-emulator/lab/README.md)
 
 ## Objetivo e hipótese
 

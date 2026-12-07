@@ -13,7 +13,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 LAYER = {
-    "01-fundamentos": ("Fundamentos", "Do primeiro arquivo HCL à primeira mudança na AWS.", 11),
+    "01-fundamentos": ("Fundamentos", "Do primeiro arquivo HCL à primeira mudança na AWS.", 12),
     "02-codigo-reutilizavel": ("Código reutilizável", "Expressões, inputs e módulos com contratos que fazem sentido.", 17),
     "03-operacao-segura": ("Operação segura", "State, drift e mudanças em infraestrutura existente.", 15),
     "04-opentofu": ("OpenTofu", "Compatibilidade, migração e diferenças sem repetir o Terraform.", 7),
