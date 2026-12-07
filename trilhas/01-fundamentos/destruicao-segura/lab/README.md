@@ -8,6 +8,8 @@ Remova o bucket vazio do Lab 01.07 sem atingir outro projeto. O plan precisa mos
 
 **Ambiente e custo:** mesma conta AWS de sandbox, mesma pasta e mesmo state do [Lab 01.07](../../primeiro-ciclo/lab/README.md). O lab não cria infraestrutura adicional. Se você já limpou o bucket, retome desde 01.07 em uma sandbox nova ou apenas examine um plano capturado: não use um bucket existente.
 
+**Se veio pelo AWS Emulator:** use a mesma instância, o mesmo terminal local e a mesma cópia do 01.07. Não faça login na AWS real. Use apenas AWS CLI para a consulta no emulador, que não tem Console AWS.
+
 ## Experimento
 
 1. Rode `aws sts get-caller-identity` e compare com sua conta esperada. Rode `terraform state list`. Anote o bucket com `terraform output -raw bucket_nome` antes de removê-lo.
@@ -20,7 +22,7 @@ Remova o bucket vazio do Lab 01.07 sem atingir outro projeto. O plan precisa mos
 
    O plano deve ter **0 a adicionar, 0 a alterar, 3 a destruir**, exatamente `aws_s3_bucket.aula`, `aws_s3_bucket_versioning.aula` e `aws_s3_bucket_public_access_block.aula`. Se o número divergir após uma falha parcial, pare e investigue quais endereços restaram; não adote a contagem como substituto da identificação.
 3. Se o plano estiver correto, escolha `terraform apply destruicao.tfplan` (sem nova confirmação) ou, se preferir a confirmação interativa, rode `terraform destroy` e **revise o novo plano**. Não use `-auto-approve`.
-4. Rode `terraform state list` e confirme que não há endereços. Com a mesma credencial que conseguia listar o bucket antes, confira também no Console AWS que ele deixou de existir. Opcional: compare a resposta de `aws s3api head-bucket --bucket "<nome-do-bucket>" --region us-east-1` antes e depois. Uma resposta 403 isolada não prova exclusão.
+4. Rode `terraform state list` e confirme que não há endereços. Com a mesma credencial que conseguia listar o bucket antes, confira também que ele não aparece em `aws s3api list-buckets --query "Buckets[].Name"` (na sandbox, você também pode conferir pelo Console AWS). Opcional: compare a resposta de `aws s3api head-bucket --bucket "<nome-do-bucket>" --region us-east-1` antes e depois. Uma resposta 403 isolada não prova exclusão.
 
 ## Evidência e diagnóstico
 

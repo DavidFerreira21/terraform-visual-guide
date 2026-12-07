@@ -8,6 +8,8 @@ Localize o mesmo bucket em três lugares. O endereço do recurso deve coincidir 
 
 **Ambiente e custo:** use a **mesma pasta e o mesmo state** do [Lab 01.07](../../primeiro-ciclo/lab/README.md), que deve ter sido concluído e não destruído. Não há outro apply neste lab. O bucket vazio continua ativo até o cleanup ou até o Lab 01.11. Se você já o excluiu, recrie a linha de base pelo Lab 01.07; não use buckets de terceiros.
 
+**Se veio pelo AWS Emulator:** use a mesma instância, o mesmo terminal local e a mesma cópia do 01.07. Não faça login na AWS real. Use apenas AWS CLI para a consulta no emulador, que não tem Console AWS.
+
 ## Experimento
 
 1. Na pasta do Lab 01.07, leia `main.tf`; anote o endereço local e o prefixo. Confirme o perfil esperado com `aws sts get-caller-identity`.

@@ -5,6 +5,8 @@ on:
       - '.github/workflows/validar-aws-emulator.yml'
       - 'scripts/*aws-emulator*.sh'
       - 'trilhas/01-fundamentos/primeiro-ciclo/lab/**'
+      - 'trilhas/01-fundamentos/resources-data-sources/lab/**'
+      - 'trilhas/01-fundamentos/referencias-grafo/lab/**'
   workflow_dispatch:
 
 permissions:

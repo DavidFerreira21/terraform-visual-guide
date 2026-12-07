@@ -8,6 +8,8 @@ Leia a identidade atual e monte o plano de um bucket cuja tag depende da conta l
 
 **Ambiente:** Terraform, AWS CLI, acesso de leitura à sua sandbox e rede. Defina `AWS_PROFILE` e `TF_VAR_sandbox_account_id` com valores já verificados. Confirme a conta com `aws sts get-caller-identity`. O plan não cria recursos nem gera custo de armazenamento.
 
+**Modo sem conta AWS:** abra uma cópia limpa deste lab na sessão do [AWS Emulator](../../../../docs/aws-emulator.md). O script já configura o endpoint e a conta esperada; não defina perfil real. Aqui também é só `plan`: não rode `apply`.
+
 ## Experimento
 
 1. Leia [main.tf](main.tf) e identifique cada declaração. Rode `terraform init` e `terraform plan`.

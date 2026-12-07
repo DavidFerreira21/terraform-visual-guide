@@ -6,7 +6,7 @@
 
 Uma trilha prática e visual em português, com **AWS** como referência e uma camada dedicada às diferenças do **OpenTofu**.
 
-[**Comece aqui**](docs/primeiros-passos.md) · [**Catálogo das 50 aulas**](docs/catalogo.md) · [**Prepare a sandbox AWS**](docs/ambiente-aws.md)
+[**Comece aqui**](docs/primeiros-passos.md) · [**Catálogo das 50 aulas**](docs/catalogo.md) · [**Prepare a sandbox AWS**](docs/ambiente-aws.md) · [**AWS Emulator**](docs/aws-emulator.md)
 
 </div>
 

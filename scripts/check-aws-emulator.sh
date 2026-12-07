@@ -49,3 +49,46 @@ bash "$root/scripts/aws-emulator-shell.sh" bash --noprofile --norc -euc '
   aws s3api list-buckets --output json | jq -e --arg bucket "$bucket" '"'"'all(.Buckets[]; .Name != $bucket)'"'"'
   echo "01.07, 01.10 e 01.11: criação, consulta, no-op e exclusão verificados."
 ' check "$@"
+
+# Cada roteiro recebe uma cópia limpa e nunca aplica o plano.
+for lab in resources-data-sources referencias-grafo; do
+  mkdir -p "$work/$lab"
+  cp "$root/trilhas/01-fundamentos/$lab/lab/main.tf" "$work/$lab/"
+  cd "$work/$lab"
+  bash "$root/scripts/aws-emulator-shell.sh" bash --noprofile --norc -euc '
+    if (( $# )); then terraform init -input=false -plugin-dir="$1"; else terraform init -input=false; fi
+    if [[ ${PWD##*/} = resources-data-sources ]]; then
+      terraform plan -input=false -out=initial.tfplan
+      terraform show -json initial.tfplan | jq -e '"'"'
+        [.resource_changes[] | select(.change.actions == ["create"]) | .address] == ["aws_s3_bucket.aula"]
+      '"'"'
+      sed -i '"'"'/Project = /a\    Account = data.aws_caller_identity.atual.account_id'"'"' main.tf
+      terraform plan -input=false -out=tag.tfplan
+      terraform show -json tag.tfplan | jq -e --arg account "$TF_VAR_sandbox_account_id" '"'"'
+        [.resource_changes[] | select(.address == "aws_s3_bucket.aula") | .change.after.tags.Account] == [$account]
+      '"'"'
+      sed -i '"'"'/^resource "aws_s3_bucket"/,$d'"'"' main.tf
+      terraform plan -input=false -out=read.tfplan
+      terraform show -json read.tfplan | jq -e '"'"'
+        all(.resource_changes[]?; .change.actions != ["create"])
+      '"'"'
+      echo "01.05: leitura de identidade, criação proposta e remoção da proposta verificadas."
+    else
+      terraform graph >antes.dot
+      edge='"'"'"aws_s3_bucket_versioning.aula" -> "aws_s3_bucket.aula"'"'"'
+      if grep -Fq "$edge" antes.dot; then exit 1; fi
+      sed -i '"'"'s/"exemplo-nao-aplicar"/aws_s3_bucket.aula.id/'"'"' main.tf
+      terraform graph >depois.dot
+      grep -F "$edge" depois.dot
+      terraform plan -input=false -out=linked.tfplan
+      terraform show -json linked.tfplan | jq -e '"'"'
+        [.resource_changes[] | select(.change.actions == ["create"]) | .address] | sort ==
+        ["aws_s3_bucket.aula", "aws_s3_bucket_versioning.aula"]
+      '"'"'
+      python3 -c '"'"'from pathlib import Path; p=Path("main.tf"); a,b,c=p.read_text().split("\nresource "); p.write_text(a.rstrip()+"\n\nresource "+c.rstrip()+"\n\nresource "+b)'"'"'
+      terraform graph >reordenado.dot
+      grep -F "$edge" reordenado.dot
+      echo "01.06: grafo com referência e mesma dependência após reordenação verificados."
+    fi
+  ' check "$@"
+done
